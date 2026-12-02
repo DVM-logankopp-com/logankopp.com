@@ -1,0 +1,2137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Review Changes, December 1, 2026 | Dr. Logan Kopp</title>
+  <meta name="description" content="December 1, 2026 review of 156 drafts on pull request 64: 55 edits in 26 posts, decisions needed from Dr. Kopp, and unfilled placeholders.">
+  <link rel="canonical" href="https://www.logankopp.com/blog/review-changes-2026-12-01.html">
+  <meta property="og:title" content="Review Changes, December 1, 2026">
+  <meta property="og:description" content="December 1, 2026 review of 156 drafts on pull request 64: 55 edits in 26 posts, decisions needed from Dr. Kopp, and unfilled placeholders.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.logankopp.com/blog/review-changes-2026-12-01.html">
+  <link rel="stylesheet" href="../styles.css">
+  <style>
+
+    .review-changes {
+      padding: 3rem 20px 4rem;
+      max-width: 48rem;
+    }
+    .review-changes h2,
+    .review-changes h3,
+    .review-changes h4 {
+      scroll-margin-top: 5.5rem;
+    }
+    .review-changes h2 {
+      font-size: clamp(1.35rem, 4vw, 1.7rem);
+    }
+    .review-changes h4 {
+      text-align: left;
+      font-size: 1rem;
+      line-height: 1.35;
+      margin: 1.45rem 0 0.45rem;
+      color: var(--primary-dark);
+    }
+    .review-changes .review-nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem 1rem;
+      margin: 0.2rem 0 1.35rem;
+      padding: 0.75rem 0;
+      border-top: 1px solid #d5e3ea;
+      border-bottom: 1px solid #d5e3ea;
+    }
+    .review-changes .review-nav a {
+      font-weight: 600;
+    }
+    .review-changes .post-index {
+      list-style: none;
+      margin: 0.35rem 0 1.5rem;
+      padding-left: 0;
+    }
+    .review-changes .post-index li {
+      margin: 0.28rem 0;
+    }
+    .review-changes .revision {
+      margin: 0 0 0.35rem;
+    }
+    .review-changes .field-label {
+      font-weight: 700;
+      margin: 0.85rem 0 0.3rem;
+      color: var(--primary-dark);
+    }
+    .review-changes blockquote {
+      margin-top: 0;
+    }
+    .review-changes a,
+    .review-changes code {
+      overflow-wrap: anywhere;
+    }
+    .review-changes table {
+      min-width: 40rem;
+      font-size: 0.92rem;
+    }
+    @media (min-width: 700px) {
+      .review-changes .post-index {
+        columns: 2;
+        column-gap: 1.75rem;
+      }
+      .review-changes .post-index li {
+        break-inside: avoid;
+      }
+    }
+    @media (max-width: 768px) {
+      .review-changes {
+        padding: 1.75rem 16px 3rem;
+      }
+      .review-changes h2,
+      .review-changes h3,
+      .review-changes h4 {
+        scroll-margin-top: 8rem;
+      }
+      .review-changes .review-nav {
+        gap: 0.55rem 0.85rem;
+      }
+    }
+
+  </style>
+</head>
+<body>
+  <header>
+    <nav>
+      <div class="logo"><a href="../index.html">Dr. Logan Kopp</a></div>
+      <ul>
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="owners.html">For Families</a></li>
+        <li><a href="clinical.html">For Veterinary Professionals</a></li>
+      </ul>
+    </nav>
+  </header>
+  <section class="container blog-post review-changes">
+    <h1>Review Changes, December 1, 2026</h1>
+    <p style="color: #5a5a5a; margin-bottom: 1.25rem;">December 1, 2026</p>
+    <nav class="review-nav" aria-label="On this page">
+<a href="#what-was-and-was-not-checked">What was checked</a>
+<a href="#changes-by-post">Changes by post</a>
+<a href="#decisions-needed-from-dr-kopp">Decisions needed</a>
+<a href="#unfilled-placeholders-238-in-125-posts">Placeholders</a>
+<a href="#dose-unit-and-denominator-check-against-pubmed-abstracts-pro-journal-club-zoonosis-posts">Dose and denominator check</a>
+</nav>
+    <p>Review changes, 2026-12-01 (scope: all 156 drafts on PR #64, branch cursor/review-drafts-2026-11-29)</p>
+<p>Edited files: the preview HTML under <code>blog/</code> on the branch (the files the review index links to). The local markdown drafts were mirrored only where the edited text is a single plain sentence; the HTML is the source of truth for this round.</p>
+<p><strong>Totals:</strong> 55 edits in 26 files. Categories: triage 33, accuracy 8, tone 6, denominator 4, house-rule 3, grammar 1.</p>
+<h2 id="what-was-and-was-not-checked">What was and was not checked</h2>
+<ul>
+<li><strong>All 156 drafts, automated:</strong> em/en dashes and double hyphens, the word "owners", "specialty hospital", in-house CT/ultrasound/24-hour claims, placeholders, internal links (each target curled against the live site and the branch), CTA ending with PLVH and a tel: link, disclaimer present, first person in family posts and third person in clinical CTAs, AI-sounding phrases from style guide section 3, and contrast lines ("not just", "is not X, it is Y"). Dash, owner, specialty, CTA, and disclaimer checks found nothing to fix. Edits from this pass are the tone and house-rule items below.
+</li>
+<li><strong>All 218 unique DOIs in the 156 drafts' source lists</strong> resolve at Crossref to a paper whose title and year match the citation. No invented sources found. This confirms the paper exists; it does not confirm every sentence about it.
+</li>
+<li><strong>Family posts (82):</strong> the opening paragraph and the "When to call" tiers were compared for every post, with the full text read for about 14 and the opening paragraph plus every call-tier list read for the rest. 21 posts had an opening that disagreed with the closing list, or put breathing difficulty, collapse, exposed tissue, or a rabbit, guinea pig, rat, or hamster that had stopped eating in a lower tier than sister posts. Those were moved to the "right away" tier. Clinical-practice statements were left alone and listed below.
+</li>
+<li><strong>Pro, Journal Club, and zoonosis posts (74):</strong> dose, unit, and denominator tokens were compared with the PubMed abstract of each cited paper (203 of 218 DOIs have an abstract). Matches and gaps are in the table at the end. Numbers that appear only in a paper's methods or tables could not be checked from an abstract and are listed as "full text needed". I did not use the LMU proxy, so no paper was read in full text. Closer checks of dose lines and denominators against abstracts were done for the lidocaine-ketamine CRI, prokinetic, maropitant/capromorelin, and ferret urethral obstruction posts, and for the CDC numbers in the family hedgehog/rodent Salmonella post. No number I could check contradicted its abstract. Many numbers cannot be checked from an abstract (see the table and the list below).
+</li>
+</ul>
+<h2 id="changes-by-post">Changes by post</h2>
+<ul class="post-index">
+<li><a href="guinea-pig-lump-under-jaw-lymphadenitis.html">1. guinea-pig-lump-under-jaw-lymphadenitis</a> (For Families) <a href="#guinea-pig-lump-under-jaw-lymphadenitis">notes</a></li>
+<li><a href="rabbit-emergency-kit.html">2. rabbit-emergency-kit</a> (For Families) <a href="#rabbit-emergency-kit">notes</a></li>
+<li><a href="hamster-cheek-pouch-problems.html">3. hamster-cheek-pouch-problems</a> (For Families) <a href="#hamster-cheek-pouch-problems">notes</a></li>
+<li><a href="guinea-pig-gut-stasis-bloat.html">4. guinea-pig-gut-stasis-bloat</a> (For Families) <a href="#guinea-pig-gut-stasis-bloat">notes</a></li>
+<li><a href="rabbit-fly-strike.html">5. rabbit-fly-strike</a> (For Families) <a href="#rabbit-fly-strike">notes</a></li>
+<li><a href="male-ferret-straining-to-urinate.html">6. male-ferret-straining-to-urinate</a> (For Families) <a href="#male-ferret-straining-to-urinate">notes</a></li>
+<li><a href="heat-stroke-rabbits-chinchillas-tennessee.html">7. heat-stroke-rabbits-chinchillas-tennessee</a> (For Families) <a href="#heat-stroke-rabbits-chinchillas-tennessee">notes</a></li>
+<li><a href="guinea-pig-heat-stroke-tennessee-summer.html">8. guinea-pig-heat-stroke-tennessee-summer</a> (For Families) <a href="#guinea-pig-heat-stroke-tennessee-summer">notes</a></li>
+<li><a href="rabbit-stasis-obstruction-liver-lobe-torsion.html">9. rabbit-stasis-obstruction-liver-lobe-torsion</a> (For Families) <a href="#rabbit-stasis-obstruction-liver-lobe-torsion">notes</a></li>
+<li><a href="low-stress-handling-rabbits-guinea-pigs.html">10. low-stress-handling-rabbits-guinea-pigs</a> (For Families) <a href="#low-stress-handling-rabbits-guinea-pigs">notes</a></li>
+<li><a href="rabbit-thymoma-breathing-bulging-eyes.html">11. rabbit-thymoma-breathing-bulging-eyes</a> (For Families) <a href="#rabbit-thymoma-breathing-bulging-eyes">notes</a></li>
+<li><a href="rat-heart-disease-older-rats.html">12. rat-heart-disease-older-rats</a> (For Families) <a href="#rat-heart-disease-older-rats">notes</a></li>
+<li><a href="rabbit-weight-loss-causes.html">13. rabbit-weight-loss-causes</a> (For Families) <a href="#rabbit-weight-loss-causes">notes</a></li>
+<li><a href="guinea-pig-weight-loss-causes.html">14. guinea-pig-weight-loss-causes</a> (For Families) <a href="#guinea-pig-weight-loss-causes">notes</a></li>
+<li><a href="guinea-pig-red-crusted-eyes-pea-eye.html">15. guinea-pig-red-crusted-eyes-pea-eye</a> (For Families) <a href="#guinea-pig-red-crusted-eyes-pea-eye">notes</a></li>
+<li><a href="hedgehog-oral-tumors-drooling.html">16. hedgehog-oral-tumors-drooling</a> (For Families) <a href="#hedgehog-oral-tumors-drooling">notes</a></li>
+<li><a href="guinea-pig-boar-perineal-sac-impaction.html">17. guinea-pig-boar-perineal-sac-impaction</a> (For Families) <a href="#guinea-pig-boar-perineal-sac-impaction">notes</a></li>
+<li><a href="rat-red-tears-porphyrin.html">18. rat-red-tears-porphyrin</a> (For Families) <a href="#rat-red-tears-porphyrin">notes</a></li>
+<li><a href="rat-pituitary-tumor-signs.html">19. rat-pituitary-tumor-signs</a> (For Families) <a href="#rat-pituitary-tumor-signs">notes</a></li>
+<li><a href="gerbil-sore-nose-scent-gland.html">20. gerbil-sore-nose-scent-gland</a> (For Families) <a href="#gerbil-sore-nose-scent-gland">notes</a></li>
+<li><a href="ferret-coughing-fast-breathing.html">21. ferret-coughing-fast-breathing</a> (For Families) <a href="#ferret-coughing-fast-breathing">notes</a></li>
+<li><a href="small-pet-online-advice-species-risks.html">22. small-pet-online-advice-species-risks</a> (For Families) <a href="#small-pet-online-advice-species-risks">notes</a></li>
+<li><a href="rabbit-wet-chin-drooling.html">23. rabbit-wet-chin-drooling</a> (For Families) <a href="#rabbit-wet-chin-drooling">notes</a></li>
+<li><a href="rabbit-housing-flooring-feet.html">24. rabbit-housing-flooring-feet</a> (For Families) <a href="#rabbit-housing-flooring-feet">notes</a></li>
+<li><a href="chinchilla-fur-slip-fur-chewing.html">25. chinchilla-fur-slip-fur-chewing</a> (For Families) <a href="#chinchilla-fur-slip-fur-chewing">notes</a></li>
+<li><a href="rabbit-facial-swelling-dental-abscess.html">26. rabbit-facial-swelling-dental-abscess</a> (For Families) <a href="#rabbit-facial-swelling-dental-abscess">notes</a></li>
+</ul>
+<h3 id="guinea-pig-lump-under-jaw-lymphadenitis">1. <a href="guinea-pig-lump-under-jaw-lymphadenitis.html">guinea-pig-lump-under-jaw-lymphadenitis</a>  (For Families)</h3>
+<p>Preview: <a href="guinea-pig-lump-under-jaw-lymphadenitis.html">https://cursor-review-drafts-2026-11-29-logankopp-com.dvm-fc8.workers.dev/blog/guinea-pig-lump-under-jaw-lymphadenitis.html</a></p>
+<h4 id="change-1-1">1.1 [triage]</h4>
+<div class="revision">
+<p class="field-label">Before:</p>
+<blockquote>so it should be examined within a few days, and the same day if your guinea pig is eating less or the lump is growing quickly.</blockquote>
+<p class="field-label">After:</p>
+<blockquote>so it should be examined within a few days. A guinea pig that is breathing with effort or has stopped eating needs to be seen right away, and one that is eating less or has a quickly growing lump needs to be seen the same day.</blockquote>
+<p><strong>Reason:</strong> Opening and final triage disagreed: the opening omitted breathing difficulty and stopping eating, and the closing list put 'breathing with effort' under same-day care. Opening now matches the new 'When to call' tiers.</p>
+<p><strong>Source:</strong> Triage consistency; Dr. Kopp style guide 12.2 (be direct about emergencies)</p>
+</div>
+<h4 id="change-1-2">1.2 [accuracy]</h4>
+<div class="revision">
+<p class="field-label">Before:</p>
+<blockquote>A laboratory study found that it can also cause lymphadenitis after contact with the intact lining of the nose and eyes, so a healthy mouth does not rule it out.</blockquote>
+<p class="field-label">After:</p>
+<blockquote>In a laboratory study of young guinea pigs, placing the bacterium on the intact lining of the nose or the eye also caused infected neck lymph nodes, so a healthy mouth does not rule it out.</blockquote>
+<p><strong>Reason:</strong> Study was experimental inoculation of weanling SPF guinea pigs (10 per group), not natural 'contact'. 18 of 20 developed lymphadenitis (8/10 conjunctival, 10/10 intranasal).</p>
+<p><strong>Source:</strong> Murphy 1991, Lab Anim Sci 41(3):251-254, <a href="https://pubmed.ncbi.nlm.nih.gov/1658464/">https://pubmed.ncbi.nlm.nih.gov/1658464/</a> (abstract only)</p>
+</div>
+<h4 id="change-1-3">1.3 [accuracy]</h4>
+<div class="revision">
+<p class="field-label">Before:</p>
+<blockquote>including a family cluster in Virginia.</blockquote>
+<p class="field-label">After:</p>
+<blockquote>including a probable family cluster in Virginia.</blockquote>
+<p><strong>Reason:</strong> Source (Gruszynski 2015) calls it a 'probable family cluster'.</p>
+<p><strong>Source:</strong> Gruszynski 2015, Emerg Infect Dis 21(1):156-158, <a href="https://pubmed.ncbi.nlm.nih.gov/25531424/">https://pubmed.ncbi.nlm.nih.gov/25531424/</a> (abstract only)</p>
+</div>
+<h4 id="change-1-4">1.4 [house-rule]</h4>
+<div class="revision">
+<p class="field-label">Before:</p>
+<blockquote>Ask about separating cage mates, since the bacteria can spread between guinea pigs.</blockquote>
+<p class="field-label">After:</p>
+<blockquote>Ask about separating cage mates, since the bacteria can spread between guinea pigs. If anyone in your household becomes ill, call your own physician and mention the guinea pig.</blockquote>
+<p><strong>Reason:</strong> House rule: family zoonosis posts send human illness to the person's own physician.</p>
+<p><strong>Source:</strong> House rule (zoonosis posts)</p>
+</div>
+<h4 id="change-1-5">1.5 [triage]</h4>
+<div class="revision">
+<p class="field-label">Before:</p>
+<blockquote>Please do not start leftover antibiotics at home.</blockquote>
+<p class="field-label">After:</p>
+<blockquote>Please do not squeeze or try to drain the lump, and do not start leftover antibiotics at home.</blockquote>
+<p><strong>Reason:</strong> Home-treatment risk: thick pus will not drain, and squeezing can spread infection or injure the guinea pig. Interim instruction was missing.</p>
+<p><strong>Source:</strong> Post's own statement that guinea pig pus is thick (Murphy 1991 and clinical experience); no new factual claim</p>
+</div>
+<h4 id="change-1-6">1.6 [triage]</h4>
+<div class="revision">
+<p class="field-label">Before:</p>
+<blockquote>Call the same day if your guinea pig:<br>
+<br>
+Is eating less, has fewer droppings, or has lost weight<br>
+Has a lump that is growing quickly, is hot, or has burst open<br>
+Is drooling, dropping food, or breathing with effort</blockquote>
+<p class="field-label">After:</p>
+<blockquote>Call right away if your guinea pig:<br>
+<br>
+Is breathing with effort, with the mouth open, or noisily<br>
+Has stopped eating or drinking<br>
+Is weak, lying on its side, or cold to the touch<br>
+<br>
+Call the same day if your guinea pig:<br>
+<br>
+Is eating less, has fewer droppings, or has lost weight<br>
+Has a lump that is growing quickly, is hot, or has burst open<br>
+Is drooling or dropping food</blockquote>
+<p><strong>Reason:</strong> Breathing difficulty and not eating moved from 'same day' to 'right away'; added collapse signs. Matches opening and the other guinea pig emergency posts.</p>
+<p><strong>Source:</strong> Triage consistency; Dr. Kopp style guide 12.2</p>
+</div>
+<h3 id="rabbit-emergency-kit">2. <a href="rabbit-emergency-kit.html">rabbit-emergency-kit</a>  (For Families)</h3>
+<p>Preview: <a href="rabbit-emergency-kit.html">https://cursor-review-drafts-2026-11-29-logankopp-com.dvm-fc8.workers.dev/blog/rabbit-emergency-kit.html</a></p>
+<h4 id="change-2-1">2.1 [triage]</h4>
+<div class="revision">
+<p class="field-label">Before:</p>
+<blockquote>Check the basics. Is your rabbit breathing normally? Eating? Passing droppings? Warm or cold to the touch? Weigh if you can.<br>
+Write down the time the problem started and what you have seen.<br>
+Call. Describe what you see. Your vet can tell you whether to come in now and how to transport your rabbit safely.</blockquote>
+<p class="field-label">After:</p>
+<blockquote>Check the basics quickly. Is your rabbit breathing normally? Eating? Passing droppings? Warm or cold to the touch? If your rabbit is struggling to breathe, bleeding heavily, or cannot stand, call and go now. Do not stop to weigh or take notes first.<br>
+Call. Describe what you see. Your vet can tell you whether to come in now and how to transport your rabbit safely.<br>
+Write down the time the problem started and what you have seen. Weigh your rabbit only if it will not delay leaving.</blockquote>
+<p><strong>Reason:</strong> Order of steps: the old order had families weighing and writing notes before calling, which delays care for a rabbit with breathing difficulty. Call now comes second, record keeping third.</p>
+<p><strong>Source:</strong> Triage consistency; Dr. Kopp style guide 12.2</p>
+</div>
+<h4 id="change-2-2">2.2 [triage]</h4>
+<div class="revision">
+<p class="field-label">Before:</p>
+<blockquote>Not eating, or eating much less, with fewer or smaller droppings</blockquote>
+<p class="field-label">After:</p>
+<blockquote>Not eating, eating much less, or passing fewer or smaller droppings</blockquote>
+<p><strong>Reason:</strong> 'with' made the list read as if a rabbit that is not eating but still passes droppings did not qualify. Opening says a rabbit that stops eating needs to be seen.</p>
+<p><strong>Source:</strong> Triage consistency</p>
+</div>
+<h4 id="change-2-3">2.3 [triage]</h4>
+<div class="revision">
+<p class="field-label">Before:</p>
+<blockquote>Sterile saline eye wash for flushing dust or hay from an eye</blockquote>
+<p class="field-label">After:</p>
+<blockquote>Sterile saline eye wash for flushing dust or hay from an eye. An eye that stays closed, red, or cloudy needs an exam.</blockquote>
+<p><strong>Reason:</strong> Home-treatment risk: eye wash in a kit can lead families to treat a corneal problem at home; no eye sign appeared in the 'needs a vet now' list.</p>
+<p><strong>Source:</strong> General veterinary guidance; no source cited in the post</p>
+</div>
+<h3 id="hamster-cheek-pouch-problems">3. <a href="hamster-cheek-pouch-problems.html">hamster-cheek-pouch-problems</a>  (For Families)</h3>
+<p>Preview: <a href="hamster-cheek-pouch-problems.html">https://cursor-review-drafts-2026-11-29-logankopp-com.dvm-fc8.workers.dev/blog/hamster-cheek-pouch-problems.html</a></p>
+<h4 id="change-3-1">3.1 [triage]</h4>
+<div class="revision">
+<p class="field-label">Before:</p>
+<blockquote>Tissue coming out of the mouth needs a same-day visit.</blockquote>
+<p class="field-label">After:</p>
+<blockquote>Tissue coming out of the mouth needs to be seen right away.</blockquote>
+<p><strong>Reason:</strong> Exposed, drying tissue is time-sensitive; wording now matches the 'Call right away' tier added at the end of the post.</p>
+<p><strong>Source:</strong> Triage consistency</p>
+</div>
+<h4 id="change-3-2">3.2 [triage]</h4>
+<div class="revision">
+<p class="field-label">Before:</p>
+<blockquote>keep your hamster in a clean carrier with paper towels instead of loose bedding, and come in the same day.</blockquote>
+<p class="field-label">After:</p>
+<blockquote>keep your hamster in a clean carrier with paper towels instead of loose bedding, and get to a veterinarian right away. Do not let this delay the trip. If it is after hours, call an emergency hospital that sees small exotic pets.</blockquote>
+<p><strong>Reason:</strong> Interim home instruction could be read as a reason to wait; opening, interim steps and closing now agree. After-hours option added because PLVH is not a 24-hour hospital.</p>
+<p><strong>Source:</strong> Triage consistency; house rule (no 24-hour emergency claim)</p>
+</div>
+<h4 id="change-3-3">3.3 [grammar]</h4>
+<div class="revision">
+<p class="field-label">Before:</p>
+<blockquote>Use paper-based nesting material, unscented paper torn into strips, or hay. Avoid cotton or synthetic fluff.</blockquote>
+<p class="field-label">After:</p>
+<blockquote>Use unscented paper torn into strips, paper-based bedding, or hay. Avoid cotton or synthetic fluff.</blockquote>
+<p><strong>Reason:</strong> Repetition ('paper-based nesting material, unscented paper').</p>
+<p><strong>Source:</strong> Style</p>
+</div>
+<h4 id="change-3-4">3.4 [triage]</h4>
+<div class="revision">
+<p class="field-label">Before:</p>
+<blockquote>Call the same day if your hamster:<br>
+<br>
+Has pink or red tissue coming out of the mouth<br>
+Has stopped eating or drinking<br>
+Has a swelling that is growing quickly, or seems very painful</blockquote>
+<p class="field-label">After:</p>
+<blockquote>Call right away if your hamster:<br>
+<br>
+Has pink or red tissue coming out of the mouth<br>
+<br>
+Call the same day if your hamster:<br>
+<br>
+Has stopped eating or drinking<br>
+Has a swelling that is growing quickly, or seems very painful</blockquote>
+<p><strong>Reason:</strong> Exposed tissue split into its own 'right away' tier so the opening, the interim instructions, and the closing triage agree.</p>
+<p><strong>Source:</strong> Triage consistency</p>
+</div>
+<h4 id="change-3-5">3.5 [triage]</h4>
+<div class="revision">
+<p class="field-label">Before:</p>
+<blockquote>Call right away if your hamster:<br>
+<br>
+Has pink or red tissue coming out of the mouth<br>
+<br>
+Call the same day if your hamster:<br>
+<br>
+Has stopped eating or drinking<br>
+Has a swelling that is growing quickly, or seems very painful</blockquote>
+<p class="field-label">After:</p>
+<blockquote>Call right away if your hamster:<br>
+<br>
+Has pink or red tissue coming out of the mouth<br>
+Has stopped eating or drinking<br>
+<br>
+Call the same day if your hamster has a swelling that is growing quickly or seems very painful.</blockquote>
+<p><strong>Reason:</strong> A hamster that has stopped eating or drinking is 'right away' in the hamster soft-food/dental draft ('Has not eaten anything in a day'); this draft now agrees.</p>
+<p><strong>Source:</strong> Triage consistency; Dr. Kopp style guide 12.2</p>
+</div>
+<h3 id="guinea-pig-gut-stasis-bloat">4. <a href="guinea-pig-gut-stasis-bloat.html">guinea-pig-gut-stasis-bloat</a>  (For Families)</h3>
+<p>Preview: <a href="guinea-pig-gut-stasis-bloat.html">https://cursor-review-drafts-2026-11-29-logankopp-com.dvm-fc8.workers.dev/blog/guinea-pig-gut-stasis-bloat.html</a></p>
+<h4 id="change-4-1">4.1 [triage]</h4>
+<div class="revision">
+<p class="field-label">Before:</p>
+<blockquote>Book a visit within a day or two if your guinea pig is eating a little less than normal, making smaller droppings, or losing weight.</blockquote>
+<p class="field-label">After:</p>
+<blockquote>Call the same day if your guinea pig is eating a little less than normal or making smaller droppings. Book a visit within a day or two if your guinea pig is losing weight but is otherwise eating and passing droppings normally.</blockquote>
+<p><strong>Reason:</strong> Opening says a guinea pig that eats less or makes smaller droppings needs a same-day visit; the closing list allowed 'a day or two' for the same signs. Closing triage now agrees with the opening.</p>
+<p><strong>Source:</strong> Triage consistency; Dr. Kopp style guide 12.2</p>
+</div>
+<h4 id="change-4-2">4.2 [accuracy]</h4>
+<div class="revision">
+<p class="field-label">Before:</p>
+<blockquote>Guinea pigs have the same hindgut fermenting system as rabbits, and when</blockquote>
+<p class="field-label">After:</p>
+<blockquote>Guinea pigs, like rabbits, ferment fiber in the hindgut, and when</blockquote>
+<p><strong>Reason:</strong> 'Same system as rabbits' overstates it; both are hindgut fermenters, but the anatomy and bacteria differ.</p>
+<p><strong>Source:</strong> General physiology; not cited in post (no source claim verified)</p>
+</div>
+<h3 id="rabbit-fly-strike">5. <a href="rabbit-fly-strike.html">rabbit-fly-strike</a>  (For Families)</h3>
+<p>Preview: <a href="rabbit-fly-strike.html">https://cursor-review-drafts-2026-11-29-logankopp-com.dvm-fc8.workers.dev/blog/rabbit-fly-strike.html</a></p>
+<h4 id="change-5-1">5.1 [triage]</h4>
+<div class="revision">
+<p class="field-label">Before:</p>
+<blockquote>If you can see maggots on the surface of the fur and your rabbit tolerates it, you can pick some off with tweezers while you get ready to leave. Don't let this delay the trip.</blockquote>
+<p class="field-label">After:</p>
+<blockquote>Do not spend time picking maggots off. The ones under the skin matter most, and a struggling rabbit in shock can get worse. Get your rabbit to a veterinarian.</blockquote>
+<p><strong>Reason:</strong> Home-treatment/delay risk: the original invited families to start removing maggots at home. Replaced with a go-now instruction. Flagged for Dr. Kopp to confirm because it is a clinic recommendation.</p>
+<p><strong>Source:</strong> Triage consistency; the post's own clinic section (clipping, sedation or anesthesia to find every maggot)</p>
+</div>
+<h4 id="change-5-2">5.2 [tone]</h4>
+<div class="revision">
+<p class="field-label">Before:</p>
+<blockquote>This is not the same as fly strike, but it does need to be removed by a veterinarian.</blockquote>
+<p class="field-label">After:</p>
+<blockquote>This is a different problem from fly strike, and it needs to be removed by a veterinarian.</blockquote>
+<p><strong>Reason:</strong> Contrast line.</p>
+<p><strong>Source:</strong> Dr. Kopp style guide sections 3 and 20 (no contrast lines)</p>
+</div>
+<h3 id="male-ferret-straining-to-urinate">6. <a href="male-ferret-straining-to-urinate.html">male-ferret-straining-to-urinate</a>  (For Families)</h3>
+<p>Preview: <a href="male-ferret-straining-to-urinate.html">https://cursor-review-drafts-2026-11-29-logankopp-com.dvm-fc8.workers.dev/blog/male-ferret-straining-to-urinate.html</a></p>
+<h4 id="change-6-1">6.1 [denominator]</h4>
+<div class="revision">
+<p class="field-label">Before:</p>
+<blockquote>compared with 27% from Europe and Asia.</blockquote>
+<p class="field-label">After:</p>
+<blockquote>compared with 27% of the 41 submissions from Europe and Asia.</blockquote>
+<p><strong>Reason:</strong> Denominator: only 41 submissions came from Europe and Asia (11/41), so the comparison rests on a small group.</p>
+<p><strong>Source:</strong> Hanak 2021, JAVMA 259(7):757-763, <a href="https://pubmed.ncbi.nlm.nih.gov/34516262/">https://pubmed.ncbi.nlm.nih.gov/34516262/</a> (abstract only)</p>
+</div>
+<h4 id="change-6-2">6.2 [accuracy]</h4>
+<div class="revision">
+<p class="field-label">Before:</p>
+<blockquote>found cystine stones much more often in males than in females, and all of them were in the bladder or urethra, not the kidneys.</blockquote>
+<p class="field-label">After:</p>
+<blockquote>found that 54 of the 70 cystine stones came from male ferrets, and none came from the kidneys or ureters.</blockquote>
+<p><strong>Reason:</strong> Original implied a rate comparison; the abstract gives counts (54 male, 16 female cystine stones; all from bladder/urethra or voided).</p>
+<p><strong>Source:</strong> Nwaokorie 2013, JAVMA 242(8):1099-1103, <a href="https://pubmed.ncbi.nlm.nih.gov/23547673/">https://pubmed.ncbi.nlm.nih.gov/23547673/</a> (abstract only)</p>
+</div>
+<h4 id="change-6-3">6.3 [accuracy]</h4>
+<div class="revision">
+<p class="field-label">Before:</p>
+<blockquote>Researchers suspect an inherited tendency, as in dogs, and diet may play a role.</blockquote>
+<p class="field-label">After:</p>
+<blockquote>Researchers suspect an inherited tendency, as in dogs.</blockquote>
+<p><strong>Reason:</strong> 'Diet may play a role' is not supported by the abstracts reviewed (Pacheco 2020, Nwaokorie 2013, Hanak 2021).</p>
+<p><strong>Source:</strong> Pacheco 2020, Vet Clin North Am Exot Anim Pract 23(2):309-319, <a href="https://pubmed.ncbi.nlm.nih.gov/32327038/">https://pubmed.ncbi.nlm.nih.gov/32327038/</a> (abstract only)</p>
+</div>
+<h4 id="change-6-4">6.4 [accuracy]</h4>
+<div class="revision">
+<p class="field-label">Before:</p>
+<blockquote>at three US veterinary schools,</blockquote>
+<p class="field-label">After:</p>
+<blockquote>at three US academic institutions,</blockquote>
+<p><strong>Reason:</strong> Abstract says '3 academic institutions'; 'veterinary schools' is not stated.</p>
+<p><strong>Source:</strong> O'Malley 2026, JAVMA 264(12), <a href="https://pubmed.ncbi.nlm.nih.gov/42674007/">https://pubmed.ncbi.nlm.nih.gov/42674007/</a> (abstract only)</p>
+</div>
+<h4 id="change-6-5">6.5 [denominator]</h4>
+<div class="revision">
+<p class="field-label">Before:</p>
+<blockquote>About a third of the ferrets with follow-up blocked again.</blockquote>
+<p class="field-label">After:</p>
+<blockquote>Of the 19 ferrets with follow-up information, 6 blocked again.</blockquote>
+<p><strong>Reason:</strong> Denominator: recurrence was 31.6% (6/19), a small group.</p>
+<p><strong>Source:</strong> O'Malley 2026, JAVMA 264(12), <a href="https://pubmed.ncbi.nlm.nih.gov/42674007/">https://pubmed.ncbi.nlm.nih.gov/42674007/</a> (abstract only)</p>
+</div>
+<h4 id="change-6-6">6.6 [accuracy]</h4>
+<div class="revision">
+<p class="field-label">Before:</p>
+<blockquote>Ferrets that were euthanized had a lower body temperature when they arrived than ferrets that survived, and a low temperature is a sign of a very sick ferret. That is one more reason to call as soon as you see straining.</blockquote>
+<p class="field-label">After:</p>
+<blockquote>Ferrets that were euthanized had a lower body temperature when they arrived (median 98 °F) than ferrets that survived to go home (median 99.4 °F). That is one more reason not to wait once you see straining.</blockquote>
+<p><strong>Reason:</strong> Overstated: the study reports only a median difference (36.7 vs 37.4 °C); it does not call a particular temperature a sign of a very sick ferret.</p>
+<p><strong>Source:</strong> O'Malley 2026, JAVMA 264(12), <a href="https://pubmed.ncbi.nlm.nih.gov/42674007/">https://pubmed.ncbi.nlm.nih.gov/42674007/</a> (abstract only)</p>
+</div>
+<h3 id="heat-stroke-rabbits-chinchillas-tennessee">7. <a href="heat-stroke-rabbits-chinchillas-tennessee.html">heat-stroke-rabbits-chinchillas-tennessee</a>  (For Families)</h3>
+<p>Preview: <a href="heat-stroke-rabbits-chinchillas-tennessee.html">https://cursor-review-drafts-2026-11-29-logankopp-com.dvm-fc8.workers.dev/blog/heat-stroke-rabbits-chinchillas-tennessee.html</a></p>
+<h4 id="change-7-1">7.1 [triage]</h4>
+<div class="revision">
+<p class="field-label">Before:</p>
+<blockquote>What happens at the clinic</blockquote>
+<p class="field-label">After:</p>
+<blockquote>When to call<br>
+Cool your pet right away at any sign of overheating. Call right away, and keep cooling, if your pet:<br>
+<br>
+Is breathing with an open mouth or breathing hard<br>
+Is drooling, weak, stumbling, or lying on the side<br>
+Has had a seizure or collapsed<br>
+Still has early signs after being moved somewhere cool<br>
+<br>
+Call the same day if your pet seemed overheated but recovered, especially if they are eating less or making fewer droppings afterward.<br>
+What happens at the clinic</blockquote>
+<p><strong>Reason:</strong> This post had no 'When to call' section and did not say that early signs that persist after cooling need a veterinarian. Added a section that mirrors the guinea pig heat stroke draft and the post's own statement that severe signs need an exam even if the pet looks better.</p>
+<p><strong>Source:</strong> Consistency with guinea-pig-heat-stroke draft and the post's own text</p>
+</div>
+<h3 id="guinea-pig-heat-stroke-tennessee-summer">8. <a href="guinea-pig-heat-stroke-tennessee-summer.html">guinea-pig-heat-stroke-tennessee-summer</a>  (For Families)</h3>
+<p>Preview: <a href="guinea-pig-heat-stroke-tennessee-summer.html">https://cursor-review-drafts-2026-11-29-logankopp-com.dvm-fc8.workers.dev/blog/guinea-pig-heat-stroke-tennessee-summer.html</a></p>
+<h4 id="change-8-1">8.1 [triage]</h4>
+<div class="revision">
+<p class="field-label">Before:</p>
+<blockquote>Call right away, and start cooling, if your guinea pig:<br>
+<br>
+Is breathing with an open mouth or breathing hard</blockquote>
+<p class="field-label">After:</p>
+<blockquote>Call right away, and keep cooling, if your guinea pig:<br>
+<br>
+Still has early signs after being moved somewhere cool<br>
+Is breathing with an open mouth or breathing hard</blockquote>
+<p><strong>Reason:</strong> Early signs that persist after cooling had no instruction; added to the 'call right away' tier. Also 'start cooling' changed to 'keep cooling' because cooling has already begun by this point.</p>
+<p><strong>Source:</strong> Triage consistency</p>
+</div>
+<h3 id="rabbit-stasis-obstruction-liver-lobe-torsion">9. <a href="rabbit-stasis-obstruction-liver-lobe-torsion.html">rabbit-stasis-obstruction-liver-lobe-torsion</a>  (For Families)</h3>
+<p>Preview: <a href="rabbit-stasis-obstruction-liver-lobe-torsion.html">https://cursor-review-drafts-2026-11-29-logankopp-com.dvm-fc8.workers.dev/blog/rabbit-stasis-obstruction-liver-lobe-torsion.html</a></p>
+<h4 id="change-9-1">9.1 [triage]</h4>
+<div class="revision">
+<p class="field-label">Before:</p>
+<blockquote>a rabbit that suddenly stops eating, stops passing droppings, and seems quiet, hunched, or bloated should be seen the same day rather than watched overnight.</blockquote>
+<p class="field-label">After:</p>
+<blockquote>a rabbit that suddenly stops eating, stops passing droppings, or seems quiet, hunched, or bloated should be seen right away rather than watched overnight.</blockquote>
+<p><strong>Reason:</strong> 'and' read as if all three signs were required; 'the same day' was also softer than the closing ('Call right away').</p>
+<p><strong>Source:</strong> Triage consistency</p>
+</div>
+<h4 id="change-9-2">9.2 [denominator]</h4>
+<div class="revision">
+<p class="field-label">Before:</p>
+<blockquote>A large study of hospitalized rabbits found that rabbits with a low temperature on arrival were more likely to die,</blockquote>
+<p class="field-label">After:</p>
+<blockquote>A study of 316 hospitalized rabbits found that rabbits with a low temperature on arrival were about three times as likely to die,</blockquote>
+<p><strong>Reason:</strong> Added denominator and effect size (relative risk 3.09, 95% CI 2.17 to 4.39 for death before or within 1 week of discharge).</p>
+<p><strong>Source:</strong> Di Girolamo et al. 2016, JAVMA 248(3):288-297, <a href="https://pubmed.ncbi.nlm.nih.gov/26799108/">https://pubmed.ncbi.nlm.nih.gov/26799108/</a> (abstract only)</p>
+</div>
+<h4 id="change-9-3">9.3 [denominator]</h4>
+<div class="revision">
+<p class="field-label">Before:</p>
+<blockquote>In one large study, rabbits with a confirmed blockage had much higher blood sugar on average than rabbits with simple stasis,</blockquote>
+<p class="field-label">After:</p>
+<blockquote>In a study of 907 rabbits, the 18 with a confirmed blockage had a much higher average blood sugar (about 445 mg/dL) than the 51 with confirmed gut stasis (about 153 mg/dL),</blockquote>
+<p><strong>Reason:</strong> Added denominators and values; study reports 24.7 vs 8.5 mmol/L (converted at 18.02 mg/dL per mmol/L). The comparison groups are small.</p>
+<p><strong>Source:</strong> Harcourt-Brown &amp; Harcourt-Brown 2012, Vet Rec 170(26):674, <a href="https://pubmed.ncbi.nlm.nih.gov/22659922/">https://pubmed.ncbi.nlm.nih.gov/22659922/</a> (abstract only)</p>
+</div>
+<h3 id="low-stress-handling-rabbits-guinea-pigs">10. <a href="low-stress-handling-rabbits-guinea-pigs.html">low-stress-handling-rabbits-guinea-pigs</a>  (For Families)</h3>
+<p>Preview: <a href="low-stress-handling-rabbits-guinea-pigs.html">https://cursor-review-drafts-2026-11-29-logankopp-com.dvm-fc8.workers.dev/blog/low-stress-handling-rabbits-guinea-pigs.html</a></p>
+<h4 id="change-10-1">10.1 [triage]</h4>
+<div class="revision">
+<p class="field-label">Before:</p>
+<blockquote>Call the same day if your pet:<br>
+<br>
+Was dropped or fell and is now not moving normally<br>
+Is dragging the back legs after a struggle<br>
+Is breathing hard or seems weak after handling</blockquote>
+<p class="field-label">After:</p>
+<blockquote>Call right away if your pet:<br>
+<br>
+Is breathing hard or seems weak after handling<br>
+Is dragging the back legs after a struggle<br>
+Was dropped or fell and is now not moving normally</blockquote>
+<p><strong>Reason:</strong> Breathing difficulty, weakness, and a possible back injury were listed as same-day; these are urgent, and the rabbit hind-end weakness and fast-breathing drafts already say 'right away'.</p>
+<p><strong>Source:</strong> Triage consistency; Dr. Kopp style guide 12.2</p>
+</div>
+<h4 id="change-10-2">10.2 [tone]</h4>
+<div class="revision">
+<p class="field-label">Before:</p>
+<blockquote>In these species, stress is not only behavioral; it is physiological.</blockquote>
+<p class="field-label">After:</p>
+<blockquote>In these species, stress affects the body as well as behavior.</blockquote>
+<p><strong>Reason:</strong> Contrast line.</p>
+<p><strong>Source:</strong> Dr. Kopp style guide sections 3 and 20 (no contrast lines)</p>
+</div>
+<h3 id="rabbit-thymoma-breathing-bulging-eyes">11. <a href="rabbit-thymoma-breathing-bulging-eyes.html">rabbit-thymoma-breathing-bulging-eyes</a>  (For Families)</h3>
+<p>Preview: <a href="rabbit-thymoma-breathing-bulging-eyes.html">https://cursor-review-drafts-2026-11-29-logankopp-com.dvm-fc8.workers.dev/blog/rabbit-thymoma-breathing-bulging-eyes.html</a></p>
+<h4 id="change-11-1">11.1 [triage]</h4>
+<div class="revision">
+<p class="field-label">Before:</p>
+<blockquote>and a rabbit with any of these signs should be examined soon. A rabbit breathing with its mouth open needs to be seen right away.</blockquote>
+<p class="field-label">After:</p>
+<blockquote>and a rabbit with any of these signs should be examined soon. A rabbit that is breathing hard at rest or breathing with its mouth open needs to be seen right away.</blockquote>
+<p><strong>Reason:</strong> Opening put 'harder breathing' in the 'soon' tier; the fast/labored breathing draft treats labored breathing as an emergency.</p>
+<p><strong>Source:</strong> Triage consistency; Dr. Kopp style guide 12.2</p>
+</div>
+<h4 id="change-11-2">11.2 [triage]</h4>
+<div class="revision">
+<p class="field-label">Before:</p>
+<blockquote>Breathes with the mouth open or has a blue or gray tongue or lips</blockquote>
+<p class="field-label">After:</p>
+<blockquote>Breathes with the mouth open, is breathing hard at rest, or has a blue or gray tongue or lips</blockquote>
+<p><strong>Reason:</strong> Closing triage now matches the revised opening and the fast/labored breathing draft.</p>
+<p><strong>Source:</strong> Triage consistency; Dr. Kopp style guide 12.2</p>
+</div>
+<h3 id="rat-heart-disease-older-rats">12. <a href="rat-heart-disease-older-rats.html">rat-heart-disease-older-rats</a>  (For Families)</h3>
+<p>Preview: <a href="rat-heart-disease-older-rats.html">https://cursor-review-drafts-2026-11-29-logankopp-com.dvm-fc8.workers.dev/blog/rat-heart-disease-older-rats.html</a></p>
+<h4 id="change-12-1">12.1 [triage]</h4>
+<div class="revision">
+<p class="field-label">Before:</p>
+<blockquote>and the same day if the breathing is labored.</blockquote>
+<p class="field-label">After:</p>
+<blockquote>and right away if the breathing is labored.</blockquote>
+<p><strong>Reason:</strong> Open-mouth or labored breathing is an emergency; the closing list had it as same-day.</p>
+<p><strong>Source:</strong> Triage consistency; Dr. Kopp style guide 12.2</p>
+</div>
+<h4 id="change-12-2">12.2 [triage]</h4>
+<div class="revision">
+<p class="field-label">Before:</p>
+<blockquote>Call the same day if your rat:<br>
+<br>
+Is breathing with an open mouth, with effort, or much faster than usual<br>
+Has blue or very pale feet, nose, or tail<br>
+Is weak, collapsed, or not eating<br>
+Has a belly that is swelling quickly</blockquote>
+<p class="field-label">After:</p>
+<blockquote>Call right away if your rat:<br>
+<br>
+Is breathing with an open mouth, with effort, or much faster than usual<br>
+Has blue or very pale feet, nose, or tail<br>
+Is weak, collapsed, or not eating<br>
+Has a belly that is swelling quickly</blockquote>
+<p><strong>Reason:</strong> Labored or open-mouth breathing, cyanosis, and collapse changed from 'same day' to 'right away'.</p>
+<p><strong>Source:</strong> Triage consistency; Dr. Kopp style guide 12.2</p>
+</div>
+<h4 id="change-12-3">12.3 [tone]</h4>
+<div class="revision">
+<p class="field-label">Before:</p>
+<blockquote>may have heart disease, not just a respiratory infection.</blockquote>
+<p class="field-label">After:</p>
+<blockquote>may have heart disease instead of, or along with, a respiratory infection.</blockquote>
+<p><strong>Reason:</strong> Contrast line.</p>
+<p><strong>Source:</strong> Dr. Kopp style guide sections 3 and 20 (no contrast lines)</p>
+</div>
+<h3 id="rabbit-weight-loss-causes">13. <a href="rabbit-weight-loss-causes.html">rabbit-weight-loss-causes</a>  (For Families)</h3>
+<p>Preview: <a href="rabbit-weight-loss-causes.html">https://cursor-review-drafts-2026-11-29-logankopp-com.dvm-fc8.workers.dev/blog/rabbit-weight-loss-causes.html</a></p>
+<h4 id="change-13-1">13.1 [triage]</h4>
+<div class="revision">
+<p class="field-label">Before:</p>
+<blockquote>or the same day if it has stopped eating.</blockquote>
+<p class="field-label">After:</p>
+<blockquote>or right away if it has stopped eating.</blockquote>
+<p><strong>Reason:</strong> Closing list says 'Call right away' for a rabbit/guinea pig that has stopped eating; opening said 'the same day'.</p>
+<p><strong>Source:</strong> Triage consistency; Dr. Kopp style guide 12.2</p>
+</div>
+<h3 id="guinea-pig-weight-loss-causes">14. <a href="guinea-pig-weight-loss-causes.html">guinea-pig-weight-loss-causes</a>  (For Families)</h3>
+<p>Preview: <a href="guinea-pig-weight-loss-causes.html">https://cursor-review-drafts-2026-11-29-logankopp-com.dvm-fc8.workers.dev/blog/guinea-pig-weight-loss-causes.html</a></p>
+<h4 id="change-14-1">14.1 [triage]</h4>
+<div class="revision">
+<p class="field-label">Before:</p>
+<blockquote>or the same day if it has stopped eating.</blockquote>
+<p class="field-label">After:</p>
+<blockquote>or right away if it has stopped eating.</blockquote>
+<p><strong>Reason:</strong> Closing list says 'Call right away' for a rabbit/guinea pig that has stopped eating; opening said 'the same day'.</p>
+<p><strong>Source:</strong> Triage consistency; Dr. Kopp style guide 12.2</p>
+</div>
+<h3 id="guinea-pig-red-crusted-eyes-pea-eye">15. <a href="guinea-pig-red-crusted-eyes-pea-eye.html">guinea-pig-red-crusted-eyes-pea-eye</a>  (For Families)</h3>
+<p>Preview: <a href="guinea-pig-red-crusted-eyes-pea-eye.html">https://cursor-review-drafts-2026-11-29-logankopp-com.dvm-fc8.workers.dev/blog/guinea-pig-red-crusted-eyes-pea-eye.html</a></p>
+<h4 id="change-15-1">15.1 [triage]</h4>
+<div class="revision">
+<p class="field-label">Before:</p>
+<blockquote>points to infection, injury, or dental disease, and should be seen within a day or two.</blockquote>
+<p class="field-label">After:</p>
+<blockquote>points to infection, injury, or dental disease. Squinting, a cloudy spot, or a bulging eye should be seen the same day, and milder redness or discharge within a few days.</blockquote>
+<p><strong>Reason:</strong> Opening said 'within a day or two' for signs the closing list sends to same-day care.</p>
+<p><strong>Source:</strong> Triage consistency; Dr. Kopp style guide 12.2</p>
+</div>
+<h4 id="change-15-2">15.2 [triage]</h4>
+<div class="revision">
+<p class="field-label">Before:</p>
+<blockquote>Call the same day if your guinea pig:<br>
+<br>
+Is squinting or holding an eye shut</blockquote>
+<p class="field-label">After:</p>
+<blockquote>Call right away if your guinea pig is breathing with effort or has stopped eating.<br>
+Call the same day if your guinea pig:<br>
+<br>
+Is squinting or holding an eye shut</blockquote>
+<p><strong>Reason:</strong> Labored breathing was listed only as a same-day sign when combined with eye discharge; stated alone it should be 'right away', matching the other guinea pig drafts.</p>
+<p><strong>Source:</strong> Triage consistency; Dr. Kopp style guide 12.2</p>
+</div>
+<h4 id="change-15-3">15.3 [triage]</h4>
+<div class="revision">
+<p class="field-label">Before:</p>
+<blockquote>Has eye discharge along with sneezing, labored breathing, or poor appetite</blockquote>
+<p class="field-label">After:</p>
+<blockquote>Has eye discharge along with sneezing or poor appetite</blockquote>
+<p><strong>Reason:</strong> Labored breathing now has its own 'right away' line.</p>
+<p><strong>Source:</strong> Triage consistency; Dr. Kopp style guide 12.2</p>
+</div>
+<h3 id="hedgehog-oral-tumors-drooling">16. <a href="hedgehog-oral-tumors-drooling.html">hedgehog-oral-tumors-drooling</a>  (For Families)</h3>
+<p>Preview: <a href="hedgehog-oral-tumors-drooling.html">https://cursor-review-drafts-2026-11-29-logankopp-com.dvm-fc8.workers.dev/blog/hedgehog-oral-tumors-drooling.html</a></p>
+<h4 id="change-16-1">16.1 [triage]</h4>
+<div class="revision">
+<p class="field-label">Before:</p>
+<blockquote>Call the same day if your hedgehog:<br>
+<br>
+Has stopped eating<br>
+Is bleeding from the mouth<br>
+Has a swelling that is growing quickly or affects breathing</blockquote>
+<p class="field-label">After:</p>
+<blockquote>Call right away if your hedgehog has a swelling that affects breathing.<br>
+Call the same day if your hedgehog:<br>
+<br>
+Has stopped eating<br>
+Is bleeding from the mouth<br>
+Has a swelling that is growing quickly</blockquote>
+<p><strong>Reason:</strong> Breathing difficulty split out to the 'right away' tier.</p>
+<p><strong>Source:</strong> Triage consistency; Dr. Kopp style guide 12.2</p>
+</div>
+<h3 id="guinea-pig-boar-perineal-sac-impaction">17. <a href="guinea-pig-boar-perineal-sac-impaction.html">guinea-pig-boar-perineal-sac-impaction</a>  (For Families)</h3>
+<p>Preview: <a href="guinea-pig-boar-perineal-sac-impaction.html">https://cursor-review-drafts-2026-11-29-logankopp-com.dvm-fc8.workers.dev/blog/guinea-pig-boar-perineal-sac-impaction.html</a></p>
+<h4 id="change-17-1">17.1 [triage]</h4>
+<div class="revision">
+<p class="field-label">Before:</p>
+<blockquote>Call the same day if your guinea pig:<br>
+<br>
+Has stopped eating or has very few droppings<br>
+Has bleeding, an open sore, or severe swelling in the area<br>
+Seems painful, weak, or quiet</blockquote>
+<p class="field-label">After:</p>
+<blockquote>Call right away if your guinea pig:<br>
+<br>
+Has stopped eating or has very few droppings<br>
+Seems weak, cold, or is lying on its side<br>
+<br>
+Call the same day if your guinea pig has bleeding, an open sore, or severe swelling in the area, or seems painful or quiet.</blockquote>
+<p><strong>Reason:</strong> A guinea pig that has stopped eating or is weak is 'right away' in the guinea pig gut slowdown and weight loss drafts; this draft had it as same-day.</p>
+<p><strong>Source:</strong> Triage consistency; Dr. Kopp style guide 12.2</p>
+</div>
+<h3 id="rat-red-tears-porphyrin">18. <a href="rat-red-tears-porphyrin.html">rat-red-tears-porphyrin</a>  (For Families)</h3>
+<p>Preview: <a href="rat-red-tears-porphyrin.html">https://cursor-review-drafts-2026-11-29-logankopp-com.dvm-fc8.workers.dev/blog/rat-red-tears-porphyrin.html</a></p>
+<h4 id="change-18-1">18.1 [triage]</h4>
+<div class="revision">
+<p class="field-label">Before:</p>
+<blockquote>Call the same day if your rat:<br>
+<br>
+Is breathing with effort, with the mouth open, or with loud noises<br>
+Has stopped eating or seems weak<br>
+Has a head tilt, is circling, or is losing balance<br>
+Has bright red bleeding from the nose</blockquote>
+<p class="field-label">After:</p>
+<blockquote>Call right away if your rat:<br>
+<br>
+Is breathing with effort, with the mouth open, or with loud noises<br>
+Has stopped eating or seems weak<br>
+Has a head tilt, is circling, or is losing balance<br>
+Has bright red bleeding from the nose</blockquote>
+<p><strong>Reason:</strong> Breathing difficulty, head tilt, and not eating are 'right away' in the rat respiratory infection draft; this draft had them as same-day.</p>
+<p><strong>Source:</strong> Triage consistency; Dr. Kopp style guide 12.2</p>
+</div>
+<h3 id="rat-pituitary-tumor-signs">19. <a href="rat-pituitary-tumor-signs.html">rat-pituitary-tumor-signs</a>  (For Families)</h3>
+<p>Preview: <a href="rat-pituitary-tumor-signs.html">https://cursor-review-drafts-2026-11-29-logankopp-com.dvm-fc8.workers.dev/blog/rat-pituitary-tumor-signs.html</a></p>
+<h4 id="change-19-1">19.1 [triage]</h4>
+<div class="revision">
+<p class="field-label">Before:</p>
+<blockquote>Call the same day if your rat:</blockquote>
+<p class="field-label">After:</p>
+<blockquote>Call right away if your rat:</blockquote>
+<p><strong>Reason:</strong> Rolling, falling, or a sudden head tilt in a rat are 'right away' in the rat respiratory infection draft.</p>
+<p><strong>Source:</strong> Triage consistency; Dr. Kopp style guide 12.2</p>
+</div>
+<h3 id="gerbil-sore-nose-scent-gland">20. <a href="gerbil-sore-nose-scent-gland.html">gerbil-sore-nose-scent-gland</a>  (For Families)</h3>
+<p>Preview: <a href="gerbil-sore-nose-scent-gland.html">https://cursor-review-drafts-2026-11-29-logankopp-com.dvm-fc8.workers.dev/blog/gerbil-sore-nose-scent-gland.html</a></p>
+<h4 id="change-20-1">20.1 [triage]</h4>
+<div class="revision">
+<p class="field-label">Before:</p>
+<blockquote>Call the same day if your gerbil:<br>
+<br>
+Has a bleeding sore on the belly<br>
+Has stopped eating or drinking<br>
+Has a swollen face or eye, or is breathing with effort</blockquote>
+<p class="field-label">After:</p>
+<blockquote>Call right away if your gerbil is breathing with effort.<br>
+Call the same day if your gerbil:<br>
+<br>
+Has a bleeding sore on the belly<br>
+Has stopped eating or drinking<br>
+Has a swollen face or eye</blockquote>
+<p><strong>Reason:</strong> Breathing difficulty moved to 'right away'.</p>
+<p><strong>Source:</strong> Triage consistency; Dr. Kopp style guide 12.2</p>
+</div>
+<h3 id="ferret-coughing-fast-breathing">21. <a href="ferret-coughing-fast-breathing.html">ferret-coughing-fast-breathing</a>  (For Families)</h3>
+<p>Preview: <a href="ferret-coughing-fast-breathing.html">https://cursor-review-drafts-2026-11-29-logankopp-com.dvm-fc8.workers.dev/blog/ferret-coughing-fast-breathing.html</a></p>
+<h4 id="change-21-1">21.1 [triage]</h4>
+<div class="revision">
+<p class="field-label">Before:</p>
+<blockquote>and labored breathing needs one today.</blockquote>
+<p class="field-label">After:</p>
+<blockquote>and labored breathing needs one right away.</blockquote>
+<p><strong>Reason:</strong> Opening said 'today'; the closing list says 'Call right away' for labored breathing.</p>
+<p><strong>Source:</strong> Triage consistency; Dr. Kopp style guide 12.2</p>
+</div>
+<h4 id="change-21-2">21.2 [triage]</h4>
+<div class="revision">
+<p class="field-label">Before:</p>
+<blockquote>Most otherwise healthy adult ferrets recover with supportive care at home.</blockquote>
+<p class="field-label">After:</p>
+<blockquote>Most otherwise healthy adult ferrets recover with supportive care, but flu cannot be told apart from heart disease, pneumonia, or distemper at home, so a coughing ferret should still be examined.</blockquote>
+<p><strong>Reason:</strong> 'Recover with supportive care at home' conflicts with the opening ('a cough that keeps coming back needs a vet visit') and could be read as permission to treat at home.</p>
+<p><strong>Source:</strong> Triage consistency; Dr. Kopp style guide 12.2</p>
+</div>
+<h4 id="change-21-3">21.3 [house-rule]</h4>
+<div class="revision">
+<p class="field-label">Before:</p>
+<blockquote>until you are better. My post on</blockquote>
+<p class="field-label">After:</p>
+<blockquote>until you are better. If you are sick, talk with your own physician. My post on</blockquote>
+<p><strong>Reason:</strong> House rule: family zoonosis content sends human illness to the person's own physician.</p>
+<p><strong>Source:</strong> House rule (zoonosis)</p>
+</div>
+<h3 id="small-pet-online-advice-species-risks">22. <a href="small-pet-online-advice-species-risks.html">small-pet-online-advice-species-risks</a>  (For Families)</h3>
+<p>Preview: <a href="small-pet-online-advice-species-risks.html">https://cursor-review-drafts-2026-11-29-logankopp-com.dvm-fc8.workers.dev/blog/small-pet-online-advice-species-risks.html</a></p>
+<h4 id="change-22-1">22.1 [accuracy]</h4>
+<div class="revision">
+<p class="field-label">Before:</p>
+<blockquote>Most ferrets reported with ibuprofen poisoning develop neurologic signs, and a single 200 mg tablet can be fatal.</blockquote>
+<p class="field-label">After:</p>
+<blockquote>Ibuprofen can cause severe poisoning in ferrets, with neurologic signs, coma, and death reported.</blockquote>
+<p><strong>Reason:</strong> Could not verify 'most ferrets ... develop neurologic signs' or the '200 mg tablet' figure from the abstracts I could open; replaced with what the abstracts support. Restore the original only if you have the full-text source.</p>
+<p><strong>Source:</strong> Gardiner &amp; Stern 2027, Vet Clin North Am Exot Anim Pract 30(1):47-63, <a href="https://pubmed.ncbi.nlm.nih.gov/42431758/">https://pubmed.ncbi.nlm.nih.gov/42431758/</a> (abstract only); case report: Acute ibuprofen toxicosis in a ferret, <a href="https://pubmed.ncbi.nlm.nih.gov/10800514/">https://pubmed.ncbi.nlm.nih.gov/10800514/</a> (abstract only)</p>
+</div>
+<h4 id="change-22-2">22.2 [triage]</h4>
+<div class="revision">
+<p class="field-label">Before:</p>
+<blockquote>A rabbit that is not eating or not producing droppings should be seen the same day.</blockquote>
+<p class="field-label">After:</p>
+<blockquote>A rabbit that is not eating or not producing droppings should be seen right away.</blockquote>
+<p><strong>Reason:</strong> The same post's 'call right away' list and the other rabbit drafts use 'right away' for this sign.</p>
+<p><strong>Source:</strong> Triage consistency; Dr. Kopp style guide 12.2</p>
+</div>
+<h3 id="rabbit-wet-chin-drooling">23. <a href="rabbit-wet-chin-drooling.html">rabbit-wet-chin-drooling</a>  (For Families)</h3>
+<p>Preview: <a href="rabbit-wet-chin-drooling.html">https://cursor-review-drafts-2026-11-29-logankopp-com.dvm-fc8.workers.dev/blog/rabbit-wet-chin-drooling.html</a></p>
+<h4 id="change-23-1">23.1 [tone]</h4>
+<div class="revision">
+<p class="field-label">Before:</p>
+<blockquote>Watch how your rabbit eats, not just whether the bowl is empty.</blockquote>
+<p class="field-label">After:</p>
+<blockquote>Watch how your rabbit eats, including whether it drops food or chews on one side.</blockquote>
+<p><strong>Reason:</strong> Contrast line ('not just') removed; the replacement describes what to look for.</p>
+<p><strong>Source:</strong> Dr. Kopp style guide sections 3 and 20 (no contrast lines)</p>
+</div>
+<h3 id="rabbit-housing-flooring-feet">24. <a href="rabbit-housing-flooring-feet.html">rabbit-housing-flooring-feet</a>  (For Families)</h3>
+<p>Preview: <a href="rabbit-housing-flooring-feet.html">https://cursor-review-drafts-2026-11-29-logankopp-com.dvm-fc8.workers.dev/blog/rabbit-housing-flooring-feet.html</a></p>
+<h4 id="change-24-1">24.1 [tone]</h4>
+<div class="revision">
+<p class="field-label">Before:</p>
+<blockquote>, available all the time, not just during playtime.</blockquote>
+<p class="field-label">After:</p>
+<blockquote>, available all the time.</blockquote>
+<p><strong>Reason:</strong> Contrast line; 'available all the time' already carries the meaning.</p>
+<p><strong>Source:</strong> Dr. Kopp style guide sections 3 and 20 (no contrast lines)</p>
+</div>
+<h3 id="chinchilla-fur-slip-fur-chewing">25. <a href="chinchilla-fur-slip-fur-chewing.html">chinchilla-fur-slip-fur-chewing</a>  (For Families)</h3>
+<p>Preview: <a href="chinchilla-fur-slip-fur-chewing.html">https://cursor-review-drafts-2026-11-29-logankopp-com.dvm-fc8.workers.dev/blog/chinchilla-fur-slip-fur-chewing.html</a></p>
+<h4 id="change-25-1">25.1 [tone]</h4>
+<div class="revision">
+<p class="field-label">Before:</p>
+<blockquote>Fur slip is not an illness, but it tells you the handling was frightening for your chinchilla.</blockquote>
+<p class="field-label">After:</p>
+<blockquote>Fur slip is not an illness. It tells you the handling was frightening for your chinchilla.</blockquote>
+<p><strong>Reason:</strong> Contrast line split into two plain statements.</p>
+<p><strong>Source:</strong> Dr. Kopp style guide sections 3 and 20 (no contrast lines)</p>
+</div>
+<h3 id="rabbit-facial-swelling-dental-abscess">26. <a href="rabbit-facial-swelling-dental-abscess.html">rabbit-facial-swelling-dental-abscess</a>  (For Families)</h3>
+<p>Preview: <a href="rabbit-facial-swelling-dental-abscess.html">https://cursor-review-drafts-2026-11-29-logankopp-com.dvm-fc8.workers.dev/blog/rabbit-facial-swelling-dental-abscess.html</a></p>
+<h4 id="change-26-1">26.1 [house-rule]</h4>
+<div class="revision">
+<p class="field-label">Before:</p>
+<blockquote>explains how that works for my patients.</blockquote>
+<p class="field-label">After:</p>
+<blockquote>explains what to expect.</blockquote>
+<p><strong>Reason:</strong> 'How that works for my patients' can be read as in-house CT. House rule: never claim in-house CT or advanced imaging.</p>
+<p><strong>Source:</strong> House rule (no in-house CT claim)</p>
+</div>
+<h2 id="decisions-needed-from-dr-kopp">Decisions needed from Dr. Kopp</h2>
+<ol>
+<li><strong><a href="guinea-pig-lump-under-jaw-lymphadenitis.html">guinea-pig-lump-under-jaw-lymphadenitis</a></strong>: Lancing/flushing versus complete excision and what you tell families about recurrence (placeholder still in text). Also confirm you agree with the new 'right away' tier for breathing difficulty and for a guinea pig that has stopped eating.</li>
+<li><strong><a href="rabbit-emergency-kit.html">rabbit-emergency-kit</a></strong>: Which after-hours emergency hospitals you want families to use (placeholder still in text). Whether to address over-the-counter gas medications (placeholder still in text).</li>
+<li><strong><a href="hamster-cheek-pouch-problems.html">hamster-cheek-pouch-problems</a></strong>: Your usual approach to everted pouches, including when you amputate (placeholder still in text). Whether 'keep it moist by dabbing with lukewarm water' is the interim instruction you want. The claim that cheeks 'should empty again within a few hours' and that a cheek full for more than a day is abnormal is not supported by the one textbook source listed and could not be verified; please confirm or I will soften it.</li>
+<li><strong><a href="guinea-pig-gut-stasis-bloat.html">guinea-pig-gut-stasis-bloat</a></strong>: Your usual supportive care for guinea pigs with uncomplicated hypomotility and whether you use motility drugs in guinea pigs (placeholder still in text). Confirm that 'for several hours' without eating or droppings is the 'right away' threshold you want (you asked for no waiting beyond about 12 hours).</li>
+<li><strong><a href="rabbit-fly-strike.html">rabbit-fly-strike</a></strong>: Fly strike step 3: I replaced 'you can pick some off with tweezers' with 'do not spend time picking maggots off... get to a veterinarian' to avoid delay and home treatment. Restore the original if you prefer. Also: any preventive products you recommend for high-risk rabbits (placeholder still in text). The claim that fly strike 'can develop within hours' comes from textbooks I could not open; please confirm.</li>
+<li><strong><a href="male-ferret-straining-to-urinate.html">male-ferret-straining-to-urinate</a></strong>: Whether PLVH does ultrasound in-house or by referral: the 'What happens at the visit' section says 'Ultrasound can show an enlarged prostate...' without saying who does it. Also confirm in-hospital stabilization steps (bloodwork, fluids, catheterization under sedation) match what PLVH does, and fill the three placeholders (diet advice for ferrets with cystine stones, options when a catheter will not pass, prostate shrinkage timing). Note: the 2026 JAVMA paper lists its online date as Dec 1, 2026; page range '1-10' is the online-first range.</li>
+<li><strong><a href="heat-stroke-rabbits-chinchillas-tennessee.html">heat-stroke-rabbits-chinchillas-tennessee</a></strong>: Heat stroke posts: the maximum indoor room temperature you want families to aim for (placeholders in both rabbit/chinchilla and guinea pig posts). 'Ice constricts skin vessels and slows cooling' and 'chinchillas can be affected at temperatures that feel comfortable to people' are stated without a source I could verify.</li>
+<li><strong><a href="guinea-pig-heat-stroke-tennessee-summer.html">guinea-pig-heat-stroke-tennessee-summer</a></strong>: Guinea pig heat stroke 'What happens at the hospital' states what you check first (temperature, heart rate, breathing, gum color, blood sugar) and that oxygen is given; confirm this matches PLVH practice.</li>
+<li><strong><a href="rabbit-stasis-obstruction-liver-lobe-torsion.html">rabbit-stasis-obstruction-liver-lobe-torsion</a></strong>: 'I don't consider those drugs standard care for rabbits' (gut-motility drugs). This is your position, but it must agree with your published/queued metoclopramide and cisapride posts, so please confirm the wording. Also confirm 'ultrasound ... may be done through referral' for liver lobe torsion.</li>
+<li><strong><a href="rabbit-fast-labored-breathing.html">rabbit-fast-labored-breathing</a></strong>: 'call before you leave so we can have oxygen and a quiet space ready' and 'Once your rabbit is more stable, chest radiographs and bloodwork help sort out the cause': confirm PLVH has oxygen on hand and does radiographs and bloodwork on site. 'burned nonstick pans' injuring rabbit airways is stated without a source I could verify. No triage changes needed: opening, interim steps and closing all say right away.</li>
+<li><strong><a href="guinea-pig-weight-loss-causes.html">guinea-pig-weight-loss-causes</a></strong>: 'A swollen belly in a female' is listed under 'book a visit soon', while the guinea pig gut stasis/bloat draft says a swelling or tight belly needs a visit right away. Please tell me whether a slowly enlarging belly (ovarian cysts) should stay in the lower tier.</li>
+<li><strong><a href="neutering-male-rabbits.html">neutering-male-rabbits</a></strong>: 'Has not eaten by the next morning' as the post-surgery 'call right away' threshold is a clinic recommendation; please confirm it matches your discharge instructions.</li>
+<li><strong><a href="small-pet-online-advice-species-risks.html">small-pet-online-advice-species-risks</a></strong>: Ibuprofen sentence: please confirm whether you have a full-text source for 'most ferrets ... neurologic signs' and the 200 mg tablet figure; I replaced it with a statement the abstracts support. The 'Gardiner &amp; Stern' article is dated 2027;30(1) and its DOI resolves, so the citation is real; I read the abstract only.</li>
+<li><strong><a href="ferret-coughing-fast-breathing.html">ferret-coughing-fast-breathing</a></strong>: 'Ferrets can catch human flu viruses, and they can pass them back to people' is stated without a source I could verify; please confirm or I will soften it. Heartworm preventive and schedule placeholder still in text.</li>
+<li><strong><a href="rabbit-facial-swelling-dental-abscess.html">rabbit-facial-swelling-dental-abscess</a></strong>: How CT is arranged for your patients (referral or outside imaging center) is not stated here or on the live CT post (<a href="ct-scans-exotic-pets.html">ct-scans-exotic-pets.html</a>). Please tell me the wording you want so families do not assume CT is done at PLVH. I removed 'how that works for my patients' as a precaution.</li>
+<li><strong><a href="chinchilla-choke-esophageal-obstruction.html">chinchilla-choke-esophageal-obstruction</a></strong>: 'I check breathing first, because a chinchilla that has inhaled saliva may need oxygen right away': confirm PLVH oxygen capability and exam sequence.</li>
+<li><strong><a href="rabbit-thymoma-breathing-bulging-eyes.html">rabbit-thymoma-breathing-bulging-eyes</a></strong>: 'I keep handling to a minimum, give oxygen when needed, and sometimes split the workup over more than one visit': confirm this matches PLVH practice.</li>
+</ol>
+<p>Cross-cutting decisions:</p>
+<ol start="18">
+<li>All 156 pages still carry <code>&lt;meta name="robots" content="noindex"&gt;</code>. Remove it and add the post to the blog index and sitemap at publish time, one post at a time after your approval.</li>
+<li>Forward links: 12 links in 7 family drafts point to drafts that are not live yet (<a href="ferrets-and-household-respiratory-viruses.html">ferrets-and-household-respiratory-viruses</a>, <a href="luxations-spinal-fractures-amputation-small-mammals.html">luxations-spinal-fractures-amputation-small-mammals</a>, <a href="cryptosporidium-pet-rodents-hamsters.html">cryptosporidium-pet-rodents-hamsters</a>, <a href="seoul-virus-pet-rats.html">seoul-virus-pet-rats</a>, <a href="hedgehog-ringworm-and-people.html">hedgehog-ringworm-and-people</a>, <a href="lcmv-pet-mice-hamsters-pregnancy.html">lcmv-pet-mice-hamsters-pregnancy</a>, <a href="cowpox-pet-rats.html">cowpox-pet-rats</a>). The targets are <a href="ferret-coughing-fast-breathing.html">ferret-coughing-fast-breathing</a>, <a href="ferret-heart-disease-signs.html">ferret-heart-disease-signs</a>, <a href="rabbit-small-mammal-fracture-fixation.html">rabbit-small-mammal-fracture-fixation</a>, <a href="orthopedic-imaging-rabbits-rodents-ferrets.html">orthopedic-imaging-rabbits-rodents-ferrets</a>, <a href="cryptosporidium-rabbits-prevalence-zoonosis.html">cryptosporidium-rabbits-prevalence-zoonosis</a>, <a href="small-pet-zoonoses-salmonella-hedgehogs-rodents.html">small-pet-zoonoses-salmonella-hedgehogs-rodents</a>, <a href="seoul-virus-pet-rats.html">seoul-virus-pet-rats</a>, <a href="hedgehog-mites-quill-loss.html">hedgehog-mites-quill-loss</a>. All are in this branch and return 404 on the live site today, so publish the targets first or the links break. One link points to a page that is in neither place: <a href="osteoarthritis-rabbits-guinea-pigs-lab-models.html">osteoarthritis-rabbits-guinea-pigs-lab-models</a> links to <a href="rabbit-uterine-adenocarcinoma-spay-ove-ovh.html">rabbit-uterine-adenocarcinoma-spay-ove-ovh.html</a> (404 live, not in this branch). I did not remove it.</li>
+<li>Every page has the disclaimer twice: once inside the article and once in the site footer, with slightly different wording (in-article: 'talk with your own veterinarian about your pet's care'; footer: '...before making changes to your pet's care'). This comes from the page template. Tell me if you want the in-article copy removed or the wording matched.</li>
+<li>Seven professional zoonosis posts have no sentence sending a person with symptoms to their own physician (<a href="dzupova-2026-cowpox-pet-rats.html">dzupova-2026-cowpox-pet-rats</a>, <a href="waltenburg-2021-salmonella-hedgehogs.html">waltenburg-2021-salmonella-hedgehogs</a>, <a href="knust-2020-seoul-virus-ratteries.html">knust-2020-seoul-virus-ratteries</a>, <a href="baalmann-2025-seoul-pet-rat-breeding-facility.html">baalmann-2025-seoul-pet-rat-breeding-facility</a>, <a href="weber-2026-guinea-pig-t-benhamiae.html">weber-2026-guinea-pig-t-benhamiae</a>, <a href="cibulka-2026-hedgehog-t-erinacei-sampling.html">cibulka-2026-hedgehog-t-erinacei-sampling</a>, <a href="dovidio-2023-zoonotic-dermatoses-ecm.html">dovidio-2023-zoonotic-dermatoses-ecm</a>); the other 13 zoonosis posts and the family Salmonella post do. The house rule is written for family posts, so I added nothing; say if you want a one-line physician statement in every zoonosis post.</li>
+<li>Triage tiers I applied across family posts: 'right away' for open-mouth or labored breathing, collapse, exposed tissue, and a rabbit, guinea pig, rat, or hamster that has stopped eating; 'same day' for eating less or smaller droppings. Confirm these thresholds, or tell me different ones and I will realign every post.</li>
+</ol>
+<h2 id="unfilled-placeholders-238-in-125-posts">Unfilled placeholders (238 in 125 posts)</h2>
+<p>These are your own questions in the text. I did not answer any of them. Full list by post:</p>
+<ul>
+<li><strong><a href="ferret-tail-tip-lump-chordoma-skin-masses.html">ferret-tail-tip-lump-chordoma-skin-masses</a></strong> (3):
+<ul>
+<li>[Dr. Kopp: link the family tumor-signs post here once it is published, so this post doesn't repeat it.]</li>
+<li>[Dr. Kopp: add what the surgery and recovery involve at your hospital, in general terms.]</li>
+<li>[Dr. Kopp: link the ferret lymphoma family post here once it is published.]</li>
+</ul>
+</li>
+<li><strong><a href="guinea-pig-lump-under-jaw-lymphadenitis.html">guinea-pig-lump-under-jaw-lymphadenitis</a></strong> (1):
+<ul>
+<li>[Dr. Kopp: confirm when you prefer complete excision versus lancing and flushing, and what you tell families about recurrence.]</li>
+</ul>
+</li>
+<li><strong><a href="rabbit-emergency-kit.html">rabbit-emergency-kit</a></strong> (2):
+<ul>
+<li>[Dr. Kopp: add the after-hours hospitals you want families to use.]</li>
+<li>[Dr. Kopp: decide whether to address over-the-counter gas medications here, and what you want families to do with them.]</li>
+</ul>
+</li>
+<li><strong><a href="antibiotics-gut-damage-rabbits-guinea-pigs.html">antibiotics-gut-damage-rabbits-guinea-pigs</a></strong> (1):
+<ul>
+<li>[Dr. Kopp: do you recommend probiotics alongside antibiotics in these species? If so, which approach?]</li>
+</ul>
+</li>
+<li><strong><a href="rabbit-bonding-slow-introductions.html">rabbit-bonding-slow-introductions</a></strong> (2):
+<ul>
+<li>[Dr. Kopp: add how long you recommend waiting after spay or neuter before introductions.]</li>
+<li>[Dr. Kopp: keep or edit this point.]</li>
+</ul>
+</li>
+<li><strong><a href="hamster-cheek-pouch-problems.html">hamster-cheek-pouch-problems</a></strong> (1):
+<ul>
+<li>[Dr. Kopp: confirm your usual approach to everted pouches, including when you amputate.]</li>
+</ul>
+</li>
+<li><strong><a href="chinchilla-choke-esophageal-obstruction.html">chinchilla-choke-esophageal-obstruction</a></strong> (1):
+<ul>
+<li>[Dr. Kopp: add your usual technique for relieving esophageal obstruction in chinchillas, and how you manage aspiration risk.]</li>
+</ul>
+</li>
+<li><strong><a href="rabbit-chronic-kidney-disease.html">rabbit-chronic-kidney-disease</a></strong> (3):
+<ul>
+<li>[Dr. Kopp: add the age at which you start screening bloodwork.]</li>
+<li>[Dr. Kopp: add any specific pellet or calcium guidance you give for rabbits with kidney disease.]</li>
+<li>[Dr. Kopp: add your usual recheck interval.]</li>
+</ul>
+</li>
+<li><strong><a href="coccidia-young-rabbits.html">coccidia-young-rabbits</a></strong> (2):
+<ul>
+<li>[Dr. Kopp: add which anticoccidial you usually use, without dose, if you want it named.]</li>
+<li>[Dr. Kopp: add any disinfectant or cleaning guidance you give families.]</li>
+</ul>
+</li>
+<li><strong><a href="older-rabbit-arthritis-daily-care.html">older-rabbit-arthritis-daily-care</a></strong> (2):
+<ul>
+<li>[Dr. Kopp: keep or remove this tip.]</li>
+<li>[Dr. Kopp: add a suggested interval.]</li>
+</ul>
+</li>
+<li><strong><a href="ferret-deslorelin-implant-adrenal.html">ferret-deslorelin-implant-adrenal</a></strong> (6):
+<ul>
+<li>[Dr. Kopp: add whether you use sedation or local anesthetic for placement, and where you place it.]</li>
+<li>[Dr. Kopp: confirm this statement and add the timeline you tell families.]</li>
+<li>[Dr. Kopp: add your usual replacement interval. The Priest Lake website currently says every 12 to 18 months.]</li>
+<li>[Dr. Kopp: add what you check at rechecks, for example belly palpation or ultrasound, and how often.]</li>
+<li>[Dr. Kopp: add how you help families decide.]</li>
+<li>[Dr. Kopp: add your position on preventive implants.]</li>
+</ul>
+</li>
+<li><strong><a href="degu-diabetes-cataracts.html">degu-diabetes-cataracts</a></strong> (3):
+<ul>
+<li>[Dr. Kopp: add any experience or opinion you want to share on diet and diabetes in pet degus.]</li>
+<li>[Dr. Kopp: add the pellet you prefer families use for degus.]</li>
+<li>[Dr. Kopp: add your approach to managing diabetic degus, including whether you have used insulin or other medications.]</li>
+</ul>
+</li>
+<li><strong><a href="ferret-diarrhea-causes.html">ferret-diarrhea-causes</a></strong> (3):
+<ul>
+<li>[Dr. Kopp: add how long you recommend keeping a new ferret separate.]</li>
+<li>[Dr. Kopp: link the Helicobacter post here once it is published.]</li>
+<li>[Dr. Kopp: add whether you send families home with a recovery diet and how you recommend feeding it.]</li>
+</ul>
+</li>
+<li><strong><a href="hedgehog-oral-tumors-drooling.html">hedgehog-oral-tumors-drooling</a></strong> (1):
+<ul>
+<li>[Dr. Kopp: add which options you offer or refer for, and how you discuss them with families.]</li>
+</ul>
+</li>
+<li><strong><a href="chinchilla-dust-bath-cage-setup-falls.html">chinchilla-dust-bath-cage-setup-falls</a></strong> (2):
+<ul>
+<li>[Dr. Kopp: add how often and for how long you recommend offering the dust bath.]</li>
+<li>[Dr. Kopp: confirm which fracture treatments you offer and when you refer orthopedic cases.]</li>
+</ul>
+</li>
+<li><strong><a href="e-cuniculi-rabbits-kidneys-eyes-testing.html">e-cuniculi-rabbits-kidneys-eyes-testing</a></strong> (2):
+<ul>
+<li>[Dr. Kopp: add your usual approach and when you refer to an ophthalmologist.]</li>
+<li>[Dr. Kopp: add whether you treat healthy seropositive rabbits, and your approach before bonding a new rabbit into a home.]</li>
+</ul>
+</li>
+<li><strong><a href="rabbit-ear-infections-middle-ear.html">rabbit-ear-infections-middle-ear</a></strong> (1):
+<ul>
+<li>[Dr. Kopp: confirm which ear procedures to describe here and whether to say you perform them.]</li>
+</ul>
+</li>
+<li><strong><a href="rabbit-facial-swelling-dental-abscess.html">rabbit-facial-swelling-dental-abscess</a></strong> (1):
+<ul>
+<li>[Dr. Kopp: add your own approach here, for example when you choose packing versus excision or extraction, whether you use antibiotic-impregnated beads, and what the recheck schedule looks like. Please do not let this section imply a procedure you don't offer.]</li>
+</ul>
+</li>
+<li><strong><a href="ferret-coughing-fast-breathing.html">ferret-coughing-fast-breathing</a></strong> (1):
+<ul>
+<li>[Dr. Kopp: which heartworm preventive and schedule do you recommend for ferrets? No doses in family posts.]</li>
+</ul>
+</li>
+<li><strong><a href="rabbit-fly-strike.html">rabbit-fly-strike</a></strong> (1):
+<ul>
+<li>[Dr. Kopp: add any preventive products you recommend for rabbits at high risk, if you'd like them mentioned. None are named here.]</li>
+</ul>
+</li>
+<li><strong><a href="chinchilla-fur-slip-fur-chewing.html">chinchilla-fur-slip-fur-chewing</a></strong> (1):
+<ul>
+<li>[Dr. Kopp: add whether you use any medical treatment for chinchillas that keep fur chewing despite environmental changes.]</li>
+</ul>
+</li>
+<li><strong><a href="guinea-pig-gut-stasis-bloat.html">guinea-pig-gut-stasis-bloat</a></strong> (1):
+<ul>
+<li>[Dr. Kopp: add your usual approach to supportive care for guinea pigs with uncomplicated hypomotility, including whether you use any motility drugs in guinea pigs.]</li>
+</ul>
+</li>
+<li><strong><a href="chinchilla-penile-hair-ring.html">chinchilla-penile-hair-ring</a></strong> (2):
+<ul>
+<li>[Dr. Kopp: add when you sedate for hair ring removal and any aftercare you prescribe.]</li>
+<li>[Dr. Kopp: add how often you want families to check.]</li>
+</ul>
+</li>
+<li><strong><a href="ferret-heart-disease-signs.html">ferret-heart-disease-signs</a></strong> (4):
+<ul>
+<li>[Dr. Kopp: add a link to the heartworm prevention post once it is published.]</li>
+<li>[Dr. Kopp: confirm whether you perform echocardiograms or refer them, and where.]</li>
+<li>[Dr. Kopp: add what you tell families about outlook, how often you recheck, and whether you ever recommend a pacemaker referral for heart block.]</li>
+<li>[Dr. Kopp: add the resting breathing rate you want families to call about.]</li>
+</ul>
+</li>
+<li><strong><a href="rat-heart-disease-older-rats.html">rat-heart-disease-older-rats</a></strong> (2):
+<ul>
+<li>[Dr. Kopp: add where you send rats for echocardiography and when you recommend it.]</li>
+<li>[Dr. Kopp: add how you typically discuss prognosis and response to treatment in rats with heart failure.]</li>
+</ul>
+</li>
+<li><strong><a href="rabbit-heart-disease-signs.html">rabbit-heart-disease-signs</a></strong> (2):
+<ul>
+<li>[Dr. Kopp: add the recheck schedule and monitoring you use for rabbits on heart medication.]</li>
+<li>[Dr. Kopp: add a resting rate threshold only if you use one for rabbits.]</li>
+</ul>
+</li>
+<li><strong><a href="ferret-heartworm-prevention-tennessee.html">ferret-heartworm-prevention-tennessee</a></strong> (3):
+<ul>
+<li>[Dr. Kopp: link the ferret heart disease post here once it is published.]</li>
+<li>[Dr. Kopp: add whether you test ferrets before starting prevention and which test you use.]</li>
+<li>[Dr. Kopp: add whether you use any off-label preventive in ferrets, and how you handle ferrets under 2 pounds or over the label weight range.]</li>
+</ul>
+</li>
+<li><strong><a href="guinea-pig-heat-stroke-tennessee-summer.html">guinea-pig-heat-stroke-tennessee-summer</a></strong> (2):
+<ul>
+<li>[Dr. Kopp: add anything specific about your approach to cooling or hospitalization for heat stroke, if you want it included.]</li>
+<li>[Dr. Kopp: add the maximum room temperature you want families to aim for.]</li>
+</ul>
+</li>
+<li><strong><a href="heat-stroke-rabbits-chinchillas-tennessee.html">heat-stroke-rabbits-chinchillas-tennessee</a></strong> (1):
+<ul>
+<li>[Dr. Kopp: add the maximum indoor room temperature you want families to aim for with rabbits and with chinchillas, if you want a number included.]</li>
+</ul>
+</li>
+<li><strong><a href="ferret-helicobacter-stomach-ulcers.html">ferret-helicobacter-stomach-ulcers</a></strong> (5):
+<ul>
+<li>[Dr. Kopp: add what tips a carrier ferret into illness in your experience, for example other illness, stress, or a new household.]</li>
+<li>[Dr. Kopp: confirm whether you use fecal occult blood testing in ferrets.]</li>
+<li>[Dr. Kopp: confirm this matches when you treat without biopsy.]</li>
+<li>[Dr. Kopp: add the combination and course length you use, in general terms only.]</li>
+<li>[Dr. Kopp: add what you tell families about relapse and repeat treatment.]</li>
+</ul>
+</li>
+<li><strong><a href="rabbit-housing-flooring-feet.html">rabbit-housing-flooring-feet</a></strong> (1):
+<ul>
+<li>[Dr. Kopp: add how often you recommend changing it.]</li>
+</ul>
+</li>
+<li><strong><a href="hamster-torpor-cold-house.html">hamster-torpor-cold-house</a></strong> (1):
+<ul>
+<li>[Dr. Kopp: what room temperature range do you recommend for hamsters?]</li>
+</ul>
+</li>
+<li><strong><a href="low-stress-handling-rabbits-guinea-pigs.html">low-stress-handling-rabbits-guinea-pigs</a></strong> (1):
+<ul>
+<li>[Dr. Kopp: add any specific low-stress steps at Priest Lake that you want families to know about, such as how prey species are kept separate from dogs and cats, if you want this included.]</li>
+</ul>
+</li>
+<li><strong><a href="ferret-lymphoma.html">ferret-lymphoma</a></strong> (1):
+<ul>
+<li>[Dr. Kopp: do you give chemotherapy for ferret lymphoma yourself, co-manage with a veterinary oncologist, or refer? Adjust this section to match.]</li>
+</ul>
+</li>
+<li><strong><a href="male-ferret-straining-to-urinate.html">male-ferret-straining-to-urinate</a></strong> (3):
+<ul>
+<li>[Dr. Kopp: add your diet advice for ferrets that have had cystine stones, in general terms.]</li>
+<li>[Dr. Kopp: add the options you use when a catheter won't pass.]</li>
+<li>[Dr. Kopp: add how quickly you expect the prostate to shrink after treatment begins and how you manage urination in the meantime.]</li>
+</ul>
+</li>
+<li><strong><a href="hedgehog-mites-quill-loss.html">hedgehog-mites-quill-loss</a></strong> (1):
+<ul>
+<li>[Dr. Kopp: add which product class you use for Caparinia and how many treatments you usually give.]</li>
+</ul>
+</li>
+<li><strong><a href="neutering-male-rabbits.html">neutering-male-rabbits</a></strong> (3):
+<ul>
+<li>[Dr. Kopp: add the age range you usually recommend for neutering males.]</li>
+<li>[Dr. Kopp: confirm whether to describe your surgical approach, for example scrotal or prescrotal, and closure.]</li>
+<li>[Dr. Kopp: add the interval you recommend.]</li>
+</ul>
+</li>
+<li><strong><a href="hedgehog-obesity-fatty-liver.html">hedgehog-obesity-fatty-liver</a></strong> (2):
+<ul>
+<li>[Dr. Kopp: add the assisted-feeding diet you use for hedgehogs and your usual supportive care for hepatic lipidosis.]</li>
+<li>[Dr. Kopp: add the base diet and target protein and fat content you recommend.]</li>
+</ul>
+</li>
+<li><strong><a href="rabbit-obesity-hind-end-sore-hocks.html">rabbit-obesity-hind-end-sore-hocks</a></strong> (2):
+<ul>
+<li>[Dr. Kopp: add the pellet amount you recommend per body weight, or say you set it at the visit.]</li>
+<li>[Dr. Kopp: add the target rate of weight loss you use.]</li>
+</ul>
+</li>
+<li><strong><a href="guinea-pig-boar-perineal-sac-impaction.html">guinea-pig-boar-perineal-sac-impaction</a></strong> (2):
+<ul>
+<li>[Dr. Kopp: add the cleaning frequency you usually recommend.]</li>
+<li>[Dr. Kopp: name the lubricant or cleanser you prefer families use.]</li>
+</ul>
+</li>
+<li><strong><a href="rat-pituitary-tumor-signs.html">rat-pituitary-tumor-signs</a></strong> (3):
+<ul>
+<li>[Dr. Kopp: add when you recommend advanced imaging for a suspected pituitary tumor and where you refer.]</li>
+<li>[Dr. Kopp: decide whether to name cabergoline in a family post; add how often you use it in rats and what response you usually see.]</li>
+<li>[Dr. Kopp: add the age at which you recommend spaying female rats.]</li>
+</ul>
+</li>
+<li><strong><a href="rabbit-syphilis-treponema.html">rabbit-syphilis-treponema</a></strong> (2):
+<ul>
+<li>[Dr. Kopp: name the alternatives you use for families, if any, without doses.]</li>
+<li>[Dr. Kopp: confirm or edit this timeline.]</li>
+</ul>
+</li>
+<li><strong><a href="rabbit-proofing-home-hazards.html">rabbit-proofing-home-hazards</a></strong> (1):
+<ul>
+<li>[Dr. Kopp: confirm the 1978 reference fits the families you see, or remove it.]</li>
+</ul>
+</li>
+<li><strong><a href="rat-red-tears-porphyrin.html">rat-red-tears-porphyrin</a></strong> (1):
+<ul>
+<li>[Dr. Kopp: add whether you nebulize rats and how you discuss long-term management of chronic respiratory disease.]</li>
+</ul>
+</li>
+<li><strong><a href="small-pet-zoonoses-salmonella-hedgehogs-rodents.html">small-pet-zoonoses-salmonella-hedgehogs-rodents</a></strong> (1):
+<ul>
+<li>[Dr. Kopp: add any specific advice you give families about Seoul virus testing for new rats.]</li>
+</ul>
+</li>
+<li><strong><a href="sugar-glider-self-mutilation.html">sugar-glider-self-mutilation</a></strong> (2):
+<ul>
+<li>[Dr. Kopp: add the type of collar or barrier you prefer for sugar gliders.]</li>
+<li>[Dr. Kopp: add whether and when you use behavior-modifying medication in sugar gliders.]</li>
+</ul>
+</li>
+<li><strong><a href="gerbil-sore-nose-scent-gland.html">gerbil-sore-nose-scent-gland</a></strong> (2):
+<ul>
+<li>[Dr. Kopp: confirm the product and frequency you recommend for gerbil sand baths.]</li>
+<li>[Dr. Kopp: confirm whether you neuter male gerbils at the time of scent gland tumor removal.]</li>
+</ul>
+</li>
+<li><strong><a href="gerbil-hamster-tail-degloving.html">gerbil-hamster-tail-degloving</a></strong> (1):
+<ul>
+<li>[Dr. Kopp: add your usual approach to tail amputation in gerbils, including closure and aftercare.]</li>
+</ul>
+</li>
+<li><strong><a href="rabbit-thymoma-breathing-bulging-eyes.html">rabbit-thymoma-breathing-bulging-eyes</a></strong> (3):
+<ul>
+<li>[Dr. Kopp: add how you stage the workup and when you use sedation for imaging or aspirates.]</li>
+<li>[Dr. Kopp: confirm whether to describe your surgical approach here, and link to your sternotomy analgesia post only if appropriate for families.]</li>
+<li>[Dr. Kopp: confirm which medications you use for palliation and how you describe expected benefit to families.]</li>
+</ul>
+</li>
+<li><strong><a href="intact-female-ferret-estrus-anemia.html">intact-female-ferret-estrus-anemia</a></strong> (3):
+<ul>
+<li>[Dr. Kopp: add how long you consider a heat to be prolonged before you want to see the jill.]</li>
+<li>[Dr. Kopp: add which option you recommend for a jill in prolonged heat, how you decide between them, and your approach when she is already anemic.]</li>
+<li>[Dr. Kopp: add your recommendation for timing and method.]</li>
+</ul>
+</li>
+<li><strong><a href="hedgehog-uterine-disease-spay.html">hedgehog-uterine-disease-spay</a></strong> (2):
+<ul>
+<li>[Dr. Kopp: confirm how you image the hedgehog uterus and whether ultrasound is done in house or by referral.]</li>
+<li>[Dr. Kopp: add whether you recommend elective spay in female hedgehogs and at what age.]</li>
+</ul>
+</li>
+<li><strong><a href="rabbit-diet-hay-greens-pellets.html">rabbit-diet-hay-greens-pellets</a></strong> (3):
+<ul>
+<li>[Dr. Kopp: add whether and until what age you use alfalfa in young growing rabbits.]</li>
+<li>[Dr. Kopp: add the amount of greens per body weight you recommend, or say you set it at the visit.]</li>
+<li>[Dr. Kopp: add the pellet amount you recommend.]</li>
+</ul>
+</li>
+<li><strong><a href="hamster-soft-food-dental.html">hamster-soft-food-dental</a></strong> (1):
+<ul>
+<li>[Dr. Kopp: please confirm the bur trimming wording and whether you want to mention incisor extraction as an option in hamsters, and how often you typically recheck.]</li>
+</ul>
+</li>
+<li><strong><a href="fecal-test-healthy-small-pets.html">fecal-test-healthy-small-pets</a></strong> (1):
+<ul>
+<li>[Dr. Kopp: please confirm how often you recommend fecal testing, for example at the first visit for every new pet and then yearly, and whether you recommend it before every bonding introduction.]</li>
+</ul>
+</li>
+<li><strong><a href="test-before-treating-small-pets.html">test-before-treating-small-pets</a></strong> (1):
+<ul>
+<li>[Dr. Kopp: please confirm this sentence reflects your approach to culture before treatment.]</li>
+</ul>
+</li>
+<li><strong><a href="first-vet-visit-new-small-pet.html">first-vet-visit-new-small-pet</a></strong> (1):
+<ul>
+<li>[Dr. Kopp: add how long you recommend keeping a new rabbit or guinea pig separate before introductions, if you want a time frame included.]</li>
+</ul>
+</li>
+<li><strong><a href="rabbit-hind-limb-paresis-workup.html">rabbit-hind-limb-paresis-workup</a></strong> (4):
+<ul>
+<li>[Dr. Kopp: confirm how you use nociception when discussing prognosis in rabbits.]</li>
+<li>[Dr. Kopp: add any rabbit-specific exam tips you use, for example how you assess proprioception.]</li>
+<li>[Dr. Kopp: add your usual analgesic plan for spinal trauma and degenerative spinal pain.]</li>
+<li>[Dr. Kopp: add your position on corticosteroids in suspected E. cuniculi and in acute spinal trauma.]</li>
+</ul>
+</li>
+<li><strong><a href="antibiotic-selection-rabbits-guinea-pigs.html">antibiotic-selection-rabbits-guinea-pigs</a></strong> (1):
+<ul>
+<li>[Dr. Kopp: your own approach here, if you'd like to add it. For example, your usual first-line choices by site while culture is pending, how you sample rabbit abscesses (capsule wall versus pus), how you handle chloramphenicol dispensing and handling instructions for families, and your view on azithromycin in rabbits and guinea pigs. No drug doses have been added for your practice.]</li>
+</ul>
+</li>
+<li><strong><a href="guinea-pig-bordetella-streptococcus-respiratory.html">guinea-pig-bordetella-streptococcus-respiratory</a></strong> (5):
+<ul>
+<li>[Dr. Kopp: add whether you have a position on guinea pigs in homes with dogs recently given intranasal <em>Bordetella</em> vaccines, if you want that addressed.]</li>
+<li>[Dr. Kopp: add your first-line antibiotics for guinea pig respiratory disease and lymphadenitis, and how long you treat.]</li>
+<li>[Dr. Kopp: add whether you use nebulization and with what.]</li>
+<li>[Dr. Kopp: add your preferred surgical approach.]</li>
+<li>[Dr. Kopp: add the quarantine length you recommend.]</li>
+</ul>
+</li>
+<li><strong><a href="ferret-ece-ibd-intestinal-lymphoma.html">ferret-ece-ibd-intestinal-lymphoma</a></strong> (2):
+<ul>
+<li>[Dr. Kopp: add any other management you use for chronic ECE, and how long you treat.]</li>
+<li>[Dr. Kopp: add your first-line immunosuppressive choice and diet approach.]</li>
+</ul>
+</li>
+<li><strong><a href="rabbit-enterotoxemia-antibiotic-associated-enteropathy.html">rabbit-enterotoxemia-antibiotic-associated-enteropathy</a></strong> (8):
+<ul>
+<li>[Dr. Kopp: add any other triggers you consider clinically important, such as prolonged anorexia or stress.]</li>
+<li>[Dr. Kopp: add the clinical and bloodwork findings you use to judge severity.]</li>
+<li>[Dr. Kopp: add whether you use fecal PCR and which laboratory.]</li>
+<li>[Dr. Kopp: add your approach to fluid route, analgesia, and when to start assisted feeding.]</li>
+<li>[Dr. Kopp: add whether you use cholestyramine and in which patients.]</li>
+<li>[Dr. Kopp: add your antimicrobial choice, if any, for suspected clostridial enterotoxemia.]</li>
+<li>[Dr. Kopp: confirm this sentence reads the way you want it to here.]</li>
+<li>[Dr. Kopp: add whether you use any probiotics or transfaunation and the evidence you rely on.]</li>
+</ul>
+</li>
+<li><strong><a href="ferret-lymphoma-clinical-update.html">ferret-lymphoma-clinical-update</a></strong> (3):
+<ul>
+<li>[Dr. Kopp: add where ultrasound is performed for your cases, if you want this included.]</li>
+<li>[Dr. Kopp: add which protocol you use or refer for, venous access approach, and monitoring schedule.]</li>
+<li>[Dr. Kopp: add how you frame prognosis and quality of life with families, and your criteria for recommending chemotherapy versus palliation.]</li>
+</ul>
+</li>
+<li><strong><a href="fluid-therapy-shock-exotic-mammals.html">fluid-therapy-shock-exotic-mammals</a></strong> (7):
+<ul>
+<li>[Dr. Kopp: whether you give oxygen and warmth before catheter placement in a collapsed rabbit, and for how long.]</li>
+<li>[Dr. Kopp: anything from your own experience you'd want to say about guinea pig triage parameters, clearly labeled as clinical impression.]</li>
+<li>[Dr. Kopp: your preferred access in collapsed guinea pigs and ferrets, including whether and where you place intraosseous catheters.]</li>
+<li>[Dr. Kopp: the Doppler value you treat as hypotension in a rabbit, and in a ferret.]</li>
+<li>[Dr. Kopp: your shock bolus approach in rabbits, ferrets, and guinea pigs (volume, rate, and how you reassess), whether you use synthetic colloids, and your maintenance rate.]</li>
+<li>[Dr. Kopp: how you sequence warming and fluid boluses in a hypothermic, hypotensive rabbit or ferret.]</li>
+<li>[Dr. Kopp: whether you keep a ferret donor list, and how you approach transfusion in rabbits.]</li>
+</ul>
+</li>
+<li><strong><a href="rabbit-small-mammal-fracture-fixation.html">rabbit-small-mammal-fracture-fixation</a></strong> (2):
+<ul>
+<li>[Dr. Kopp: your perioperative analgesia and supportive care protocol for fracture patients here, or a link to your existing analgesia posts?]</li>
+<li>[Dr. Kopp: your own approach here. For example, which fractures you manage medically or with coaptation, when you refer for surgical repair and to whom, how you discuss amputation with families, and your analgesia plan for the first days after injury. Please do not let this section imply that Priest Lake performs orthopedic surgery unless that is accurate.]</li>
+</ul>
+</li>
+<li><strong><a href="guinea-pig-gdv.html">guinea-pig-gdv</a></strong> (3):
+<ul>
+<li>[Dr. Kopp: when, if ever, you would send a stable guinea pig with suspected GDV for CT before surgery.]</li>
+<li>[Dr. Kopp: your decompression approach in guinea pigs (orogastric tube under sedation versus percutaneous trocarization), and analgesic choices in an unstable guinea pig.]</li>
+<li>[Dr. Kopp: whether you perform GDV surgery in guinea pigs at Priest Lake and your approach to gastropexy and splenectomy.]</li>
+</ul>
+</li>
+<li><strong><a href="guinea-pig-hyperthyroidism-diagnosis-treatment.html">guinea-pig-hyperthyroidism-diagnosis-treatment</a></strong> (3):
+<ul>
+<li>[Dr. Kopp: add which laboratory or in-house analyzer you use for guinea pig T4, if you want this included.]</li>
+<li>[Dr. Kopp: add your starting approach, formulation (oral versus transdermal), and monitoring interval, and whether you check CBC and renal values during treatment as in cats.]</li>
+<li>[Dr. Kopp: add whether you perform thyroidectomy in guinea pigs or refer, and your perioperative calcium monitoring.]</li>
+</ul>
+</li>
+<li><strong><a href="ivc-placement-exotic-companion-mammals.html">ivc-placement-exotic-companion-mammals</a></strong> (5):
+<ul>
+<li>[Dr. Kopp: which peripheral sites you use first in rabbits and in the other species, including how ear length, breed, or temperament changes that choice.]</li>
+<li>[Dr. Kopp: catheter gauges you use by species and size, and whether you make a relief hole or skin nick before placement.]</li>
+<li>[Dr. Kopp: whether and how you use EMLA or another topical anesthetic, including application time and whether you cover it with an occlusive dressing.]</li>
+<li>[Dr. Kopp: when you go to intraosseous access, which bone you use first, and how you confirm placement.]</li>
+<li>[Dr. Kopp: how you secure and protect catheters and infusion lines, including whether you use an Elizabethan collar, and how you maintain patency.]</li>
+</ul>
+</li>
+<li><strong><a href="lidocaine-ketamine-cri-exotic-mammals.html">lidocaine-ketamine-cri-exotic-mammals</a></strong> (2):
+<ul>
+<li>[Dr. Kopp: your protocol for lidocaine and/or ketamine CRIs, including which species, the indications (perioperative analgesia, TIVA, gastrointestinal obstruction, or others), drugs and doses, how you prepare and deliver the infusion, and what you monitor.]</li>
+<li>[Dr. Kopp: what you have seen clinically when you use lidocaine and/or ketamine infusions in exotic companion mammals. Please describe this in your own words. Do not invent case details here.]</li>
+</ul>
+</li>
+<li><strong><a href="luxations-spinal-fractures-amputation-small-mammals.html">luxations-spinal-fractures-amputation-small-mammals</a></strong> (3):
+<ul>
+<li>[Dr. Kopp: these links assume both posts are approved.]</li>
+<li>[Dr. Kopp: add how you approach restraint, or how you counsel families on handling, if you want that here.]</li>
+<li>[Dr. Kopp: your own approach here, for example which luxations you manage with closed reduction and coaptation, when you refer, your analgesic plan for rabbits with spinal trauma, and whether and how you use limb blocks for amputation. Please confirm before anything implies Priest Lake performs orthopedic surgery or amputation.]</li>
+</ul>
+</li>
+<li><strong><a href="maropitant-capromorelin-exotic-mammals.html">maropitant-capromorelin-exotic-mammals</a></strong> (2):
+<ul>
+<li>[Dr. Kopp: whether and when you use maropitant in rabbits, guinea pigs, or ferrets (for example as an adjunct for visceral pain or nausea-associated anorexia), and your dose and route if you want to state them.]</li>
+<li>[Dr. Kopp: whether you use capromorelin at all, and how you choose between capromorelin and mirtazapine.]</li>
+</ul>
+</li>
+<li><strong><a href="rabbit-nasolacrimal-flush-dacryocystitis.html">rabbit-nasolacrimal-flush-dacryocystitis</a></strong> (7):
+<ul>
+<li>[Dr. Kopp: confirm and add your sedation threshold.]</li>
+<li>[Dr. Kopp: add the cannula or catheter size you prefer.]</li>
+<li>[Dr. Kopp: add your usual flush interval and endpoint.]</li>
+<li>[Dr. Kopp: add your approach to topical versus systemic therapy and when you add anti-inflammatories.]</li>
+<li>[Dr. Kopp: add how much weight you give dental treatment in recurrent cases.]</li>
+<li>[Dr. Kopp: confirm whether you tell families some rabbits need periodic flushing indefinitely.]</li>
+<li>[Dr. Kopp: add any surgical or salvage options you discuss for end-stage cases.]</li>
+</ul>
+</li>
+<li><strong><a href="orthopedic-imaging-rabbits-rodents-ferrets.html">orthopedic-imaging-rabbits-rodents-ferrets</a></strong> (2):
+<ul>
+<li>[Dr. Kopp: link to the osteoarthritis post if both are approved.]</li>
+<li>[Dr. Kopp: your own approach here, for example your standard views, when you sedate for radiographs, and when you recommend referral for CT. Please confirm what imaging Priest Lake offers before anything about equipment is added; the draft does not claim Priest Lake offers CT or advanced imaging.]</li>
+</ul>
+</li>
+<li><strong><a href="osteoarthritis-rabbits-guinea-pigs-lab-models.html">osteoarthritis-rabbits-guinea-pigs-lab-models</a></strong> (3):
+<ul>
+<li>[Dr. Kopp: do you want to add how you approach fluoroquinolone use in juvenile guinea pigs and rabbits? I did not pull the primary quinolone studies; ECM Paper Scanner can retrieve them if you want this section expanded.]</li>
+<li>[Dr. Kopp: keep or remove this section? I included it because colleagues may come across these models, but I want you to decide whether it belongs in this post.]</li>
+<li>[Dr. Kopp: your own approach here, for example how you recognize OA in guinea pigs and rabbits, when you take radiographs, and your long-term analgesic and environmental management. None of the papers in this issue evaluated OA treatment in pet rabbits or guinea pigs, so this section would be entirely your clinical practice and should be labeled that way.]</li>
+</ul>
+</li>
+<li><strong><a href="rabbit-pyelonephritis-upper-uti.html">rabbit-pyelonephritis-upper-uti</a></strong> (4):
+<ul>
+<li>[Dr. Kopp: add your technique, sedation, and the size threshold below which you avoid it.]</li>
+<li>[Dr. Kopp: add your second-line choices and when you use parenteral therapy.]</li>
+<li>[Dr. Kopp: add the duration you use and whether you recheck a culture.]</li>
+<li>[Dr. Kopp: add your fluid and analgesic approach in azotemic rabbits.]</li>
+</ul>
+</li>
+<li><strong><a href="rabbit-sepsis-recognition.html">rabbit-sepsis-recognition</a></strong> (5):
+<ul>
+<li>[Dr. Kopp: do you want to state the Doppler systolic threshold you treat as hypotensive in a conscious rabbit?]</li>
+<li>[Dr. Kopp: how you sequence active warming and fluid resuscitation in a hypothermic rabbit, and your initial bolus approach.]</li>
+<li>[Dr. Kopp: your first-hour analgesic plan for a septic rabbit, such as opioid choice and whether you add a ketamine or lidocaine CRI.]</li>
+<li>[Dr. Kopp: your empiric antimicrobial choices for a septic rabbit pending culture.]</li>
+<li>[Dr. Kopp: any patterns from your own septic rabbit cases you want to add, such as common sources or admission heart rate findings.]</li>
+</ul>
+</li>
+<li><strong><a href="rabbit-dental-abscess-surgery.html">rabbit-dental-abscess-surgery</a></strong> (5):
+<ul>
+<li>[Dr. Kopp: where you sample for culture (capsule wall versus exudate) and whether you submit anaerobic culture routinely.]</li>
+<li>[Dr. Kopp: whether you use clindamycin or ampicillin in packing material.]</li>
+<li>[Dr. Kopp: when you recommend CT before abscess surgery; CT for your patients is done through referral to an imaging center.]</li>
+<li>[Dr. Kopp: how you choose between packing, marsupialization with extraction, and en bloc excision, including which abscess locations and degrees of osteomyelitis push you toward each.]</li>
+<li>[Dr. Kopp: your systemic antimicrobial approach while awaiting culture, and typical treatment duration.]</li>
+</ul>
+</li>
+<li><strong><a href="ferret-collapse-differentials.html">ferret-collapse-differentials</a></strong> (3):
+<ul>
+<li>[Dr. Kopp: your dextrose approach in a collapsed ferret (bolus versus CRI, concentration, and how you handle a seizing ferret before IV access), and whether you give oral sugar sources at home.]</li>
+<li>[Dr. Kopp: whether echocardiography for your ferret patients is done through referral, and your heartworm testing approach.]</li>
+<li>[Dr. Kopp: revise this sequence to match how you actually triage.]</li>
+</ul>
+</li>
+<li><strong><a href="rabbit-thymoma.html">rabbit-thymoma</a></strong> (3):
+<ul>
+<li>[Dr. Kopp: confirm or revise this cytology statement, and whether you sedate for thoracic FNA in dyspneic rabbits.]</li>
+<li>[Dr. Kopp: whether you perform thoracotomy for thymoma at Priest Lake, refer for surgery, or both; and your perioperative approach to ventilation, chest drains, and analgesia.]</li>
+<li>[Dr. Kopp: whether you use prednisolone or other medical palliation for rabbits whose families decline surgery and radiation, and what you tell families to expect.]</li>
+</ul>
+</li>
+<li><strong><a href="ferret-urethral-obstruction-stabilization.html">ferret-urethral-obstruction-stabilization</a></strong> (3):
+<ul>
+<li>[Dr. Kopp: add whether you use deslorelin in obstructed ferrets, how you bridge the time to prostatic regression, and when you prefer adrenalectomy or tube cystostomy.]</li>
+<li>[Dr. Kopp: add your preferred analgesic and sedation protocol for obstructed ferrets.]</li>
+<li>[Dr. Kopp: add your catheter choice, approach, and how long you typically leave an indwelling catheter.]</li>
+</ul>
+</li>
+<li><strong><a href="rabbit-human-glucometers-okorie-kanu-2025.html">rabbit-human-glucometers-okorie-kanu-2025</a></strong> (1):
+<ul>
+<li>[Dr. Kopp: which meter or analyzer you use for rabbit glucose, whether you confirm a meter reading near a decision cutoff, and how you use glucose in anorectic or critical rabbits.]</li>
+</ul>
+</li>
+<li><strong><a href="ferret-insulinoma-dexmedetomidine-cri-anesthesia.html">ferret-insulinoma-dexmedetomidine-cri-anesthesia</a></strong> (1):
+<ul>
+<li>[Dr. Kopp: how you anesthetize ferrets with insulinoma, including fasting, whether you use a dexmedetomidine CRI, how you monitor glucose, and whether you give atipamezole in recovery.]</li>
+</ul>
+</li>
+<li><strong><a href="ferret-diabetes-mellitus-akamatsu-review.html">ferret-diabetes-mellitus-akamatsu-review</a></strong> (1):
+<ul>
+<li>[Dr. Kopp: if you have treated diabetic ferrets, how you confirm the diagnosis, which insulin you use, and what glucose threshold leads you to start insulin.]</li>
+</ul>
+</li>
+<li><strong><a href="cryptosporidium-rabbits-prevalence-zoonosis.html">cryptosporidium-rabbits-prevalence-zoonosis</a></strong> (1):
+<ul>
+<li>[Dr. Kopp: whether and how you test pet rabbits for Cryptosporidium, and what advice you give families about zoonotic risk.]</li>
+</ul>
+</li>
+<li><strong><a href="rabbit-prokinetics-di-girolamo-2025.html">rabbit-prokinetics-di-girolamo-2025</a></strong> (1):
+<ul>
+<li>[Dr. Kopp: confirm whether this wording still matches how you discuss these drugs with referring veterinarians, including the CRI caveat.]</li>
+</ul>
+</li>
+<li><strong><a href="rabbit-dental-conformational-risk-factors.html">rabbit-dental-conformational-risk-factors</a></strong> (1):
+<ul>
+<li>[Dr. Kopp: how you counsel families about breed conformation and dental risk, and when a visual oral exam is enough versus when you recommend imaging.]</li>
+</ul>
+</li>
+<li><strong><a href="rabbit-dental-disease-uk-primary-care.html">rabbit-dental-disease-uk-primary-care</a></strong> (1):
+<ul>
+<li>[Dr. Kopp: your approach to conscious versus anesthetized oral examination, when you image, and how you talk with families about repeated trimming versus addressing diet and underlying disease.]</li>
+</ul>
+</li>
+<li><strong><a href="guinea-pig-welfare-husbandry-behaviour-survey.html">guinea-pig-welfare-husbandry-behaviour-survey</a></strong> (1):
+<ul>
+<li>[Dr. Kopp: what husbandry points you emphasize at guinea pig visits, including companionship, hay, and how often you recommend routine examinations.]</li>
+</ul>
+</li>
+<li><strong><a href="rabbit-rumm-block-cadaver-medial-vs-lateral.html">rabbit-rumm-block-cadaver-medial-vs-lateral</a></strong> (1):
+<ul>
+<li>[Dr. Kopp: whether you use peripheral nerve blocks in rabbits, including RUMM or other thoracic-limb blocks, and how you incorporate them into a multimodal plan.]</li>
+</ul>
+</li>
+<li><strong><a href="rabbit-leca-lop-eared-ear-canal.html">rabbit-leca-lop-eared-ear-canal</a></strong> (1):
+<ul>
+<li>[Dr. Kopp: which ear-canal cases you manage medically, which you refer, and whether you use or recommend lateral wall resection versus other ear surgeries.]</li>
+</ul>
+</li>
+<li><strong><a href="rabbit-ketamine-isoflurane-mac-barter-2025.html">rabbit-ketamine-isoflurane-mac-barter-2025</a></strong> (1):
+<ul>
+<li>[Dr. Kopp: how you use ketamine infusions in rabbits, including target rates, and how this MAC work fits with your lidocaine-ketamine protocols.]</li>
+</ul>
+</li>
+<li><strong><a href="rabbit-odontogenic-abscess-craciun-review.html">rabbit-odontogenic-abscess-craciun-review</a></strong> (1):
+<ul>
+<li>[Dr. Kopp: your usual workup and surgical approach for a rabbit facial abscess, including when you culture, image, and refer.]</li>
+</ul>
+</li>
+<li><strong><a href="rabbit-alfaxalone-tiva-versus-isoflurane.html">rabbit-alfaxalone-tiva-versus-isoflurane</a></strong> (1):
+<ul>
+<li>[Dr. Kopp: whether you use alfaxalone infusions for rabbit maintenance, at what rates, and how you support ventilation.]</li>
+</ul>
+</li>
+<li><strong><a href="ferret-cannabinoid-intoxication-intravenous-lipid-emulsion.html">ferret-cannabinoid-intoxication-intravenous-lipid-emulsion</a></strong> (1):
+<ul>
+<li>[Dr. Kopp: whether you have treated cannabinoid ingestion in ferrets or other small mammals, and whether you use ILE.]</li>
+</ul>
+</li>
+<li><strong><a href="rabbit-dietary-protein-adult-companion-palumbo.html">rabbit-dietary-protein-adult-companion-palumbo</a></strong> (1):
+<ul>
+<li>[Dr. Kopp: how you discuss pellet protein content with families, and whether this trial changes anything in your feeding advice.]</li>
+</ul>
+</li>
+<li><strong><a href="guinea-pig-amylase-thirty-day-mortality.html">guinea-pig-amylase-thirty-day-mortality</a></strong> (1):
+<ul>
+<li>[Dr. Kopp: whether you routinely include amylase on guinea pig biochemistry panels, how you interpret a markedly high value, and whether a high BUN changes your conversation with families more than amylase does.]</li>
+</ul>
+</li>
+<li><strong><a href="rabbit-surgical-biopsies-leporipoxvirus-taiwan.html">rabbit-surgical-biopsies-leporipoxvirus-taiwan</a></strong> (1):
+<ul>
+<li>[Dr. Kopp: how you prioritize biopsy or excision of rabbit skin masses, and how you discuss uterine adenocarcinoma risk and spay timing with families.]</li>
+</ul>
+</li>
+<li><strong><a href="rabbit-vatinoxan-medetomidine-ketamine-butorphanol.html">rabbit-vatinoxan-medetomidine-ketamine-butorphanol</a></strong> (1):
+<ul>
+<li>[Dr. Kopp: which intramuscular induction combinations you use in rabbits, whether you have used Zenalpha in this species, and how you support blood pressure when an alpha-2 agonist is part of the protocol.]</li>
+</ul>
+</li>
+<li><strong><a href="guinea-pig-gist-epithelioid-morphology.html">guinea-pig-gist-epithelioid-morphology</a></strong> (1):
+<ul>
+<li>[Dr. Kopp: how you work up an older guinea pig with an abdominal mass, and whether you have seen intestinal mesenchymal tumors in this species.]</li>
+</ul>
+</li>
+<li><strong><a href="rabbit-pulmonary-emphysema-ct.html">rabbit-pulmonary-emphysema-ct</a></strong> (1):
+<ul>
+<li>[Dr. Kopp: when you recommend thoracic imaging for a rabbit with respiratory signs, and how you counsel families when emphysema is found as an incidental or progressive CT finding.]</li>
+</ul>
+</li>
+<li><strong><a href="rabbit-dexmedetomidine-ketamine-propofol-sevoflurane.html">rabbit-dexmedetomidine-ketamine-propofol-sevoflurane</a></strong> (1):
+<ul>
+<li>[Dr. Kopp: whether you use dexmedetomidine at or near this dose in rabbits, how you combine it with ketamine, propofol, or a volatile anesthetic, and how you monitor and treat hyperglycemia or nystagmus under anesthesia.]</li>
+</ul>
+</li>
+<li><strong><a href="chinchilla-juvenile-enclosure-size-preference.html">chinchilla-juvenile-enclosure-size-preference</a></strong> (1):
+<ul>
+<li>[Dr. Kopp: how you discuss enclosure size, hide boxes, dust baths, and flooring when you talk with families about chinchilla housing.]</li>
+</ul>
+</li>
+<li><strong><a href="guinea-pig-urogenital-b-cell-lymphoma.html">guinea-pig-urogenital-b-cell-lymphoma</a></strong> (1):
+<ul>
+<li>[Dr. Kopp: how you work up perineal swelling or marked lymphocytosis in a guinea pig, and whether you have seen lymphoma in this species.]</li>
+</ul>
+</li>
+<li><strong><a href="rabbit-otitis-media-peca-without-bulla-osteotomy.html">rabbit-otitis-media-peca-without-bulla-osteotomy</a></strong> (1):
+<ul>
+<li>[Dr. Kopp: when you manage rabbit otitis media medically versus surgically, which procedures you perform or refer, and how you counsel families about lingering head tilt.]</li>
+</ul>
+</li>
+<li><strong><a href="rabbit-cataract-phacoemulsification-outcomes.html">rabbit-cataract-phacoemulsification-outcomes</a></strong> (1):
+<ul>
+<li>[Dr. Kopp: when you refer a rabbit with a cataract or phacoclastic uveitis to an ophthalmologist, how you use <em>E. cuniculi</em> serology, and whether you start fenbendazole before surgery.]</li>
+</ul>
+</li>
+<li><strong><a href="rabbit-lop-ear-conformation-and-ear-abnormalities.html">rabbit-lop-ear-conformation-and-ear-abnormalities</a></strong> (1):
+<ul>
+<li>[Dr. Kopp: how you examine lop-eared rabbits, when you recommend imaging for suspected otitis media, and how you talk with families about ear conformation as a risk factor.]</li>
+</ul>
+</li>
+<li><strong><a href="guinea-pig-cystitis-sepsis.html">guinea-pig-cystitis-sepsis</a></strong> (1):
+<ul>
+<li>[Dr. Kopp: how you collect urine for culture in guinea pigs, your first-line treatment while culture is pending, and how you escalate analgesia and hospitalization in a painful, anorectic patient.]</li>
+</ul>
+</li>
+<li><strong><a href="rabbit-warmed-inspired-air-hypothermia.html">rabbit-warmed-inspired-air-hypothermia</a></strong> (1):
+<ul>
+<li>[Dr. Kopp: what heat support you use for rabbit anesthesia, whether you have a heated breathing circuit, and how you define and treat perianesthetic hypothermia.]</li>
+</ul>
+</li>
+<li><strong><a href="rabbit-gabapentin-before-xylazine-ketamine.html">rabbit-gabapentin-before-xylazine-ketamine</a></strong> (1):
+<ul>
+<li>[Dr. Kopp: whether you use gabapentin before rabbit anesthesia or for postoperative pain, the dose and timing you use, and whether you have seen prolonged recovery when it is combined with an alpha-2 agonist.]</li>
+</ul>
+</li>
+<li><strong><a href="rabbit-oral-tramadol-pharmacokinetics.html">rabbit-oral-tramadol-pharmacokinetics</a></strong> (1):
+<ul>
+<li>[Dr. Kopp: whether you prescribe oral tramadol in rabbits, the dose and interval you use, how you judge whether it is helping, and what you combine it with.]</li>
+</ul>
+</li>
+<li><strong><a href="rabbit-vcm-vet-isoflurane-temperature.html">rabbit-vcm-vet-isoflurane-temperature</a></strong> (1):
+<ul>
+<li>[Dr. Kopp: whether you use VCM-Vet or another viscoelastic method in rabbits, and how you interpret a tracing obtained under anesthesia or in a cool patient.]</li>
+</ul>
+</li>
+<li><strong><a href="seoul-virus-pet-rats.html">seoul-virus-pet-rats</a></strong> (1):
+<ul>
+<li>[Dr. Kopp: any specific testing or quarantine interval you want families to follow for new rats.]</li>
+</ul>
+</li>
+<li><strong><a href="li-2026-pet-rodents-cryptosporidium.html">li-2026-pet-rodents-cryptosporidium</a></strong> (1):
+<ul>
+<li>[Dr. Kopp: whether you test pet rodents for <em>Cryptosporidium</em>, and what you tell families when a hamster has diarrhea.]</li>
+</ul>
+</li>
+<li><strong><a href="magalhaes-2022-ecuniculi-one-health.html">magalhaes-2022-ecuniculi-one-health</a></strong> (1):
+<ul>
+<li>[Dr. Kopp: any changes you want to the existing family-post wording on human risk, fenbendazole, and CBC monitoring.]</li>
+</ul>
+</li>
+<li><strong><a href="dzupova-2026-cowpox-pet-rats.html">dzupova-2026-cowpox-pet-rats</a></strong> (1):
+<ul>
+<li>[Dr. Kopp: whether you would mention cowpox when a household has new rats and a person develops a necrotic skin lesion, and how you would handle dead rats in that setting.]</li>
+</ul>
+</li>
+<li><strong><a href="kottferova-2023-hedgehog-t-erinacei-review.html">kottferova-2023-hedgehog-t-erinacei-review</a></strong> (1):
+<ul>
+<li>[Dr. Kopp: any wording you want for families about gloves, bedding, and seeing a physician for a new hand rash.]</li>
+</ul>
+</li>
+<li><strong><a href="racnik-2021-ferret-sars-cov-2-household.html">racnik-2021-ferret-sars-cov-2-household</a></strong> (1):
+<ul>
+<li>[Dr. Kopp: what you currently tell families when someone in the house has COVID-19 or influenza and there is a ferret at home.]</li>
+</ul>
+</li>
+<li><strong><a href="cammisa-2026-lcmv-review.html">cammisa-2026-lcmv-review</a></strong> (1):
+<ul>
+<li>[Dr. Kopp: what you currently tell pregnant or immunocompromised families who keep mice or hamsters.]</li>
+</ul>
+</li>
+<li><strong><a href="mehl-2026-pet-rats-seoul-rat-hev.html">mehl-2026-pet-rats-seoul-rat-hev</a></strong> (1):
+<ul>
+<li>[Dr. Kopp: whether rHEV changes any advice you already give about Seoul virus and pet rats.]</li>
+</ul>
+</li>
+<li><strong><a href="waltenburg-2021-salmonella-hedgehogs.html">waltenburg-2021-salmonella-hedgehogs</a></strong> (1):
+<ul>
+<li>[Dr. Kopp: what you tell families with young children about hedgehogs, and whether you ever test a hedgehog for <em>Salmonella</em>.]</li>
+</ul>
+</li>
+<li><strong><a href="knust-2020-seoul-virus-ratteries.html">knust-2020-seoul-virus-ratteries</a></strong> (1):
+<ul>
+<li>[Dr. Kopp: what testing or quarantine advice you give when a family buys rats from a home breeder.]</li>
+</ul>
+</li>
+<li><strong><a href="baalmann-2025-seoul-pet-rat-breeding-facility.html">baalmann-2025-seoul-pet-rat-breeding-facility</a></strong> (1):
+<ul>
+<li>[Dr. Kopp: any advice you already give people who visit or buy from home ratteries.]</li>
+</ul>
+</li>
+<li><strong><a href="tanabe-2026-hedgehog-t-erinacei-tinea-corporis.html">tanabe-2026-hedgehog-t-erinacei-tinea-corporis</a></strong> (1):
+<ul>
+<li>[Dr. Kopp: how you sample a hedgehog for dermatophytes, and what you tell families when a person in the house has a hand rash.]</li>
+</ul>
+</li>
+<li><strong><a href="weber-2026-guinea-pig-t-benhamiae.html">weber-2026-guinea-pig-t-benhamiae</a></strong> (1):
+<ul>
+<li>[Dr. Kopp: whether you routinely culture guinea pigs in a household with a human hand rash, even when the animal looks only mildly affected.]</li>
+</ul>
+</li>
+<li><strong><a href="cibulka-2026-hedgehog-t-erinacei-sampling.html">cibulka-2026-hedgehog-t-erinacei-sampling</a></strong> (1):
+<ul>
+<li>[Dr. Kopp: which sampling method you use in practice, and whether you culture asymptomatic hedgehogs in households with a human rash.]</li>
+</ul>
+</li>
+<li><strong><a href="dovidio-2023-zoonotic-dermatoses-ecm.html">dovidio-2023-zoonotic-dermatoses-ecm</a></strong> (1):
+<ul>
+<li>[Dr. Kopp: any diseases on this list you would emphasize or downplay for a referring-vet audience.]</li>
+</ul>
+</li>
+</ul>
+<h2 id="dose-unit-and-denominator-check-against-pubmed-abstracts-pro-journal-club-zoonosis-posts">Dose, unit, and denominator check against PubMed abstracts (pro, Journal Club, zoonosis posts)</h2>
+<p><code>tokens</code> = distinct numbers with a unit or percent in the post text; <code>not in abstract</code> = tokens that do not appear in the cited paper's abstract (need the full text to verify; not an error finding).</p>
+<div class="table-scroll">
+<table>
+<thead><tr>
+<th>Post</th>
+<th>tokens</th>
+<th>not in abstract</th>
+<th>DOIs</th>
+<th>DOIs with no PubMed abstract</th>
+</tr></thead>
+<tbody>
+<tr>
+<td><a href="rabbit-hind-limb-paresis-workup.html">rabbit-hind-limb-paresis-workup</a></td>
+<td>2</td>
+<td>0</td>
+<td>8</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="antibiotic-selection-rabbits-guinea-pigs.html">antibiotic-selection-rabbits-guinea-pigs</a></td>
+<td>4</td>
+<td>4</td>
+<td>10</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="guinea-pig-bordetella-streptococcus-respiratory.html">guinea-pig-bordetella-streptococcus-respiratory</a></td>
+<td>0</td>
+<td>0</td>
+<td>7</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="ferret-ece-ibd-intestinal-lymphoma.html">ferret-ece-ibd-intestinal-lymphoma</a></td>
+<td>0</td>
+<td>0</td>
+<td>7</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="rabbit-enterotoxemia-antibiotic-associated-enteropathy.html">rabbit-enterotoxemia-antibiotic-associated-enteropathy</a></td>
+<td>6</td>
+<td>5</td>
+<td>5</td>
+<td>1</td>
+</tr>
+<tr>
+<td><a href="ferret-lymphoma-clinical-update.html">ferret-lymphoma-clinical-update</a></td>
+<td>0</td>
+<td>0</td>
+<td>6</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="fluid-therapy-shock-exotic-mammals.html">fluid-therapy-shock-exotic-mammals</a></td>
+<td>10</td>
+<td>1</td>
+<td>13</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="rabbit-small-mammal-fracture-fixation.html">rabbit-small-mammal-fracture-fixation</a></td>
+<td>2</td>
+<td>2</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="guinea-pig-gdv.html">guinea-pig-gdv</a></td>
+<td>0</td>
+<td>0</td>
+<td>4</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="guinea-pig-hyperthyroidism-diagnosis-treatment.html">guinea-pig-hyperthyroidism-diagnosis-treatment</a></td>
+<td>2</td>
+<td>2</td>
+<td>8</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="ivc-placement-exotic-companion-mammals.html">ivc-placement-exotic-companion-mammals</a></td>
+<td>7</td>
+<td>7</td>
+<td>12</td>
+<td>3</td>
+</tr>
+<tr>
+<td><a href="lidocaine-ketamine-cri-exotic-mammals.html">lidocaine-ketamine-cri-exotic-mammals</a></td>
+<td>49</td>
+<td>25</td>
+<td>17</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="luxations-spinal-fractures-amputation-small-mammals.html">luxations-spinal-fractures-amputation-small-mammals</a></td>
+<td>1</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="maropitant-capromorelin-exotic-mammals.html">maropitant-capromorelin-exotic-mammals</a></td>
+<td>8</td>
+<td>0</td>
+<td>7</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="rabbit-nasolacrimal-flush-dacryocystitis.html">rabbit-nasolacrimal-flush-dacryocystitis</a></td>
+<td>0</td>
+<td>0</td>
+<td>3</td>
+<td>1</td>
+</tr>
+<tr>
+<td><a href="orthopedic-imaging-rabbits-rodents-ferrets.html">orthopedic-imaging-rabbits-rodents-ferrets</a></td>
+<td>1</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="osteoarthritis-rabbits-guinea-pigs-lab-models.html">osteoarthritis-rabbits-guinea-pigs-lab-models</a></td>
+<td>1</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="rabbit-pyelonephritis-upper-uti.html">rabbit-pyelonephritis-upper-uti</a></td>
+<td>0</td>
+<td>0</td>
+<td>5</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="rabbit-sepsis-recognition.html">rabbit-sepsis-recognition</a></td>
+<td>11</td>
+<td>3</td>
+<td>11</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="rabbit-dental-abscess-surgery.html">rabbit-dental-abscess-surgery</a></td>
+<td>1</td>
+<td>1</td>
+<td>6</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="ferret-collapse-differentials.html">ferret-collapse-differentials</a></td>
+<td>8</td>
+<td>1</td>
+<td>8</td>
+<td>1</td>
+</tr>
+<tr>
+<td><a href="rabbit-thymoma.html">rabbit-thymoma</a></td>
+<td>1</td>
+<td>0</td>
+<td>6</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="ferret-urethral-obstruction-stabilization.html">ferret-urethral-obstruction-stabilization</a></td>
+<td>4</td>
+<td>0</td>
+<td>5</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="rabbit-human-glucometers-okorie-kanu-2025.html">rabbit-human-glucometers-okorie-kanu-2025</a></td>
+<td>10</td>
+<td>10</td>
+<td>2</td>
+<td>1</td>
+</tr>
+<tr>
+<td><a href="ferret-insulinoma-dexmedetomidine-cri-anesthesia.html">ferret-insulinoma-dexmedetomidine-cri-anesthesia</a></td>
+<td>27</td>
+<td>27</td>
+<td>2</td>
+<td>1</td>
+</tr>
+<tr>
+<td><a href="ferret-diabetes-mellitus-akamatsu-review.html">ferret-diabetes-mellitus-akamatsu-review</a></td>
+<td>2</td>
+<td>2</td>
+<td>1</td>
+<td>1</td>
+</tr>
+<tr>
+<td><a href="cryptosporidium-rabbits-prevalence-zoonosis.html">cryptosporidium-rabbits-prevalence-zoonosis</a></td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="rabbit-prokinetics-di-girolamo-2025.html">rabbit-prokinetics-di-girolamo-2025</a></td>
+<td>14</td>
+<td>10</td>
+<td>1</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="rabbit-dental-conformational-risk-factors.html">rabbit-dental-conformational-risk-factors</a></td>
+<td>1</td>
+<td>1</td>
+<td>1</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="rabbit-dental-disease-uk-primary-care.html">rabbit-dental-disease-uk-primary-care</a></td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="guinea-pig-welfare-husbandry-behaviour-survey.html">guinea-pig-welfare-husbandry-behaviour-survey</a></td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="rabbit-rumm-block-cadaver-medial-vs-lateral.html">rabbit-rumm-block-cadaver-medial-vs-lateral</a></td>
+<td>3</td>
+<td>3</td>
+<td>1</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="rabbit-leca-lop-eared-ear-canal.html">rabbit-leca-lop-eared-ear-canal</a></td>
+<td>9</td>
+<td>9</td>
+<td>1</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="rabbit-ketamine-isoflurane-mac-barter-2025.html">rabbit-ketamine-isoflurane-mac-barter-2025</a></td>
+<td>10</td>
+<td>4</td>
+<td>1</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="rabbit-odontogenic-abscess-craciun-review.html">rabbit-odontogenic-abscess-craciun-review</a></td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="rabbit-alfaxalone-tiva-versus-isoflurane.html">rabbit-alfaxalone-tiva-versus-isoflurane</a></td>
+<td>5</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="ferret-cannabinoid-intoxication-intravenous-lipid-emulsion.html">ferret-cannabinoid-intoxication-intravenous-lipid-emulsion</a></td>
+<td>22</td>
+<td>22</td>
+<td>1</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="rabbit-dietary-protein-adult-companion-palumbo.html">rabbit-dietary-protein-adult-companion-palumbo</a></td>
+<td>13</td>
+<td>11</td>
+<td>1</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="guinea-pig-amylase-thirty-day-mortality.html">guinea-pig-amylase-thirty-day-mortality</a></td>
+<td>3</td>
+<td>2</td>
+<td>1</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="rabbit-surgical-biopsies-leporipoxvirus-taiwan.html">rabbit-surgical-biopsies-leporipoxvirus-taiwan</a></td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="rabbit-vatinoxan-medetomidine-ketamine-butorphanol.html">rabbit-vatinoxan-medetomidine-ketamine-butorphanol</a></td>
+<td>9</td>
+<td>5</td>
+<td>1</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="guinea-pig-gist-epithelioid-morphology.html">guinea-pig-gist-epithelioid-morphology</a></td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="rabbit-pulmonary-emphysema-ct.html">rabbit-pulmonary-emphysema-ct</a></td>
+<td>2</td>
+<td>2</td>
+<td>1</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="rabbit-dexmedetomidine-ketamine-propofol-sevoflurane.html">rabbit-dexmedetomidine-ketamine-propofol-sevoflurane</a></td>
+<td>10</td>
+<td>10</td>
+<td>1</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="chinchilla-juvenile-enclosure-size-preference.html">chinchilla-juvenile-enclosure-size-preference</a></td>
+<td>1</td>
+<td>1</td>
+<td>1</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="guinea-pig-urogenital-b-cell-lymphoma.html">guinea-pig-urogenital-b-cell-lymphoma</a></td>
+<td>5</td>
+<td>4</td>
+<td>1</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="rabbit-otitis-media-peca-without-bulla-osteotomy.html">rabbit-otitis-media-peca-without-bulla-osteotomy</a></td>
+<td>6</td>
+<td>6</td>
+<td>1</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="rabbit-cataract-phacoemulsification-outcomes.html">rabbit-cataract-phacoemulsification-outcomes</a></td>
+<td>1</td>
+<td>1</td>
+<td>1</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="rabbit-lop-ear-conformation-and-ear-abnormalities.html">rabbit-lop-ear-conformation-and-ear-abnormalities</a></td>
+<td>1</td>
+<td>1</td>
+<td>2</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="guinea-pig-cystitis-sepsis.html">guinea-pig-cystitis-sepsis</a></td>
+<td>13</td>
+<td>13</td>
+<td>1</td>
+<td>1</td>
+</tr>
+<tr>
+<td><a href="rabbit-warmed-inspired-air-hypothermia.html">rabbit-warmed-inspired-air-hypothermia</a></td>
+<td>7</td>
+<td>7</td>
+<td>1</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="rabbit-gabapentin-before-xylazine-ketamine.html">rabbit-gabapentin-before-xylazine-ketamine</a></td>
+<td>6</td>
+<td>3</td>
+<td>1</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="rabbit-oral-tramadol-pharmacokinetics.html">rabbit-oral-tramadol-pharmacokinetics</a></td>
+<td>5</td>
+<td>4</td>
+<td>1</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="rabbit-vcm-vet-isoflurane-temperature.html">rabbit-vcm-vet-isoflurane-temperature</a></td>
+<td>10</td>
+<td>6</td>
+<td>1</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="cowpox-pet-rats.html">cowpox-pet-rats</a></td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>1</td>
+</tr>
+<tr>
+<td><a href="cryptosporidium-pet-rodents-hamsters.html">cryptosporidium-pet-rodents-hamsters</a></td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="ferrets-and-household-respiratory-viruses.html">ferrets-and-household-respiratory-viruses</a></td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="hedgehog-ringworm-and-people.html">hedgehog-ringworm-and-people</a></td>
+<td>0</td>
+<td>0</td>
+<td>3</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="lcmv-pet-mice-hamsters-pregnancy.html">lcmv-pet-mice-hamsters-pregnancy</a></td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="seoul-virus-pet-rats.html">seoul-virus-pet-rats</a></td>
+<td>0</td>
+<td>0</td>
+<td>3</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="li-2026-pet-rodents-cryptosporidium.html">li-2026-pet-rodents-cryptosporidium</a></td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="magalhaes-2022-ecuniculi-one-health.html">magalhaes-2022-ecuniculi-one-health</a></td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="dzupova-2026-cowpox-pet-rats.html">dzupova-2026-cowpox-pet-rats</a></td>
+<td>2</td>
+<td>2</td>
+<td>1</td>
+<td>1</td>
+</tr>
+<tr>
+<td><a href="kottferova-2023-hedgehog-t-erinacei-review.html">kottferova-2023-hedgehog-t-erinacei-review</a></td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="racnik-2021-ferret-sars-cov-2-household.html">racnik-2021-ferret-sars-cov-2-household</a></td>
+<td>8</td>
+<td>8</td>
+<td>1</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="cammisa-2026-lcmv-review.html">cammisa-2026-lcmv-review</a></td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="mehl-2026-pet-rats-seoul-rat-hev.html">mehl-2026-pet-rats-seoul-rat-hev</a></td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="waltenburg-2021-salmonella-hedgehogs.html">waltenburg-2021-salmonella-hedgehogs</a></td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="knust-2020-seoul-virus-ratteries.html">knust-2020-seoul-virus-ratteries</a></td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="baalmann-2025-seoul-pet-rat-breeding-facility.html">baalmann-2025-seoul-pet-rat-breeding-facility</a></td>
+<td>5</td>
+<td>5</td>
+<td>1</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="tanabe-2026-hedgehog-t-erinacei-tinea-corporis.html">tanabe-2026-hedgehog-t-erinacei-tinea-corporis</a></td>
+<td>2</td>
+<td>2</td>
+<td>1</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="weber-2026-guinea-pig-t-benhamiae.html">weber-2026-guinea-pig-t-benhamiae</a></td>
+<td>2</td>
+<td>2</td>
+<td>1</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="cibulka-2026-hedgehog-t-erinacei-sampling.html">cibulka-2026-hedgehog-t-erinacei-sampling</a></td>
+<td>2</td>
+<td>2</td>
+<td>1</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="dovidio-2023-zoonotic-dermatoses-ecm.html">dovidio-2023-zoonotic-dermatoses-ecm</a></td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+</tr>
+</tbody></table></div>
+<p>Posts where every number token was found in the abstracts: <a href="rabbit-hind-limb-paresis-workup.html">rabbit-hind-limb-paresis-workup</a>, <a href="guinea-pig-bordetella-streptococcus-respiratory.html">guinea-pig-bordetella-streptococcus-respiratory</a>, <a href="ferret-ece-ibd-intestinal-lymphoma.html">ferret-ece-ibd-intestinal-lymphoma</a>, <a href="ferret-lymphoma-clinical-update.html">ferret-lymphoma-clinical-update</a>, <a href="guinea-pig-gdv.html">guinea-pig-gdv</a>, <a href="maropitant-capromorelin-exotic-mammals.html">maropitant-capromorelin-exotic-mammals</a>, <a href="rabbit-nasolacrimal-flush-dacryocystitis.html">rabbit-nasolacrimal-flush-dacryocystitis</a>, <a href="rabbit-pyelonephritis-upper-uti.html">rabbit-pyelonephritis-upper-uti</a>, <a href="rabbit-thymoma.html">rabbit-thymoma</a>, <a href="ferret-urethral-obstruction-stabilization.html">ferret-urethral-obstruction-stabilization</a>, <a href="cryptosporidium-rabbits-prevalence-zoonosis.html">cryptosporidium-rabbits-prevalence-zoonosis</a>, <a href="rabbit-dental-disease-uk-primary-care.html">rabbit-dental-disease-uk-primary-care</a>, <a href="guinea-pig-welfare-husbandry-behaviour-survey.html">guinea-pig-welfare-husbandry-behaviour-survey</a>, <a href="rabbit-odontogenic-abscess-craciun-review.html">rabbit-odontogenic-abscess-craciun-review</a>, <a href="rabbit-alfaxalone-tiva-versus-isoflurane.html">rabbit-alfaxalone-tiva-versus-isoflurane</a>, <a href="rabbit-surgical-biopsies-leporipoxvirus-taiwan.html">rabbit-surgical-biopsies-leporipoxvirus-taiwan</a>, <a href="guinea-pig-gist-epithelioid-morphology.html">guinea-pig-gist-epithelioid-morphology</a>, <a href="cowpox-pet-rats.html">cowpox-pet-rats</a>, <a href="cryptosporidium-pet-rodents-hamsters.html">cryptosporidium-pet-rodents-hamsters</a>, <a href="ferrets-and-household-respiratory-viruses.html">ferrets-and-household-respiratory-viruses</a>, <a href="hedgehog-ringworm-and-people.html">hedgehog-ringworm-and-people</a>, <a href="lcmv-pet-mice-hamsters-pregnancy.html">lcmv-pet-mice-hamsters-pregnancy</a>, <a href="seoul-virus-pet-rats.html">seoul-virus-pet-rats</a>, <a href="li-2026-pet-rodents-cryptosporidium.html">li-2026-pet-rodents-cryptosporidium</a>, <a href="magalhaes-2022-ecuniculi-one-health.html">magalhaes-2022-ecuniculi-one-health</a>, <a href="kottferova-2023-hedgehog-t-erinacei-review.html">kottferova-2023-hedgehog-t-erinacei-review</a>, <a href="cammisa-2026-lcmv-review.html">cammisa-2026-lcmv-review</a>, <a href="mehl-2026-pet-rats-seoul-rat-hev.html">mehl-2026-pet-rats-seoul-rat-hev</a>, <a href="waltenburg-2021-salmonella-hedgehogs.html">waltenburg-2021-salmonella-hedgehogs</a>, <a href="knust-2020-seoul-virus-ratteries.html">knust-2020-seoul-virus-ratteries</a>, <a href="dovidio-2023-zoonotic-dermatoses-ecm.html">dovidio-2023-zoonotic-dermatoses-ecm</a>. Posts with the most numbers that need the full text: <a href="ferret-insulinoma-dexmedetomidine-cri-anesthesia.html">ferret-insulinoma-dexmedetomidine-cri-anesthesia</a> (27), <a href="lidocaine-ketamine-cri-exotic-mammals.html">lidocaine-ketamine-cri-exotic-mammals</a> (25), <a href="ferret-cannabinoid-intoxication-intravenous-lipid-emulsion.html">ferret-cannabinoid-intoxication-intravenous-lipid-emulsion</a> (22), <a href="guinea-pig-cystitis-sepsis.html">guinea-pig-cystitis-sepsis</a> (13), <a href="rabbit-dietary-protein-adult-companion-palumbo.html">rabbit-dietary-protein-adult-companion-palumbo</a> (11), <a href="rabbit-prokinetics-di-girolamo-2025.html">rabbit-prokinetics-di-girolamo-2025</a> (10), <a href="rabbit-human-glucometers-okorie-kanu-2025.html">rabbit-human-glucometers-okorie-kanu-2025</a> (10), <a href="rabbit-dexmedetomidine-ketamine-propofol-sevoflurane.html">rabbit-dexmedetomidine-ketamine-propofol-sevoflurane</a> (10).</p>
+<p>Lidocaine-ketamine CRI post: numbers checked against abstracts and found there: Schnellbacher 2013 (2.09% baseline MAC, 10.5% and 21.7% MAC reductions, 0.654 and 1.578 μg/mL, 2.0 mg/kg loading dose), Schnellbacher 2017 (0.06 mg/kg buprenorphine, 100 μg/kg/min, 7 per group), Huckins 2024 (64 events, 89.7%, 56%), Moreno 2025 (30.6 to 61.6 mg/kg, 15.5 to 19 mg/kg), Muir 2003 (48%, 29%, 25%, 45%), Barter ketamine pharmacokinetics (3,217 mL/kg appears as 3217). Numbers in the post that are NOT in any cited abstract and need the full text before publication: ketamine 35 mg/kg and xylazine 2 mg/kg and meloxicam 1 mg/kg and the 2 mg/kg lidocaine bolus (Schnellbacher 2017); 75 to 100 μg/kg/min, mean fluid rates 132.7 and 184.5 mL/kg/day, and odds ratio 7.73 (95% CI 1.91 to 39.4) (Huckins 2024); 20% ILE as 1.5 mL/kg then 15 mL/kg/h (Moreno 2025); the chinchilla case values (buprenorphine 0.03 mg/kg, lidocaine 100 μg/kg/min, ketamine 0.6 mg/kg/h, propofol 1.6 and 2.0 mg/kg/h, temperatures 33.0 and 35.1 °C), which come from your own case report and should be checked against your records.</p>
+    <p class="back-link"><a href="approvals.html">← Posts awaiting approval</a></p>
+  </section>
+  <p class="disclaimer">This article is general information, not medical advice for your pet. Reading it doesn't create a veterinarian-client-patient relationship (VCPR). Please talk with your own veterinarian before making changes to your pet's care.</p>
+  <footer>
+    <p>&copy; 2026 Dr. Logan Kopp, DABVP (ECM)</p>
+    <p><a href="../areas-we-serve.html">Areas we serve</a></p>
+  </footer>
+</body>
+</html>
