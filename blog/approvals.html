@@ -49,19 +49,41 @@
       border-top: 1px solid #d5e3ea;
       scroll-margin-top: 5.5rem;
     }
-    .approvals .review-callout {
+    .approvals .review-resources {
       background: #f4c430;
       border-radius: 8px;
-      padding: 0.9rem 1rem;
+      padding: 0.95rem 1rem 1.05rem;
       margin: 0.15rem 0 1.35rem;
+    }
+    .approvals .review-resources h2 {
+      margin: 0 0 0.55rem;
+      font-size: 1.15rem;
+      line-height: 1.3;
+      color: #1a1a1a;
+    }
+    .approvals .review-resources ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 0.55rem;
+    }
+    .approvals .review-resources a,
+    .approvals .review-resources a:visited {
+      color: #1a1a1a;
       font-weight: 700;
       font-size: 1.05rem;
-      line-height: 1.4;
-    }
-    .approvals .review-callout a,
-    .approvals .review-callout a:visited {
-      color: #1a1a1a;
+      line-height: 1.35;
       text-decoration: underline;
+      overflow-wrap: anywhere;
+    }
+    @media (min-width: 700px) {
+      .approvals .review-resources ul {
+        flex-direction: row;
+        flex-wrap: wrap;
+        gap: 0.45rem 1.25rem;
+      }
     }
     @media (max-width: 768px) {
       .approvals .blog-preview {
@@ -69,6 +91,13 @@
       }
       .approvals h2 {
         margin-top: 2.25rem;
+      }
+      .approvals .review-resources h2 {
+        margin-top: 0;
+      }
+      .approvals .review-resources a {
+        display: inline-block;
+        padding: 0.2rem 0;
       }
     }
   </style>
@@ -86,7 +115,16 @@
   </header>
   <section class="container blog-index approvals" style="padding: 3rem 20px 4rem; max-width: 800px;">
     <h1>Posts Awaiting Approval</h1>
-    <p class="review-callout"><a href="review-changes-2026-12-01.html">See what changed in the December 1 review</a></p>
+    <section class="review-resources" aria-labelledby="review-resources">
+      <h2 id="review-resources">Review resources</h2>
+      <ul>
+        <li><a href="review-changes-2026-12-01.html">Round 1 changes</a></li>
+        <li><a href="review-changes-2026-12-01b.html">Round 2 changes</a></li>
+        <li><a href="review-2026-11-29.html">Old review index</a></li>
+        <li><a href="https://github.com/DVM-logankopp-com/logankopp.com/pull/64">PR #64</a></li>
+        <li><a href="https://github.com/DVM-logankopp-com/logankopp.com/pull/65">PR #65</a></li>
+      </ul>
+    </section>
     <p>As of December 1, 2026. 161 posts.</p>
     <ul class="counts">
       <li><a href="#weekly">Weekly posts, week of November 30</a>: 5. 2 for families, 3 for veterinary professionals.</li>
