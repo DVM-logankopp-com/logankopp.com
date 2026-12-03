@@ -1,0 +1,1480 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Review Changes, Round 3, December 2, 2026 | Dr. Logan Kopp</title>
+  <meta name="description" content="December 2, 2026 round 3 review: edits to the professional and weekly posts, checks against full-text papers, and decisions still needed from Dr. Kopp.">
+  <link rel="canonical" href="https://www.logankopp.com/blog/review-changes-2026-12-02.html">
+  <meta property="og:title" content="Review Changes, Round 3, December 2, 2026">
+  <meta property="og:description" content="December 2, 2026 round 3 review: edits to the professional and weekly posts, checks against full-text papers, and decisions still needed from Dr. Kopp.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.logankopp.com/blog/review-changes-2026-12-02.html">
+  <link rel="stylesheet" href="../styles.css">
+  <style>
+    .review-changes {
+      padding: 3rem 20px 4rem;
+      max-width: 48rem;
+    }
+    .review-changes h2,
+    .review-changes h3,
+    .review-changes h4 {
+      scroll-margin-top: 5.5rem;
+    }
+    .review-changes h2 {
+      font-size: clamp(1.35rem, 4vw, 1.7rem);
+    }
+    .review-changes h4 {
+      text-align: left;
+      font-size: 1rem;
+      line-height: 1.35;
+      margin: 1.45rem 0 0.45rem;
+      color: var(--primary-dark);
+    }
+    .review-changes .review-ref {
+      font-weight: 600;
+      color: var(--text);
+    }
+    .review-changes .review-nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem 1rem;
+      margin: 0.2rem 0 1.35rem;
+      padding: 0.75rem 0;
+      border-top: 1px solid #d5e3ea;
+      border-bottom: 1px solid #d5e3ea;
+    }
+    .review-changes .review-nav a {
+      font-weight: 600;
+    }
+    .review-changes .post-index {
+      list-style: none;
+      margin: 0.35rem 0 1.5rem;
+      padding-left: 0;
+    }
+    .review-changes .post-index li {
+      margin: 0.28rem 0;
+    }
+    .review-changes .revision {
+      margin: 0 0 0.35rem;
+    }
+    .review-changes .field-label {
+      font-weight: 700;
+      margin: 0.85rem 0 0.3rem;
+      color: var(--primary-dark);
+    }
+    .review-changes blockquote {
+      margin-top: 0;
+      overflow-wrap: anywhere;
+    }
+    .review-changes blockquote p {
+      margin: 0 0 0.65em;
+    }
+    .review-changes blockquote p:last-child {
+      margin-bottom: 0;
+    }
+    .review-changes a,
+    .review-changes code {
+      overflow-wrap: anywhere;
+    }
+    @media (min-width: 700px) {
+      .review-changes .post-index {
+        columns: 2;
+        column-gap: 1.75rem;
+      }
+      .review-changes .post-index li {
+        break-inside: avoid;
+      }
+    }
+    @media (max-width: 768px) {
+      .review-changes {
+        padding: 1.75rem 16px 3rem;
+      }
+      .review-changes h2,
+      .review-changes h3,
+      .review-changes h4 {
+        scroll-margin-top: 8rem;
+      }
+      .review-changes .review-nav {
+        gap: 0.55rem 0.85rem;
+      }
+      .review-changes .post-index a {
+        display: inline-block;
+        padding: 0.15rem 0;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav>
+      <div class="logo"><a href="../index.html">Dr. Logan Kopp</a></div>
+      <ul>
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="owners.html">For Families</a></li>
+        <li><a href="clinical.html">For Veterinary Professionals</a></li>
+      </ul>
+    </nav>
+  </header>
+  <section class="container blog-post review-changes">
+    <h1>Review Changes, Round 3, December 2, 2026</h1>
+<p style="color: #5a5a5a; margin-bottom: 1.25rem;">December 2, 2026</p>
+<nav class="review-nav" aria-label="On this page">
+<a href="#scope-and-limits">Scope and limits</a>
+<a href="#changes-by-post">Changes by post</a>
+<a href="#checked-and-kept">Checked and kept</a>
+<a href="#source-access-records">37 source-access records</a>
+<a href="#unmatched-items">Unmatched items</a>
+<a href="#decisions-needed-from-dr-kopp-not-changed">Decisions needed</a>
+</nav>
+<p>Changes from the ChatGPT round 3 prepublication review (December 2, 2026).</p>
+<p><strong>Totals:</strong> 65 edits in 41 posts on PR 64 (base commit e1e9abc) and 6 edits in 5 posts on PR 65 (base commit c3d23ce). 24 decisions are listed below, none of them changed in the drafts.</p>
+<h2 id="scope-and-limits">Scope and limits</h2>
+<ul>
+<li>The review was read in full and every finding was matched against the current text of both branches.</li>
+<li>Where the review cites a full text and the PDF is in the collection, the passage was read in the PDF before editing. The DailyMed label and the Wagner 2005 abstract were read directly.</li>
+<li>Where a suggested replacement disagreed with the paper, the paper was followed. This happened for Barrientos 2026 (guinea pig lymph node study); see the note under that post.</li>
+<li>Not every claim in every post was re-derived. For the 37 source-access records, numbers and key terms were compared with the abstracts and qualitative wording was spot-checked only.</li>
+<li>Triage tiers, cooling, ferret influenza, physician routing, clinic statements, title suffixes, the disclaimer, unpublished links and clinical thresholds or doses were not edited. They are listed under decisions.</li>
+<li>No paywalled PDF is on any preview.</li>
+</ul>
+<h2 id="changes-by-post">Changes by post</h2>
+<ul class="post-index">
+<li><a href="lidocaine-ketamine-cri-exotic-mammals.html">1. lidocaine-ketamine-cri-exotic-mammals</a> <a href="#lidocaine-ketamine-cri-exotic-mammals">notes</a></li>
+<li><a href="guinea-pig-bordetella-streptococcus-respiratory.html">2. guinea-pig-bordetella-streptococcus-respiratory</a> <a href="#guinea-pig-bordetella-streptococcus-respiratory">notes</a></li>
+<li><a href="guinea-pig-gdv.html">3. guinea-pig-gdv</a> <a href="#guinea-pig-gdv">notes</a></li>
+<li><a href="guinea-pig-hyperthyroidism-diagnosis-treatment.html">4. guinea-pig-hyperthyroidism-diagnosis-treatment</a> <a href="#guinea-pig-hyperthyroidism-diagnosis-treatment">notes</a></li>
+<li><a href="rabbit-nasolacrimal-flush-dacryocystitis.html">5. rabbit-nasolacrimal-flush-dacryocystitis</a> <a href="#rabbit-nasolacrimal-flush-dacryocystitis">notes</a></li>
+<li><a href="rabbit-small-mammal-fracture-fixation.html">6. rabbit-small-mammal-fracture-fixation</a> <a href="#rabbit-small-mammal-fracture-fixation">notes</a></li>
+<li><a href="luxations-spinal-fractures-amputation-small-mammals.html">7. luxations-spinal-fractures-amputation-small-mammals</a> <a href="#luxations-spinal-fractures-amputation-small-mammals">notes</a></li>
+<li><a href="rabbit-prokinetics-di-girolamo-2025.html">8. rabbit-prokinetics-di-girolamo-2025</a> <a href="#rabbit-prokinetics-di-girolamo-2025">notes</a></li>
+<li><a href="rabbit-ketamine-isoflurane-mac-barter-2025.html">9. rabbit-ketamine-isoflurane-mac-barter-2025</a> <a href="#rabbit-ketamine-isoflurane-mac-barter-2025">notes</a></li>
+<li><a href="ferret-cannabinoid-intoxication-intravenous-lipid-emulsion.html">10. ferret-cannabinoid-intoxication-intravenous-lipid-emulsion</a> <a href="#ferret-cannabinoid-intoxication-intravenous-lipid-emulsion">notes</a></li>
+<li><a href="rabbit-surgical-biopsies-leporipoxvirus-taiwan.html">11. rabbit-surgical-biopsies-leporipoxvirus-taiwan</a> <a href="#rabbit-surgical-biopsies-leporipoxvirus-taiwan">notes</a></li>
+<li><a href="rabbit-facial-swelling-dental-abscess.html">12. rabbit-facial-swelling-dental-abscess</a> <a href="#rabbit-facial-swelling-dental-abscess">notes</a></li>
+<li><a href="ferret-deslorelin-implant-adrenal.html">13. ferret-deslorelin-implant-adrenal</a> <a href="#ferret-deslorelin-implant-adrenal">notes</a></li>
+<li><a href="rabbit-fast-labored-breathing.html">14. rabbit-fast-labored-breathing</a> <a href="#rabbit-fast-labored-breathing">notes</a></li>
+<li><a href="syringe-feeding-medicating-small-pets.html">15. syringe-feeding-medicating-small-pets</a> <a href="#syringe-feeding-medicating-small-pets">notes</a></li>
+<li><a href="seoul-virus-pet-rats.html">16. seoul-virus-pet-rats</a> <a href="#seoul-virus-pet-rats">notes</a></li>
+<li><a href="guinea-pig-lump-under-jaw-lymphadenitis.html">17. guinea-pig-lump-under-jaw-lymphadenitis</a> <a href="#guinea-pig-lump-under-jaw-lymphadenitis">notes</a></li>
+<li><a href="ferret-hair-loss-not-adrenal.html">18. ferret-hair-loss-not-adrenal</a> <a href="#ferret-hair-loss-not-adrenal">notes</a></li>
+<li><a href="hedgehog-mites-quill-loss.html">19. hedgehog-mites-quill-loss</a> <a href="#hedgehog-mites-quill-loss">notes</a></li>
+<li><a href="hedgehog-ringworm-and-people.html">20. hedgehog-ringworm-and-people</a> <a href="#hedgehog-ringworm-and-people">notes</a></li>
+<li><a href="rabbit-syphilis-treponema.html">21. rabbit-syphilis-treponema</a> <a href="#rabbit-syphilis-treponema">notes</a></li>
+<li><a href="guinea-pig-mites-trixacarus.html">22. guinea-pig-mites-trixacarus</a> <a href="#guinea-pig-mites-trixacarus">notes</a></li>
+<li><a href="fecal-test-healthy-small-pets.html">23. fecal-test-healthy-small-pets</a> <a href="#fecal-test-healthy-small-pets">notes</a></li>
+<li><a href="cryptosporidium-pet-rodents-hamsters.html">24. cryptosporidium-pet-rodents-hamsters</a> <a href="#cryptosporidium-pet-rodents-hamsters">notes</a></li>
+<li><a href="small-pet-zoonoses-salmonella-hedgehogs-rodents.html">25. small-pet-zoonoses-salmonella-hedgehogs-rodents</a> <a href="#small-pet-zoonoses-salmonella-hedgehogs-rodents">notes</a></li>
+<li><a href="cowpox-pet-rats.html">26. cowpox-pet-rats</a> <a href="#cowpox-pet-rats">notes</a></li>
+<li><a href="intact-female-ferret-estrus-anemia.html">27. intact-female-ferret-estrus-anemia</a> <a href="#intact-female-ferret-estrus-anemia">notes</a></li>
+<li><a href="rabbit-enterotoxemia-antibiotic-associated-enteropathy.html">28. rabbit-enterotoxemia-antibiotic-associated-enteropathy</a> <a href="#rabbit-enterotoxemia-antibiotic-associated-enteropathy">notes</a></li>
+<li><a href="rabbit-dirty-bottom-urine-scald-cecotropes.html">29. rabbit-dirty-bottom-urine-scald-cecotropes</a> <a href="#rabbit-dirty-bottom-urine-scald-cecotropes">notes</a></li>
+<li><a href="ferret-tail-tip-lump-chordoma-skin-masses.html">30. ferret-tail-tip-lump-chordoma-skin-masses</a> <a href="#ferret-tail-tip-lump-chordoma-skin-masses">notes</a></li>
+<li><a href="rabbit-wet-chin-drooling.html">31. rabbit-wet-chin-drooling</a> <a href="#rabbit-wet-chin-drooling">notes</a></li>
+<li><a href="antibiotics-gut-damage-rabbits-guinea-pigs.html">32. antibiotics-gut-damage-rabbits-guinea-pigs</a> <a href="#antibiotics-gut-damage-rabbits-guinea-pigs">notes</a></li>
+<li><a href="rabbit-bonding-slow-introductions.html">33. rabbit-bonding-slow-introductions</a> <a href="#rabbit-bonding-slow-introductions">notes</a></li>
+<li><a href="guinea-pig-bumblefoot.html">34. guinea-pig-bumblefoot</a> <a href="#guinea-pig-bumblefoot">notes</a></li>
+<li><a href="rabbit-cecotropes-explained.html">35. rabbit-cecotropes-explained</a> <a href="#rabbit-cecotropes-explained">notes</a></li>
+<li><a href="hamster-cheek-pouch-problems.html">36. hamster-cheek-pouch-problems</a> <a href="#hamster-cheek-pouch-problems">notes</a></li>
+<li><a href="chinchilla-choke-esophageal-obstruction.html">37. chinchilla-choke-esophageal-obstruction</a> <a href="#chinchilla-choke-esophageal-obstruction">notes</a></li>
+<li><a href="rabbit-chronic-kidney-disease.html">38. rabbit-chronic-kidney-disease</a> <a href="#rabbit-chronic-kidney-disease">notes</a></li>
+<li><a href="coccidia-young-rabbits.html">39. coccidia-young-rabbits</a> <a href="#coccidia-young-rabbits">notes</a></li>
+<li><a href="guinea-pig-gut-stasis-bloat.html">40. guinea-pig-gut-stasis-bloat</a> <a href="#guinea-pig-gut-stasis-bloat">notes</a></li>
+<li><a href="small-pet-online-advice-species-risks.html">41. small-pet-online-advice-species-risks</a> <a href="#small-pet-online-advice-species-risks">notes</a></li>
+<li><a href="https://cursor-weekly-posts-2026-11-30-bbf0-logankopp-com.dvm-fc8.workers.dev/blog/ferret-diet-what-to-feed.html">42. ferret-diet-what-to-feed</a> <a href="#ferret-diet-what-to-feed">notes</a></li>
+<li><a href="https://cursor-weekly-posts-2026-11-30-bbf0-logankopp-com.dvm-fc8.workers.dev/blog/rabbit-guinea-pig-water-bowl-or-bottle.html">43. rabbit-guinea-pig-water-bowl-or-bottle</a> <a href="#rabbit-guinea-pig-water-bowl-or-bottle">notes</a></li>
+<li><a href="https://cursor-weekly-posts-2026-11-30-bbf0-logankopp-com.dvm-fc8.workers.dev/blog/rabbit-glycopyrrolate-heart-rate-anesthesia.html">44. rabbit-glycopyrrolate-heart-rate-anesthesia</a> <a href="#rabbit-glycopyrrolate-heart-rate-anesthesia">notes</a></li>
+<li><a href="https://cursor-weekly-posts-2026-11-30-bbf0-logankopp-com.dvm-fc8.workers.dev/blog/rabbit-prolonged-propofol-infusion-apnea.html">45. rabbit-prolonged-propofol-infusion-apnea</a> <a href="#rabbit-prolonged-propofol-infusion-apnea">notes</a></li>
+<li><a href="https://cursor-weekly-posts-2026-11-30-bbf0-logankopp-com.dvm-fc8.workers.dev/blog/rabbit-body-condition-scoring-reliability.html">46. rabbit-body-condition-scoring-reliability</a> <a href="#rabbit-body-condition-scoring-reliability">notes</a></li>
+</ul>
+<h3 id="lidocaine-ketamine-cri-exotic-mammals">1. <a href="lidocaine-ketamine-cri-exotic-mammals.html">lidocaine-ketamine-cri-exotic-mammals</a></h3>
+<p>Branch: PR 64</p>
+<h4 id="change-r3-01">R3-01 <span class="review-ref">(paper 134, full text)</span></h4>
+<div class="revision">
+<p class="field-label">Before:</p>
+<blockquote>
+<p>In a later study, Schnellbacher and colleagues assigned 14 New Zealand White rabbits (7 per group) to lidocaine or buprenorphine after ovariohysterectomy. One group received a lidocaine CRI of 100 μg/kg/min for 2 days. The other received buprenorphine 0.06 mg/kg IV every 8 hours for 2 days.</p>
+</blockquote>
+
+<p class="field-label">After:</p>
+<blockquote>
+<p>In a later study, Schnellbacher and colleagues randomized 14 rabbits undergoing ovariohysterectomy to two groups of seven. After induction, one group received IV lidocaine, 2 mg/kg over 5 minutes followed by 100 μg/kg/min. The other received buprenorphine, 0.06 mg/kg IV every 8 hours. Both regimens continued for 48 hours.</p>
+</blockquote>
+
+<p><strong>Reason:</strong> The treatments began after anesthetic induction (during surgery), not after the surgery. The original sentence misplaced the start of treatment and dropped the loading dose.</p>
+<p><strong>Source location:</strong> AJVR methods (simple randomization; lidocaine 2 mg/kg over 5 min then 100 μg/kg/min; buprenorphine 0.06 mg/kg IV q8h; 48 h)</p>
+</div>
+<h4 id="change-r3-02">R3-02 <span class="review-ref">(paper 105, full text)</span></h4>
+<div class="revision">
+<p class="field-label">Before:</p>
+<blockquote>
+<p>Five of the six rabbits were treated with intravenous lipid emulsion (ILE). Possible</p>
+</blockquote>
+
+<p class="field-label">After:</p>
+<blockquote>
+<p>Five of the six rabbits were treated with intravenous lipid emulsion (ILE), but not with one uniform protocol. Three received 20% ILE as a 1.5 mL/kg bolus followed by 15 mL/kg/h; two of those had a reported total of 12 mL/kg and one had 14.2 mL/kg. One other rabbit received only a 1.5 mL/kg bolus, and one received a 2.56 mL/kg bolus during CPR. These were individual case treatments, not a recommended regimen. Possible</p>
+</blockquote>
+
+<p><strong>Reason:</strong> Regimens differed from case to case. Describing them as individual treatments avoids implying a protocol or a control group. Totals and doses restored as case history only.</p>
+<p><strong>Source location:</strong> JAVMA case descriptions (cases 1 to 6); Supplementary Table S1 unavailable</p>
+</div>
+<h4 id="change-r3-03">R3-03 <span class="review-ref">(paper 063, full text)</span></h4>
+<div class="revision">
+<p class="field-label">Before:</p>
+<blockquote>
+<p>Mean fluid rates reported in the study were 132.7 mL/kg/day in the lidocaine group and 184.5 mL/kg/day in the comparison group.</p>
+</blockquote>
+
+<p class="field-label">After:</p>
+<blockquote>
+<p>Mean IV crystalloid rates reported in the study were 132.7 mL/kg/day in the lidocaine group and 184.5 mL/kg/day in the comparison group.</p>
+</blockquote>
+
+<p><strong>Reason:</strong> Precision. The paper reports IV crystalloid dose; the obstruction-event denominators (35 of 39, 14 of 25, 56 rabbits/64 events) were checked and left unchanged.</p>
+<p><strong>Source location:</strong> Methods, treatment groups (IV fluid dose; one comparison rabbit received SC fluids)</p>
+</div>
+<h4 id="change-r3-04">R3-04 <span class="review-ref">(paper 075, full text)</span></h4>
+<div class="revision">
+<p class="field-label">Before:</p>
+<blockquote>
+<p>The first chinchilla was alive 209 days after surgery, with no evidence of metastasis on imaging 10 days postoperatively.</p>
+</blockquote>
+
+<p class="field-label">After:</p>
+<blockquote>
+<p>Imaging 10 days after surgery showed no evidence of metastasis. The first chinchilla was alive at day 209.</p>
+</blockquote>
+
+<p><strong>Reason:</strong> Both endpoints match the report. Putting the imaging result first prevents readers from assigning it to day 209.</p>
+<p><strong>Source location:</strong> Case 1 outcome</p>
+</div>
+<h3 id="guinea-pig-bordetella-streptococcus-respiratory">2. <a href="guinea-pig-bordetella-streptococcus-respiratory.html">guinea-pig-bordetella-streptococcus-respiratory</a></h3>
+<p>Branch: PR 64</p>
+<h4 id="change-r3-05">R3-05 <span class="review-ref">(paper L06, full text)</span></h4>
+<div class="revision">
+<p class="field-label">Before:</p>
+<blockquote>
+<p>Ch Del Solar et al. (2026), studying Peruvian guinea pigs, identified asymptomatic animals whose lymph node microbiota was nearly identical to that of affected animals, supporting a carrier state.</p>
+</blockquote>
+
+<p class="field-label">After:</p>
+<blockquote>
+<p>Barrientos et al. (2026, article in press) compared cervical lymph nodes from 20 clinically healthy and 20 affected Peruvian guinea pigs. Affected nodes had lower microbial diversity and more S. zooepidemicus, and no Streptococcus was detected by PCR in the healthy animals. A minority of affected animals instead had a Caviibacter-dominated profile.</p>
+</blockquote>
+
+<p><strong>Reason:</strong> First author is Barrientos (Del Solar is second). The paper does not support asymptomatic animals with near-identical profiles or a carrier state: healthy nodes had negligible Streptococcus. NOTE: the review suggested wording (&quot;some clinically healthy guinea pigs had lymph-node microbial profiles resembling those of affected animals&quot;) was also checked against the full text and is NOT supported, so I used wording taken from the paper. Dr. Kopp may still want to drop this study.</p>
+<p><strong>Source location:</strong> Methods (40 animals; 20 healthy controls), Results (sodA PCR), Discussion; article-in-press version</p>
+</div>
+<h3 id="guinea-pig-gdv">3. <a href="guinea-pig-gdv.html">guinea-pig-gdv</a></h3>
+<p>Branch: PR 64</p>
+<h4 id="change-r3-06">R3-06 <span class="review-ref">(paper 038, abstract only)</span></h4>
+<div class="revision">
+<p class="field-label">Before:</p>
+<blockquote>
+<p>Eckert Y, Brezina T, Fehr M. Gastric dilatation-volvulus syndrome in guinea pigs (Cavia porcellus) [in German]. Tierarztl Prax</p>
+</blockquote>
+
+<p class="field-label">After:</p>
+<blockquote>
+<p>Eckert Y, Brezina T, Fehr M. Magendrehung (Dilatatio et Torsio ventriculi) beim Meerschweinchen (Cavia porcellus) [Gastric dilatation-volvulus syndrome in guinea pigs (Cavia porcellus)]. Tierarztl Prax</p>
+</blockquote>
+
+<p><strong>Reason:</strong> The English title is the PubMed indexed translation. Original German title added for retrieval; DOI 10.1055/a-0828-4452 kept.</p>
+<p><strong>Source location:</strong> Reference list</p>
+</div>
+<h4 id="change-r3-07">R3-07 <span class="review-ref">(paper 038, abstract only)</span></h4>
+<div class="revision">
+<p class="field-label">Before:</p>
+<blockquote>
+<p>Eckert and colleagues considered radiography the diagnostic method of choice. Look for a severely gas-distended, malpositioned stomach, and take two views.</p>
+</blockquote>
+
+<p class="field-label">After:</p>
+<blockquote>
+<p>Eckert and colleagues considered radiography the means of choice to diagnose gastric dilatation-volvulus in guinea pigs, in addition to the history and clinical examination.</p>
+</blockquote>
+
+<p><strong>Reason:</strong> Narrowed to what the abstract states. The imaging descriptors and the two-view instruction are not in the abstract and the original paper was not available.</p>
+<p><strong>Source location:</strong> Abstract (four cases)</p>
+</div>
+<h3 id="guinea-pig-hyperthyroidism-diagnosis-treatment">4. <a href="guinea-pig-hyperthyroidism-diagnosis-treatment.html">guinea-pig-hyperthyroidism-diagnosis-treatment</a></h3>
+<p>Branch: PR 64</p>
+<h4 id="change-r3-08">R3-08 <span class="review-ref">(paper L25, full text)</span></h4>
+<div class="revision">
+<p class="field-label">Before:</p>
+<blockquote>
+<p>In a multi-institutional review of 2,474 guinea pig autopsies, Bertram et al. (2025) found endocrine tumors in 66, mostly thyroid.</p>
+</blockquote>
+
+<p class="field-label">After:</p>
+<blockquote>
+<p>Among 2,474 guinea pigs examined at autopsy, Bertram et al. (2025) found endocrine tumors in 66, including thyroid tumors in 51.</p>
+</blockquote>
+
+<p><strong>Reason:</strong> Denominator made explicit; &quot;multi-institutional&quot; is not stated in the paper and was removed. Year 2025 kept (issue year; online 2024).</p>
+<p><strong>Source location:</strong> Results (66 of 2,474; thyroid 51); J Vet Diagn Invest 2025;37(1):94-103</p>
+</div>
+<h3 id="rabbit-nasolacrimal-flush-dacryocystitis">5. <a href="rabbit-nasolacrimal-flush-dacryocystitis.html">rabbit-nasolacrimal-flush-dacryocystitis</a></h3>
+<p>Branch: PR 64</p>
+<h4 id="change-r3-09">R3-09 <span class="review-ref">(paper 045, full text)</span></h4>
+<div class="revision">
+<p class="field-label">Before:</p>
+<blockquote>
+<p>Fritz et al. summarized the anatomy described by Burling et al. (1991) and confirmed it with CT dacryocystography in eight healthy dwarf rabbits.</p>
+</blockquote>
+
+<p class="field-label">After:</p>
+<blockquote>
+<p>Fritz et al. described the course and bends of the nasolacrimal duct on CT dacryocystography in eight healthy dwarf rabbits.</p>
+</blockquote>
+
+<p><strong>Reason:</strong> &quot;Confirmed it&quot; was broader than the imaging endpoints, and Burling (1991) could not be checked independently (L30 unavailable).</p>
+<p><strong>Source location:</strong> Methods and Results</p>
+</div>
+<h3 id="rabbit-small-mammal-fracture-fixation">6. <a href="rabbit-small-mammal-fracture-fixation.html">rabbit-small-mammal-fracture-fixation</a></h3>
+<p>Branch: PR 64</p>
+<h4 id="change-r3-10">R3-10 <span class="review-ref">(paper 103, 128, full text)</span></h4>
+<div class="revision">
+<p class="field-label">Before:</p>
+<blockquote>
+<p>Together they give a useful explanation of why implants that work in a 3 kg dog often fail in a 3 kg rabbit.</p>
+</blockquote>
+
+<p class="field-label">After:</p>
+<blockquote>
+<p>Together they explain why, even at the same body weight, rabbits and dogs differ in bone geometry and cortical thickness, and why those differences affect implant selection.</p>
+</blockquote>
+
+<p><strong>Reason:</strong> &quot;Often fail&quot; implied a measured failure rate that neither review gives.</p>
+<p><strong>Source location:</strong> 103 figure legend (rabbit femur more elongated, thinner cortices than a dog of similar weight); 128 bone structure</p>
+</div>
+<h3 id="luxations-spinal-fractures-amputation-small-mammals">7. <a href="luxations-spinal-fractures-amputation-small-mammals.html">luxations-spinal-fractures-amputation-small-mammals</a></h3>
+<p>Branch: PR 64</p>
+<h4 id="change-r3-11">R3-11 <span class="review-ref">(paper 103, 155, 103 read, 155 not re-read; claim removed (no frequency data in 103))</span></h4>
+<div class="revision">
+<p class="field-label">Before:</p>
+<blockquote>
+<p>Long bone fractures get most of the attention in exotic mammal orthopedics, but luxations, spinal injuries, and amputation decisions come up just as often.</p>
+</blockquote>
+
+<p class="field-label">After:</p>
+<blockquote>
+<p>Luxations, spinal injuries, and decisions about amputation raise different questions from long-bone fractures.</p>
+</blockquote>
+
+<p><strong>Reason:</strong> Comparative frequency was unsupported.</p>
+<p><strong>Source location:</strong> Reviews (no frequency data)</p>
+</div>
+<h3 id="rabbit-prokinetics-di-girolamo-2025">8. <a href="rabbit-prokinetics-di-girolamo-2025.html">rabbit-prokinetics-di-girolamo-2025</a></h3>
+<p>Branch: PR 64</p>
+<h4 id="change-r3-12">R3-12 <span class="review-ref">(paper 031, full text)</span></h4>
+<div class="revision">
+<p class="field-label">Before:</p>
+<blockquote>
+<p>The fusus coli is the hindgut pacemaker, and it is driven by fiber length. This trial does not change that position.</p>
+</blockquote>
+
+<p class="field-label">After:</p>
+<blockquote>
+<p>Diet and fiber matter for rabbit gastrointestinal function. This trial asked whether a single oral drug dose changed intake or fecal output in healthy rabbits, and it does not change my position.</p>
+</blockquote>
+
+<p><strong>Reason:</strong> The trial tested single oral doses and measured food intake and fecal output. It did not manipulate fiber length. The review also asks for a link to 035 at the later capromorelin paragraph; not added (citation addition, see log).</p>
+<p><strong>Source location:</strong> Methods and outcomes</p>
+</div>
+<h3 id="rabbit-ketamine-isoflurane-mac-barter-2025">9. <a href="rabbit-ketamine-isoflurane-mac-barter-2025.html">rabbit-ketamine-isoflurane-mac-barter-2025</a></h3>
+<p>Branch: PR 64</p>
+<h4 id="change-r3-13">R3-13 <span class="review-ref">(paper 012, full text)</span></h4>
+<div class="revision">
+<p class="field-label">Before:</p>
+<blockquote>
+<p>Measured plasma ketamine concentrations exceeded the targets: 0.53 ± 0.14, 1.25 ± 0.2, 2.64 ± 0.44, 5.11 ± 1.18, 8.96 ± 2.03, and 18.07 ± 4.2 μg/mL for the six targets (mean actual-to-target ratios of 105%, 125%, 132%, 128%, 123%, and 151%).</p>
+</blockquote>
+
+<p class="field-label">After:</p>
+<blockquote>
+<p>Measured plasma ketamine concentrations were 0.53 ± 0.14, 1.25 ± 0.2, 2.64 ± 0.44, 5.11 ± 1.18, 8.96 ± 2.03, and 18.07 ± 4.2 μg/mL for the target concentrations of 0.5, 1, 2, 4, 8, and 12 μg/mL.</p>
+</blockquote>
+
+<p><strong>Reason:</strong> One printed ratio (123% at the 8 μg/mL target; 8.96/8 = 112%) disagrees with the reported mean and target. Ratio list removed; measured values and targets kept.</p>
+<p><strong>Source location:</strong> Results</p>
+</div>
+<h3 id="ferret-cannabinoid-intoxication-intravenous-lipid-emulsion">10. <a href="ferret-cannabinoid-intoxication-intravenous-lipid-emulsion.html">ferret-cannabinoid-intoxication-intravenous-lipid-emulsion</a></h3>
+<p>Branch: PR 64</p>
+<h4 id="change-r3-14">R3-14 <span class="review-ref">(paper 064, full text)</span></h4>
+<div class="revision">
+<p class="field-label">Before:</p>
+<blockquote>
+<p>ILE was given at 18 hours, using a dog-and-cat protocol: 1.5 mL/kg over 15 minutes, then 0.25 mL/kg/min for 1 hour (total 15.5 mL/kg). Mentation, bradycardia, and bradypnea did not change after the first treatment. A second identical ILE treatment was given 4 hours later, once the serum was no longer lipemic (22 hours after admission).</p>
+</blockquote>
+
+<p class="field-label">After:</p>
+<blockquote>
+<p>The authors report giving IV lipid emulsion (ILE) 18 hours after admission, using a dog-and-cat protocol, and repeating the treatment 22 hours after admission, once the serum was no longer lipemic. The published infusion details and stated total disagree, so the delivered volume is uncertain. Mentation, bradycardia, and bradypnea did not change after the first treatment.</p>
+</blockquote>
+
+<p><strong>Reason:</strong> The article prints a total of 15.5 mL/kg but its components (1.5 mL/kg bolus plus 0.25 mL/kg/min for 1 hour) imply 16.5 mL/kg. Conflicting total and component doses removed; delivered amount left unresolved. &quot;Identical&quot; was not in the paper (&quot;repeated&quot;).</p>
+<p><strong>Source location:</strong> Case Summary, first lipid treatment</p>
+</div>
+<h4 id="change-r3-15">R3-15 <span class="review-ref">(paper 064, full text)</span></h4>
+<div class="revision">
+<p class="field-label">Before:</p>
+<blockquote>
+<p>At 30 days the family reported that it appeared healthy.</p>
+</blockquote>
+
+<p class="field-label">After:</p>
+<blockquote>
+<p>Thirty days after discharge, the family reported that the ferret appeared healthy.</p>
+</blockquote>
+
+<p><strong>Reason:</strong> The reference point for the 30 days is discharge, after four days in hospital.</p>
+<p><strong>Source location:</strong> Case summary, follow-up</p>
+</div>
+<h3 id="rabbit-surgical-biopsies-leporipoxvirus-taiwan">11. <a href="rabbit-surgical-biopsies-leporipoxvirus-taiwan.html">rabbit-surgical-biopsies-leporipoxvirus-taiwan</a></h3>
+<p>Branch: PR 64</p>
+<h4 id="change-r3-16">R3-16 <span class="review-ref">(paper 021, full text)</span></h4>
+<div class="revision">
+<p class="field-label">Before:</p>
+<blockquote>
+<p>Among females, 29 of 37 (78%) were intact and 8 (21%) were neutered. Among males, 25 of 33 (75%) were intact, 6 (18%) were neutered, and 2 had unknown neuter status.</p>
+</blockquote>
+
+<p class="field-label">After:</p>
+<blockquote>
+<p>Of 37 females, 29 were intact and eight were neutered. Of 33 males, 25 were intact, six were neutered, and neuter status was unknown for two.</p>
+</blockquote>
+
+<p><strong>Reason:</strong> The paper truncates 25/33 to 75% (76% rounded) and 8/37 is 21.6%. Counts convey the result without percentage rounding conflicts.</p>
+<p><strong>Source location:</strong> Results, signalment (Table 2)</p>
+</div>
+<h3 id="rabbit-facial-swelling-dental-abscess">12. <a href="rabbit-facial-swelling-dental-abscess.html">rabbit-facial-swelling-dental-abscess</a></h3>
+<p>Branch: PR 64</p>
+<h4 id="change-r3-17">R3-17 <span class="review-ref">(paper 082, full text)</span></h4>
+<div class="revision">
+<p class="field-label">Before:</p>
+<blockquote>
+<p>Resolution was documented in only 25% of them.</p>
+</blockquote>
+
+<p class="field-label">After:</p>
+<blockquote>
+<p>Follow-up was available for 28 of the 35 rabbits treated with antibiotics alone, and the abscess resolved in 7 of those 28.</p>
+</blockquote>
+
+<p><strong>Reason:</strong> The 25% denominator excluded seven antibiotic-only cases without follow-up. Retrospective groups, not randomized.</p>
+<p><strong>Source location:</strong> Results, medical and surgical treatment</p>
+</div>
+<h4 id="change-r3-18">R3-18 <span class="review-ref">(paper 082, full text)</span></h4>
+<div class="revision">
+<p class="field-label">Before:</p>
+<blockquote>
+<p>17 of 20 healed.</p>
+</blockquote>
+
+<p class="field-label">After:</p>
+<blockquote>
+<p>17 of 20 had documented resolution.</p>
+</blockquote>
+
+<p><strong>Reason:</strong> Matches the wording of the resolution outcome; no change in numbers.</p>
+<p><strong>Source location:</strong> Results (17 of 20, 85%)</p>
+</div>
+<h3 id="ferret-deslorelin-implant-adrenal">13. <a href="ferret-deslorelin-implant-adrenal.html">ferret-deslorelin-implant-adrenal</a></h3>
+<p>Branch: PR 64</p>
+<h4 id="change-r3-19">R3-19 <span class="review-ref">(paper DailyMed, full text)</span></h4>
+<div class="revision">
+<p class="field-label">Before:</p>
+<blockquote>
+<p>The current label recommends one implant every 12 months.</p>
+</blockquote>
+
+<p class="field-label">After:</p>
+<blockquote>
+<p>The US label for the 4.7 mg Suprelorin F implant recommends one implant per ferret every 12 months, with clinical monitoring.</p>
+</blockquote>
+
+<p><strong>Reason:</strong> Label verified directly. The bracketed author placeholder about the clinic website interval is a clinic statement and is left for Dr. Kopp (decision list).</p>
+<p><strong>Source location:</strong> Dosage and Administration, setid aa5776dc-277e-4a5e-885f-6e3f05c8404b (read this session)</p>
+</div>
+<h3 id="rabbit-fast-labored-breathing">14. <a href="rabbit-fast-labored-breathing.html">rabbit-fast-labored-breathing</a></h3>
+<p>Branch: PR 64</p>
+<h4 id="change-r3-20">R3-20 <span class="review-ref">(paper none, editorial / no paper)</span></h4>
+<div class="revision">
+<p class="field-label">Before:</p>
+<blockquote>
+<p>In older female rabbits that were never spayed, uterine cancer can spread to the lungs, and breathing changes may be the first sign families notice.</p>
+</blockquote>
+
+<p class="field-label">After:</p>
+<blockquote>
+<p>Uterine cancer can spread to the lungs in unspayed rabbits. Your vet may consider this among the possible causes of breathing trouble.</p>
+</blockquote>
+
+<p><strong>Reason:</strong> No cited paper supports &quot;may be the first sign families notice&quot;.</p>
+<p><strong>Source location:</strong> Body text</p>
+</div>
+<h3 id="syringe-feeding-medicating-small-pets">15. <a href="syringe-feeding-medicating-small-pets.html">syringe-feeding-medicating-small-pets</a></h3>
+<p>Branch: PR 64</p>
+<h4 id="change-r3-21">R3-21 <span class="review-ref">(paper none, editorial / no paper)</span></h4>
+<div class="revision">
+<p class="field-label">Before:</p>
+<blockquote>
+<p>Use small syringes (often 1 mL) for medication.</p>
+</blockquote>
+
+<p class="field-label">After:</p>
+<blockquote>
+<p>Use the oral syringe your clinic provides to measure the prescribed volume.</p>
+</blockquote>
+
+<p><strong>Reason:</strong> A syringe capacity is easy to mistake for a dose.</p>
+<p><strong>Source location:</strong> Getting set up list</p>
+</div>
+<h3 id="seoul-virus-pet-rats">16. <a href="seoul-virus-pet-rats.html">seoul-virus-pet-rats</a></h3>
+<p>Branch: PR 64</p>
+<h4 id="change-r3-22">R3-22 <span class="review-ref">(paper 074, review citation; claim weakened (outbreak paper not re-read for this edit))</span></h4>
+<div class="revision">
+<p class="field-label">Before:</p>
+<blockquote>
+<p>Anyone can be infected, but people who breed rats, work in a rattery, or clean many cages are around more droppings and bedding dust.</p>
+</blockquote>
+
+<p class="field-label">After:</p>
+<blockquote>
+<p>People who regularly handle rats or clean their bedding may have more opportunities for exposure.</p>
+</blockquote>
+
+<p><strong>Reason:</strong> The outbreak sample cannot quantify how much each activity raises one person&#x27;s risk.</p>
+<p><strong>Source location:</strong> Outbreak investigation (proposed companion source)</p>
+</div>
+<h4 id="change-r3-23">R3-23 <span class="review-ref">(paper 074, 009, review citation; claim weakened (papers not re-read for this edit))</span></h4>
+<div class="revision">
+<p class="field-label">Before:</p>
+<blockquote>
+<p>Most healthy people who are infected have no symptoms or a flu-like illness.</p>
+</blockquote>
+
+<p class="field-label">After:</p>
+<blockquote>
+<p>Some people have few or no symptoms. Others develop fever or more serious illness, including kidney problems.</p>
+</blockquote>
+
+<p><strong>Reason:</strong> An outbreak sample cannot estimate the proportion of all infected healthy people who have mild illness.</p>
+<p><strong>Source location:</strong> Outbreak and clinical case papers</p>
+</div>
+<h3 id="guinea-pig-lump-under-jaw-lymphadenitis">17. <a href="guinea-pig-lump-under-jaw-lymphadenitis.html">guinea-pig-lump-under-jaw-lymphadenitis</a></h3>
+<p>Branch: PR 64</p>
+<h4 id="change-r3-24">R3-24 <span class="review-ref">(paper L07, full text)</span></h4>
+<div class="revision">
+<p class="field-label">Before:</p>
+<blockquote>
+<p>Human cases linked to pet guinea pigs have been reported, including a probable family cluster in Virginia.</p>
+</blockquote>
+
+<p class="field-label">After:</p>
+<blockquote>
+<p>A Virginia public health investigation reported a probable family cluster linked to infected pet guinea pigs.</p>
+</blockquote>
+
+<p><strong>Reason:</strong> Keeps the authors&#x27; &quot;probable&quot; qualifier and names the source type.</p>
+<p><strong>Source location:</strong> Abstract and Case Reports (Gruszynski 2015)</p>
+</div>
+<h4 id="change-r3-25">R3-25 <span class="review-ref">(paper none, editorial / no paper)</span></h4>
+<div class="revision">
+<p class="field-label">Before:</p>
+<blockquote>
+<p>Skull radiographs (x-rays) show whether a tooth root is involved.</p>
+</blockquote>
+
+<p class="field-label">After:</p>
+<blockquote>
+<p>Skull X-rays can help show whether a tooth is involved. If the cause is still unclear, your vet may recommend further imaging.</p>
+</blockquote>
+
+<p><strong>Reason:</strong> Softens a diagnostic guarantee; standardizes &quot;X-rays&quot; spelling (historical finding 3).</p>
+<p><strong>Source location:</strong> Diagnosis section</p>
+</div>
+<h3 id="ferret-hair-loss-not-adrenal">18. <a href="ferret-hair-loss-not-adrenal.html">ferret-hair-loss-not-adrenal</a></h3>
+<p>Branch: PR 64</p>
+<h4 id="change-r3-26">R3-26 <span class="review-ref">(paper 029, review citation; claim weakened (cited review not re-read for this edit))</span></h4>
+<div class="revision">
+<p class="field-label">Before:</p>
+<blockquote>
+<p>It is more common in young ferrets and in homes with cats, and it can spread to people.</p>
+</blockquote>
+
+<p class="field-label">After:</p>
+<blockquote>
+<p>It can affect ferrets and can spread to people.</p>
+</blockquote>
+
+<p><strong>Reason:</strong> The age and cat-household risk comparisons remain unverified.</p>
+<p><strong>Source location:</strong> Zoonotic dermatoses review</p>
+</div>
+<h3 id="hedgehog-mites-quill-loss">19. <a href="hedgehog-mites-quill-loss.html">hedgehog-mites-quill-loss</a></h3>
+<p>Branch: PR 64</p>
+<h4 id="change-r3-27">R3-27 <span class="review-ref">(paper 076, 144, review citation; claim weakened (144 read for rash wording, 076 not re-read))</span></h4>
+<div class="revision">
+<p class="field-label">Before:</p>
+<blockquote>
+<p>Hedgehog ringworm can spread to people, usually as an itchy, red, ring-shaped rash.</p>
+</blockquote>
+
+<p class="field-label">After:</p>
+<blockquote>
+<p>People can develop ringworm after contact with an infected hedgehog. The rash may be itchy or scaly.</p>
+</blockquote>
+
+<p><strong>Reason:</strong> A case report supports possible transmission. Rash appearance varies.</p>
+<p><strong>Source location:</strong> Review and human case</p>
+</div>
+<h3 id="hedgehog-ringworm-and-people">20. <a href="hedgehog-ringworm-and-people.html">hedgehog-ringworm-and-people</a></h3>
+<p>Branch: PR 64</p>
+<h4 id="change-r3-28">R3-28 <span class="review-ref">(paper 076, 144, review citation; claim weakened (144 read for rash wording, 076 not re-read))</span></h4>
+<div class="revision">
+<p class="field-label">Before:</p>
+<blockquote>
+<p>People in the house can also spread it on their hands to other body sites.</p>
+</blockquote>
+
+<p class="field-label">After:</p>
+<blockquote>
+<p>Wash your hands after handling the hedgehog or its bedding.</p>
+</blockquote>
+
+<p><strong>Reason:</strong> A case linked to animal contact does not establish a specific self-spread route.</p>
+<p><strong>Source location:</strong> Review and case report</p>
+</div>
+<h3 id="rabbit-syphilis-treponema">21. <a href="rabbit-syphilis-treponema.html">rabbit-syphilis-treponema</a></h3>
+<p>Branch: PR 64</p>
+<h4 id="change-r3-29">R3-29 <span class="review-ref">(paper none, editorial / no paper)</span></h4>
+<div class="revision">
+<p class="field-label">Before:</p>
+<blockquote>
+<p>It responds well to the right treatment, and people cannot catch it from their rabbit.</p>
+</blockquote>
+
+<p class="field-label">After:</p>
+<blockquote>
+<p>It responds well to the right treatment. Rabbit syphilis is a different infection from human syphilis.</p>
+</blockquote>
+
+<p><strong>Reason:</strong> Absolute reassurance is stronger than a statement about documented infections; no primary source for absolute exclusion.</p>
+<p><strong>Source location:</strong> Opening paragraph</p>
+</div>
+<h4 id="change-r3-30">R3-30 <span class="review-ref">(paper none, editorial / no paper)</span></h4>
+<div class="revision">
+<p class="field-label">Before:</p>
+<blockquote>
+<p>No. Treponema paraluiscuniculi is a rabbit infection. It is a different organism from the one that causes syphilis in people, and it is not known to infect people, dogs, or cats.</p>
+</blockquote>
+
+<p class="field-label">After:</p>
+<blockquote>
+<p>Treponema paraluiscuniculi is a rabbit infection. It is a different organism from the one that causes syphilis in people.</p>
+</blockquote>
+
+<p><strong>Reason:</strong> Dog/cat host list has no cited source; omitted pending one. The heading is now answered with the distinction only (see decision list: Dr. Kopp may want a physician-routing sentence or a reworded heading).</p>
+<p><strong>Source location:</strong> FAQ &quot;Can people or other pets catch it?&quot;</p>
+</div>
+<h4 id="change-r3-31">R3-31 <span class="review-ref">(paper none, editorial / no paper)</span></h4>
+<div class="revision">
+<p class="field-label">Before:</p>
+<blockquote>
+<p>how it is treated, and why people cannot catch it.</p>
+</blockquote>
+
+<p class="field-label">After:</p>
+<blockquote>
+<p>how it is treated, and how it differs from human syphilis.</p>
+</blockquote>
+
+<p><strong>Reason:</strong> Keeps metadata consistent with the revised body text. Applied in 3 places.</p>
+<p><strong>Source location:</strong> meta description, og:description, JSON-LD description</p>
+</div>
+<h3 id="guinea-pig-mites-trixacarus">22. <a href="guinea-pig-mites-trixacarus.html">guinea-pig-mites-trixacarus</a></h3>
+<p>Branch: PR 64</p>
+<h4 id="change-r3-32">R3-32 <span class="review-ref">(paper 029, review citation; claim weakened (cited review not re-read for this edit))</span></h4>
+<div class="revision">
+<p class="field-label">Before:</p>
+<blockquote>
+<p>The mites spread by direct contact, so a new guinea pig can bring them into a household, and cage-mates are usually affected even if only one shows signs.</p>
+</blockquote>
+
+<p class="field-label">After:</p>
+<blockquote>
+<p>Mites can spread through close contact, so a new guinea pig can bring them into a household. Tell your vet about cage mates, including any that appear well.</p>
+</blockquote>
+
+<p><strong>Reason:</strong> &quot;Usually affected&quot; implied an attack rate; household attack rate unverified.</p>
+<p><strong>Source location:</strong> Zoonotic dermatoses review</p>
+</div>
+<h3 id="fecal-test-healthy-small-pets">23. <a href="fecal-test-healthy-small-pets.html">fecal-test-healthy-small-pets</a></h3>
+<p>Branch: PR 64</p>
+<h4 id="change-r3-33">R3-33 <span class="review-ref">(paper none, editorial / no paper)</span></h4>
+<div class="revision">
+<p class="field-label">Before:</p>
+<blockquote>
+<p>Some types of Giardia can also infect people.</p>
+</blockquote>
+
+<p class="field-label">After:</p>
+<blockquote>
+<p>Ask your vet whether the parasite found in your pet poses a risk to people.</p>
+</blockquote>
+
+<p><strong>Reason:</strong> Human susceptibility depends on which Giardia is present; no genotype-specific source cited.</p>
+<p><strong>Source location:</strong> Chinchillas section</p>
+</div>
+<h4 id="change-r3-34">R3-34 <span class="review-ref">(paper none, editorial / no paper)</span></h4>
+<div class="revision">
+<p class="field-label">Before:</p>
+<blockquote>
+<p>Tapeworms also occur, including the dwarf tapeworm, which can infect people.</p>
+</blockquote>
+
+<p class="field-label">After:</p>
+<blockquote>
+<p>Tapeworms also occur. Your vet can explain whether the particular tapeworm found in your pet can infect people.</p>
+</blockquote>
+
+<p><strong>Reason:</strong> Species identification matters for a zoonotic tapeworm claim.</p>
+<p><strong>Source location:</strong> Rats, mice, and hamsters section</p>
+</div>
+<h4 id="change-r3-35">R3-35 <span class="review-ref">(paper none, editorial / no paper)</span></h4>
+<div class="revision">
+<p class="field-label">Before:</p>
+<blockquote>
+<p>Some of these parasites can infect people.</p>
+</blockquote>
+
+<p class="field-label">After:</p>
+<blockquote>
+<p>(sentence removed)</p>
+</blockquote>
+
+<p><strong>Reason:</strong> Broad warning repeated the organism-specific statements that are now routed to the veterinarian.</p>
+<p><strong>Source location:</strong> &quot;Why test a pet that seems fine&quot; list</p>
+</div>
+<h3 id="cryptosporidium-pet-rodents-hamsters">24. <a href="cryptosporidium-pet-rodents-hamsters.html">cryptosporidium-pet-rodents-hamsters</a></h3>
+<p>Branch: PR 64</p>
+<h4 id="change-r3-36">R3-36 <span class="review-ref">(paper 083, full text)</span></h4>
+<div class="revision">
+<p class="field-label">Before:</p>
+<blockquote>
+<p>Five samples, all from hamsters sold at markets, carried C. parvum subtype IIdA15G1, a type that can infect people.</p>
+</blockquote>
+
+<p class="field-label">After:</p>
+<blockquote>
+<p>Five hamster samples from markets carried C. parvum subtype IIdA15G1, a subtype also reported in people.</p>
+</blockquote>
+
+<p><strong>Reason:</strong> Sample-level result; no people were enrolled.</p>
+<p><strong>Source location:</strong> Results, subtype table (C. parvum 5/5 IIdA15G1; pet markets)</p>
+</div>
+<h4 id="change-r3-37">R3-37 <span class="review-ref">(paper 083, full text)</span></h4>
+<div class="revision">
+<p class="field-label">Before:</p>
+<blockquote>
+<p>The parasite was found in 131 samples, about 17%.</p>
+</blockquote>
+
+<p class="field-label">After:</p>
+<blockquote>
+<p>Cryptosporidium was detected in 131 of the 762 fecal samples (17.2%), all collected in Yunnan Province, China.</p>
+</blockquote>
+
+<p><strong>Reason:</strong> Keeps the denominator and geography with the count.</p>
+<p><strong>Source location:</strong> Results 3.1 (131/762, 17.2%)</p>
+</div>
+<h4 id="change-r3-38">R3-38 <span class="review-ref">(paper 083, full text)</span></h4>
+<div class="revision">
+<p class="field-label">Before:</p>
+<blockquote>
+<p>They do show that a healthy-looking hamster can shed a parasite that people can catch.</p>
+</blockquote>
+
+<p class="field-label">After:</p>
+<blockquote>
+<p>The study found a type of Cryptosporidium that can infect people in samples from hamsters that appeared healthy.</p>
+</blockquote>
+
+<p><strong>Reason:</strong> The survey identified the organism in feces and did not document transmission to a person.</p>
+<p><strong>Source location:</strong> Results</p>
+</div>
+<h3 id="small-pet-zoonoses-salmonella-hedgehogs-rodents">25. <a href="small-pet-zoonoses-salmonella-hedgehogs-rodents.html">small-pet-zoonoses-salmonella-hedgehogs-rodents</a></h3>
+<p>Branch: PR 64</p>
+<h4 id="change-r3-39">R3-39 <span class="review-ref">(paper 157, full text)</span></h4>
+<div class="revision">
+<p class="field-label">Before:</p>
+<blockquote>
+<p>In the 2020 outbreak, 29% of patients were children under 5.</p>
+</blockquote>
+
+<p class="field-label">After:</p>
+<blockquote>
+<p>In the 2020 outbreak, 14 of the 49 patients were children younger than 5.</p>
+</blockquote>
+
+<p><strong>Reason:</strong> The percentage referred to reported outbreak cases; counts are clearer.</p>
+<p><strong>Source location:</strong> MMWR Notes from the Field, first paragraph (14 of 49 cases, aged &lt;5 years)</p>
+</div>
+<h3 id="cowpox-pet-rats">26. <a href="cowpox-pet-rats.html">cowpox-pet-rats</a></h3>
+<p>Branch: PR 64</p>
+<h4 id="change-r3-40">R3-40 <span class="review-ref">(paper 037, full text)</span></h4>
+<div class="revision">
+<p class="field-label">Before:</p>
+<blockquote>
+<p>The sores turned into black scabs, then deep ulcers that took 6 to 8 weeks to heal and left scars.</p>
+</blockquote>
+
+<p class="field-label">After:</p>
+<blockquote>
+<p>The sores turned into black scabs, then deep ulcers. In these two patients, the ulcers healed with scarring within six to eight weeks.</p>
+</blockquote>
+
+<p><strong>Reason:</strong> The timeline describes these two patients only.</p>
+<p><strong>Source location:</strong> Case histories (accepted manuscript)</p>
+</div>
+<h3 id="intact-female-ferret-estrus-anemia">27. <a href="intact-female-ferret-estrus-anemia.html">intact-female-ferret-estrus-anemia</a></h3>
+<p>Branch: PR 64</p>
+<h4 id="change-r3-41">R3-41 <span class="review-ref">(paper 136, abstract only)</span></h4>
+<div class="revision">
+<p class="field-label">Before:</p>
+<blockquote>
+<p>More than half had very low platelet counts, bleeding from low platelets was the most common cause of death, and 40% died.</p>
+</blockquote>
+
+<p class="field-label">After:</p>
+<blockquote>
+<p>Prolonged heat can suppress bone marrow and cause life-threatening bleeding.</p>
+</blockquote>
+
+<p><strong>Reason:</strong> Mortality proportion needs the original series and denominator; narrowed and percentage omitted per the review. The preceding sentence still cites the 1985 study (hold).</p>
+<p><strong>Source location:</strong> Original unavailable (Lab Anim Sci 1985)</p>
+</div>
+<h4 id="change-r3-42">R3-42 <span class="review-ref">(paper none, editorial / no paper)</span></h4>
+<div class="revision">
+<p class="field-label">Before:</p>
+<blockquote>
+<p>In a 2012 study, 7 jills in heat were given a deslorelin implant. Estrogen levels dropped within 4 weeks, and heat signs stayed suppressed for up to 32 months of follow-up.</p>
+</blockquote>
+
+<p class="field-label">After:</p>
+<blockquote>
+<p>An implant can suppress heat. Your veterinarian can advise when your ferret needs a recheck.</p>
+</blockquote>
+
+<p><strong>Reason:</strong> No supplied original identified for the precise &quot;up to 32 months&quot; maximum; narrowed per the review.</p>
+<p><strong>Source location:</strong> Treatment options list</p>
+</div>
+<h3 id="rabbit-enterotoxemia-antibiotic-associated-enteropathy">28. <a href="rabbit-enterotoxemia-antibiotic-associated-enteropathy.html">rabbit-enterotoxemia-antibiotic-associated-enteropathy</a></h3>
+<p>Branch: PR 64</p>
+<h4 id="change-r3-43">R3-43 <span class="review-ref">(paper 020, abstract only)</span></h4>
+<div class="revision">
+<p class="field-label">Before:</p>
+<blockquote>
+<p>Borriello and Carman isolated C. spiroforme from the cecal contents of all 27 rabbits with spontaneous diarrhea in their study, and every one of those rabbits had a toxin neutralized by antiserum to C. perfringens type E iota toxin. Four rabbits with clindamycin-associated colitis also carried C. spiroforme and the iota-like toxin. Of 72 healthy rabbits, two carried C. spiroforme but none had detectable toxin.</p>
+</blockquote>
+
+<p class="field-label">After:</p>
+<blockquote>
+<p>Borriello and Carman (abstract only reviewed) reported that newly weaned rabbits developed diarrhea only if they were infected with C. spiroforme, and that adult rabbits needed both clindamycin exposure and C. spiroforme to develop disease. All diseased animals carried the organism and its toxin. Adult rabbits given clindamycin alone, or challenged with C. spiroforme alone, did not become ill. The authors concluded that C. spiroforme is not a normal component of the rabbit gut flora.</p>
+</blockquote>
+
+<p><strong>Reason:</strong> Held back to what the abstract supports; the specific counts and antiserum details could not be verified.</p>
+<p><strong>Source location:</strong> Abstract (counts 27, 72 and &quot;two carried&quot; are not in the abstract; original unavailable)</p>
+</div>
+<h3 id="rabbit-dirty-bottom-urine-scald-cecotropes">29. <a href="rabbit-dirty-bottom-urine-scald-cecotropes.html">rabbit-dirty-bottom-urine-scald-cecotropes</a></h3>
+<p>Branch: PR 64</p>
+<h4 id="change-r3-44">R3-44 <span class="review-ref">(paper none, editorial / no paper)</span></h4>
+<div class="revision">
+<p class="field-label">Before:</p>
+<blockquote>
+<p>A diet heavy in pellets, fruit, and treats, with too little hay, can lead to more cecotropes than a rabbit needs, and softer ones.</p>
+</blockquote>
+
+<p class="field-label">After:</p>
+<blockquote>
+<p>A diet high in pellets or treats and low in hay can contribute to soft or uneaten cecotropes.</p>
+</blockquote>
+
+<p><strong>Reason:</strong> The original assumes excess cecotrope production.</p>
+<p><strong>Source location:</strong> Body text (historical finding 1)</p>
+</div>
+<h3 id="ferret-tail-tip-lump-chordoma-skin-masses">30. <a href="ferret-tail-tip-lump-chordoma-skin-masses.html">ferret-tail-tip-lump-chordoma-skin-masses</a></h3>
+<p>Branch: PR 64</p>
+<h4 id="change-r3-45">R3-45 <span class="review-ref">(paper none (abstract of a 20-case series per review), abstract only)</span></h4>
+<div class="revision">
+<p class="field-label">Before:</p>
+<blockquote>
+<p>A firm, rounded lump right at the tip of a ferret&#x27;s tail is most often a chordoma, a slow-growing tumor that is usually cured by removing the end of the tail.</p>
+</blockquote>
+
+<p class="field-label">After:</p>
+<blockquote>
+<p>A chordoma is one possibility when a ferret develops a firm lump at the tip of its tail. If the lump is a tail-tip chordoma, removing the affected part of the tail is the usual treatment.</p>
+</blockquote>
+
+<p><strong>Reason:</strong> The abstract confirms site and mean age among diagnosed cases but not how often a tail-tip lump is a chordoma or the cure rate.</p>
+<p><strong>Source location:</strong> Opening paragraph (historical finding 2)</p>
+</div>
+<h4 id="change-r3-46">R3-46 <span class="review-ref">(paper none, editorial / no paper)</span></h4>
+<div class="revision">
+<p class="field-label">Before:</p>
+<blockquote>
+<p>About a third of ferrets have more than one. A mast cell tumor that comes back after removal can mean a less favorable outlook.</p>
+</blockquote>
+
+<p class="field-label">After:</p>
+<blockquote>
+<p>Some ferrets develop more than one mast cell tumor. If a lump returns after removal, have it rechecked.</p>
+</blockquote>
+
+<p><strong>Reason:</strong> Frequency and prognosis claims lack a separate source.</p>
+<p><strong>Source location:</strong> Mast cell tumor section (historical finding 2)</p>
+</div>
+<h3 id="rabbit-wet-chin-drooling">31. <a href="rabbit-wet-chin-drooling.html">rabbit-wet-chin-drooling</a></h3>
+<p>Branch: PR 64</p>
+<h4 id="change-r3-47">R3-47 <span class="review-ref">(paper none, editorial / no paper)</span></h4>
+<div class="revision">
+<p class="field-label">Before:</p>
+<blockquote>
+<p>A wet chin in a rabbit usually means the rabbit is drooling, and the most common reason is dental: sharp points on the back teeth that cut the tongue or the inside of the cheek.</p>
+</blockquote>
+
+<p class="field-label">After:</p>
+<blockquote>
+<p>A persistently wet chin can be a sign of drooling. Dental disease is one common cause. Sharp edges on the back teeth, sores in the mouth, and dental abscesses can all make eating painful.</p>
+</blockquote>
+
+<p><strong>Reason:</strong> The lead narrowed the cause too far. The adjacent &quot;still eating normally&quot; tier sentence is left for Dr. Kopp (triage list).</p>
+<p><strong>Source location:</strong> Lead paragraph (historical finding 5)</p>
+</div>
+<h3 id="antibiotics-gut-damage-rabbits-guinea-pigs">32. <a href="antibiotics-gut-damage-rabbits-guinea-pigs.html">antibiotics-gut-damage-rabbits-guinea-pigs</a></h3>
+<p>Branch: PR 64</p>
+<h4 id="change-r3-48">R3-48 <span class="review-ref">(paper none, editorial / no paper)</span></h4>
+<div class="revision">
+<p class="field-label">Before:</p>
+<blockquote>
+<p>Rabbits, guinea pigs, chinchillas, and hamsters depend on bacteria in the back part of the gut, mainly the cecum, to break down plant fiber.</p>
+</blockquote>
+
+<p class="field-label">After:</p>
+<blockquote>
+<p>Rabbits, guinea pigs, and chinchillas rely on hindgut bacteria to digest fiber. Hamsters can also develop severe antibiotic-associated gut disease.</p>
+</blockquote>
+
+<p><strong>Reason:</strong> Avoids applying the same digestive explanation to all four species.</p>
+<p><strong>Source location:</strong> Opening (historical finding 6)</p>
+</div>
+<h4 id="change-r3-49">R3-49 <span class="review-ref">(paper none, editorial / no paper)</span></h4>
+<div class="revision">
+<p class="field-label">Before:</p>
+<blockquote>
+<p>Rats and mice are generally less sensitive than hamsters, guinea pigs, and rabbits. Even so, any antibiotic</p>
+</blockquote>
+
+<p class="field-label">After:</p>
+<blockquote>
+<p>Any antibiotic</p>
+</blockquote>
+
+<p><strong>Reason:</strong> Broad comparison deleted; the adjacent sentence already tells families to use medication prescribed for that species.</p>
+<p><strong>Source location:</strong> Species paragraph (historical finding 6)</p>
+</div>
+<h3 id="rabbit-bonding-slow-introductions">33. <a href="rabbit-bonding-slow-introductions.html">rabbit-bonding-slow-introductions</a></h3>
+<p>Branch: PR 64</p>
+<h4 id="change-r3-50">R3-50 <span class="review-ref">(paper none, editorial / no paper)</span></h4>
+<div class="revision">
+<p class="field-label">Before:</p>
+<blockquote>
+<p>Moving too fast is the most common reason a bond fails.</p>
+</blockquote>
+
+<p class="field-label">After:</p>
+<blockquote>
+<p>Moving too fast can lead to fighting and set back introductions.</p>
+</blockquote>
+
+<p><strong>Reason:</strong> The ranking needs a source.</p>
+<p><strong>Source location:</strong> Body (historical finding 7)</p>
+</div>
+<h4 id="change-r3-51">R3-51 <span class="review-ref">(paper none, editorial / no paper)</span></h4>
+<div class="revision">
+<p class="field-label">Before:</p>
+<blockquote>
+<p>If a bonded rabbit dies, let the partner see and sniff the body if you can.</p>
+</blockquote>
+
+<p class="field-label">After:</p>
+<blockquote>
+<p>Ask your vet whether it&#x27;s appropriate for the surviving rabbit to see its companion, especially if the cause of death is unknown or an infection is suspected.</p>
+</blockquote>
+
+<p><strong>Reason:</strong> Avoids a blanket instruction that could expose the survivor to an infectious cause. The adjacent author placeholder remains.</p>
+<p><strong>Source location:</strong> Bonded pair list (historical finding 7)</p>
+</div>
+<h3 id="guinea-pig-bumblefoot">34. <a href="guinea-pig-bumblefoot.html">guinea-pig-bumblefoot</a></h3>
+<p>Branch: PR 64</p>
+<h4 id="change-r3-52">R3-52 <span class="review-ref">(paper none, editorial / no paper)</span></h4>
+<div class="revision">
+<p class="field-label">Before:</p>
+<blockquote>
+<p>Bumblefoot develops in stages, and the early ones are easy to miss unless you turn your guinea pig over and look at its feet:</p>
+</blockquote>
+
+<p class="field-label">After:</p>
+<blockquote>
+<p>Early changes can be easy to miss. Have someone support your guinea pig securely while you look at the soles. Possible findings include:</p>
+</blockquote>
+
+<p><strong>Reason:</strong> Avoids implying a fixed sequence; bullets now read as possible findings.</p>
+<p><strong>Source location:</strong> Signs section (historical finding 8)</p>
+</div>
+<h4 id="change-r3-53">R3-53 <span class="review-ref">(paper none, editorial / no paper)</span></h4>
+<div class="revision">
+<p class="field-label">Before:</p>
+<blockquote>
+<p>If there is discharge, a culture shows which bacteria are present and which antibiotics will work.</p>
+</blockquote>
+
+<p class="field-label">After:</p>
+<blockquote>
+<p>If I suspect a deeper infection, I may collect a sample for culture to help choose an antibiotic.</p>
+</blockquote>
+
+<p><strong>Reason:</strong> A surface culture may miss deeper pathogens, and susceptibility does not guarantee clinical success.</p>
+<p><strong>Source location:</strong> Exam paragraph (historical finding 8)</p>
+</div>
+<h3 id="rabbit-cecotropes-explained">35. <a href="rabbit-cecotropes-explained.html">rabbit-cecotropes-explained</a></h3>
+<p>Branch: PR 64</p>
+<h4 id="change-r3-54">R3-54 <span class="review-ref">(paper none, editorial / no paper)</span></h4>
+<div class="revision">
+<p class="field-label">Before:</p>
+<blockquote>
+<p>This is the most common reason. When a rabbit fills up on pellets, fruit, and treats, it makes more cecotropes, they are often softer, and the rabbit has less appetite for them.</p>
+</blockquote>
+
+<p class="field-label">After:</p>
+<blockquote>
+<p>Diet is one common contributor. Too many pellets or treats and too little hay can contribute to soft or uneaten cecotropes.</p>
+</blockquote>
+
+<p><strong>Reason:</strong> Removes unsupported ranking and assumptions about quantity and appetite; repairs a comma splice; matches the dirty-bottom post.</p>
+<p><strong>Source location:</strong> Body (historical finding 9)</p>
+</div>
+<h3 id="hamster-cheek-pouch-problems">36. <a href="hamster-cheek-pouch-problems.html">hamster-cheek-pouch-problems</a></h3>
+<p>Branch: PR 64</p>
+<h4 id="change-r3-55">R3-55 <span class="review-ref">(paper none, editorial / no paper)</span></h4>
+<div class="revision">
+<p class="field-label">Before:</p>
+<blockquote>
+<p>A hamster&#x27;s cheeks should fill with food and then empty again within a few hours.</p>
+</blockquote>
+
+<p class="field-label">After:</p>
+<blockquote>
+<p>A normal cheek pouch fills when your hamster gathers food and empties when it unloads its stash.</p>
+</blockquote>
+
+<p><strong>Reason:</strong> The fixed &quot;few hours&quot; window needs a source. The existing &quot;more than a day&quot; and &quot;seen right away&quot; sentences are triage thresholds and are left unchanged.</p>
+<p><strong>Source location:</strong> Opening (historical finding 10)</p>
+</div>
+<h4 id="change-r3-56">R3-56 <span class="review-ref">(paper none, editorial / no paper)</span></h4>
+<div class="revision">
+<p class="field-label">Before:</p>
+<blockquote>
+<p>means something is wrong with the pouch, and your hamster should be seen.</p>
+</blockquote>
+
+<p class="field-label">After:</p>
+<blockquote>
+<p>can signal a pouch, tooth, or other mouth problem, and your hamster should be seen.</p>
+</blockquote>
+
+<p><strong>Reason:</strong> The cause is not always the pouch.</p>
+<p><strong>Source location:</strong> Opening (historical finding 10)</p>
+</div>
+<h4 id="change-r3-57">R3-57 <span class="review-ref">(paper none, editorial / no paper)</span></h4>
+<div class="revision">
+<p class="field-label">Before:</p>
+<blockquote>
+<p>Hamsters often need syringe feeding or soft foods for a few days while the mouth heals.</p>
+</blockquote>
+
+<p class="field-label">After:</p>
+<blockquote>
+<p>Your vet will tell you what to feed during recovery and show you how to give assisted feeding if your hamster needs it.</p>
+</blockquote>
+
+<p><strong>Reason:</strong> Specifies veterinary guidance for feeding.</p>
+<p><strong>Source location:</strong> Recovery (historical finding 10)</p>
+</div>
+<h3 id="chinchilla-choke-esophageal-obstruction">37. <a href="chinchilla-choke-esophageal-obstruction.html">chinchilla-choke-esophageal-obstruction</a></h3>
+<p>Branch: PR 64</p>
+<h4 id="change-r3-58">R3-58 <span class="review-ref">(paper none, editorial / no paper)</span></h4>
+<div class="revision">
+<p class="field-label">Before:</p>
+<blockquote>
+<p>Under sedation or anesthesia, the material can usually be moved gently down into the stomach or removed.</p>
+</blockquote>
+
+<p class="field-label">After:</p>
+<blockquote>
+<p>If an obstruction is found, treatment depends on where it is, what is stuck, and how stable your chinchilla is.</p>
+</blockquote>
+
+<p><strong>Reason:</strong> The draft gave no source for the success expectation in chinchillas.</p>
+<p><strong>Source location:</strong> Treatment (historical finding 11)</p>
+</div>
+<h3 id="rabbit-chronic-kidney-disease">38. <a href="rabbit-chronic-kidney-disease.html">rabbit-chronic-kidney-disease</a></h3>
+<p>Branch: PR 64</p>
+<h4 id="change-r3-59">R3-59 <span class="review-ref">(paper none, editorial / no paper)</span></h4>
+<div class="revision">
+<p class="field-label">Before:</p>
+<blockquote>
+<p>Chronic kidney failure in rabbits is often linked to this infection.</p>
+</blockquote>
+
+<p class="field-label">After:</p>
+<blockquote>
+<p>E. cuniculi can cause kidney inflammation and scarring. Your vet will consider other possible causes and interpret any blood test alongside the rest of the workup.</p>
+</blockquote>
+
+<p><strong>Reason:</strong> Avoids leading families to attribute disease to a positive blood test.</p>
+<p><strong>Source location:</strong> Causes list (historical finding 12)</p>
+</div>
+<h4 id="change-r3-60">R3-60 <span class="review-ref">(paper none, editorial / no paper)</span></h4>
+<div class="revision">
+<p class="field-label">Before:</p>
+<blockquote>
+<p>Radiographs are always part of the workup.</p>
+</blockquote>
+
+<p class="field-label">After:</p>
+<blockquote>
+<p>Radiographs may be part of the workup, depending on the exam and lab results.</p>
+</blockquote>
+
+<p><strong>Reason:</strong> &quot;Always&quot; overstated.</p>
+<p><strong>Source location:</strong> Workup (historical finding 12)</p>
+</div>
+<h4 id="change-r3-61">R3-61 <span class="review-ref">(paper none, editorial / no paper)</span></h4>
+<div class="revision">
+<p class="field-label">Before:</p>
+<blockquote>
+<p>Medication to reduce protein loss if the urine test shows the kidneys are leaking protein.</p>
+</blockquote>
+
+<p class="field-label">After:</p>
+<blockquote>
+<p>Further evaluation if the urine contains excess protein. Your vet may repeat the test or investigate the cause before deciding whether treatment would help.</p>
+</blockquote>
+
+<p><strong>Reason:</strong> Read as an automatic treatment decision.</p>
+<p><strong>Source location:</strong> Treatment list (historical finding 12)</p>
+</div>
+<h3 id="coccidia-young-rabbits">39. <a href="coccidia-young-rabbits.html">coccidia-young-rabbits</a></h3>
+<p>Branch: PR 64</p>
+<h4 id="change-r3-62">R3-62 <span class="review-ref">(paper none, editorial / no paper)</span></h4>
+<div class="revision">
+<p class="field-label">Before:</p>
+<blockquote>
+<p>Treating every rabbit in the household that shares space, even if only one is sick</p>
+</blockquote>
+
+<p class="field-label">After:</p>
+<blockquote>
+<p>Ask your vet whether rabbits sharing the enclosure should be examined, tested, or treated</p>
+</blockquote>
+
+<p><strong>Reason:</strong> Too categorical. Anticoccidial and cleaning author notes are unchanged.</p>
+<p><strong>Source location:</strong> Treatment list (historical finding 13)</p>
+</div>
+<h3 id="guinea-pig-gut-stasis-bloat">40. <a href="guinea-pig-gut-stasis-bloat.html">guinea-pig-gut-stasis-bloat</a></h3>
+<p>Branch: PR 64</p>
+<h4 id="change-r3-63">R3-63 <span class="review-ref">(paper none (supplied gap A in the review), editorial / no paper)</span></h4>
+<div class="revision">
+<p class="field-label">Before:</p>
+<blockquote>
+<p>Guinea pigs, like rabbits, ferment fiber in the hindgut, and when food stops moving through it, the problem can turn into dehydration, gas buildup, and liver trouble faster than most families expect.</p>
+</blockquote>
+
+<p class="field-label">After:</p>
+<blockquote>
+<p>Guinea pigs rely on regular food intake to keep the gut moving. When intake falls, gas and dehydration can become concerns.</p>
+</blockquote>
+
+<p><strong>Reason:</strong> The liver-injury timeline is unverified and the comparison to what families expect adds no action.</p>
+<p><strong>Source location:</strong> Opening paragraph (the &quot;same day&quot; tier sentence before it is untouched)</p>
+</div>
+<h4 id="change-r3-64">R3-64 <span class="review-ref">(paper none (editorial safety), editorial / no paper)</span></h4>
+<div class="revision">
+<p class="field-label">Before:</p>
+<blockquote>
+<p>Syringe feeding with a recovery formula keeps fiber moving through the gut until your guinea pig eats on their own again.</p>
+</blockquote>
+
+<p class="field-label">After:</p>
+<blockquote>
+<p>Once your veterinarian has examined your guinea pig and decided feeding is appropriate, they may show you how to give a recovery formula.</p>
+</blockquote>
+
+<p><strong>Reason:</strong> The sentence follows a discussion of a twisted or distended stomach; readers could start feeding before the vet has ruled out obstruction. The adjacent author placeholder remains.</p>
+<p><strong>Source location:</strong> Treatment paragraph</p>
+</div>
+<h3 id="small-pet-online-advice-species-risks">41. <a href="small-pet-online-advice-species-risks.html">small-pet-online-advice-species-risks</a></h3>
+<p>Branch: PR 64</p>
+<h4 id="change-r3-65">R3-65 <span class="review-ref">(paper Cathers et al., PMID 10800514 (abstract only, proposed reference), abstract only)</span></h4>
+<div class="revision">
+<p class="field-label">Before:</p>
+<blockquote>
+<p>Ibuprofen can cause severe poisoning in ferrets, with neurologic signs, coma, and death reported.</p>
+</blockquote>
+
+<p class="field-label">After:</p>
+<blockquote>
+<p>Ibuprofen can cause severe poisoning in ferrets.</p>
+</blockquote>
+
+<p><strong>Reason:</strong> The case abstract supports the hazard but not a list of outcomes. The review also proposes adding &quot;Call a vet right away if your ferret may have swallowed it&quot;; the next existing sentence (&quot;If your ferret has chewed into a pill bottle, call right away, even if they seem fine.&quot;) already says this, so I did not duplicate it.</p>
+<p><strong>Source location:</strong> Pain relievers paragraph</p>
+</div>
+<h3 id="ferret-diet-what-to-feed">42. <a href="https://cursor-weekly-posts-2026-11-30-bbf0-logankopp-com.dvm-fc8.workers.dev/blog/ferret-diet-what-to-feed.html">ferret-diet-what-to-feed</a></h3>
+<p>Branch: PR 65</p>
+<h4 id="change-r3-66">R3-66 <span class="review-ref">(paper none, editorial / no paper)</span></h4>
+<div class="revision">
+<p class="field-label">Before:</p>
+<blockquote>
+<p>Foods and treats high in sugar and starch are a poor match for ferrets, and these diets are thought to contribute to insulinoma, a pancreatic tumor that causes low blood sugar in middle-aged and older ferrets.</p>
+</blockquote>
+
+<p class="field-label">After:</p>
+<blockquote>
+<p>Skip sugary treats. Choose treats that fit a ferret&#x27;s meat-based diet. Insulinoma is a pancreatic tumor that causes low blood sugar in middle-aged and older ferrets.</p>
+</blockquote>
+
+<p><strong>Reason:</strong> The diet advice was tied to a causal hypothesis (diet causes insulinoma) with no cited study. The insulinoma description is kept in its own sentence.</p>
+<p><strong>Source location:</strong> Fruit, sugar, and sweet coatings paragraph</p>
+</div>
+<h4 id="change-r3-67">R3-67 <span class="review-ref">(paper FDA raw pet food guidance (proposed source), editorial / no paper)</span></h4>
+<div class="revision">
+<p class="field-label">Before:</p>
+<blockquote>
+<p>Raw meat can carry bacteria such as Salmonella, which can make ferrets sick and can spread to the people in your home.</p>
+</blockquote>
+
+<p class="field-label">After:</p>
+<blockquote>
+<p>Raw food can carry Salmonella. Handling contaminated food can expose people in the household.</p>
+</blockquote>
+
+<p><strong>Reason:</strong> Food contamination is supportable without assuming a documented ferret-to-person infection. FDA page not re-opened this session.</p>
+<p><strong>Source location:</strong> Raw diet paragraph</p>
+</div>
+<h3 id="rabbit-guinea-pig-water-bowl-or-bottle">43. <a href="https://cursor-weekly-posts-2026-11-30-bbf0-logankopp-com.dvm-fc8.workers.dev/blog/rabbit-guinea-pig-water-bowl-or-bottle.html">rabbit-guinea-pig-water-bowl-or-bottle</a></h3>
+<p>Branch: PR 65</p>
+<h4 id="change-r3-68">R3-68 <span class="review-ref">(paper none, editorial / no paper)</span></h4>
+<div class="revision">
+<p class="field-label">Before:</p>
+<blockquote>
+<p>Getting more water into your pet doesn&#x27;t replace a good diet or a vet visit, but it is one of the simplest things you can do at home to lower the odds of these problems.</p>
+</blockquote>
+
+<p class="field-label">After:</p>
+<blockquote>
+<p>Offer fresh water in a bowl or bottle your pet uses readily. If drinking, eating, or urination changes, call your veterinarian.</p>
+</blockquote>
+
+<p><strong>Reason:</strong> &quot;Lower the odds&quot; implied that changing the water setup prevents stasis or urinary stones; no outcomes study is cited.</p>
+<p><strong>Source location:</strong> Closing paragraph</p>
+</div>
+<h3 id="rabbit-glycopyrrolate-heart-rate-anesthesia">44. <a href="https://cursor-weekly-posts-2026-11-30-bbf0-logankopp-com.dvm-fc8.workers.dev/blog/rabbit-glycopyrrolate-heart-rate-anesthesia.html">rabbit-glycopyrrolate-heart-rate-anesthesia</a></h3>
+<p>Branch: PR 65</p>
+<h4 id="change-r3-69">R3-69 <span class="review-ref">(paper 092, full text)</span></h4>
+<div class="revision">
+<p class="field-label">Before:</p>
+<blockquote>
+<p>The main message is that glycopyrrolate given IV to an isoflurane-anesthetized rabbit should not be counted on for a sustained heart rate increase, even at 0.1 mg/kg.</p>
+</blockquote>
+
+<p class="field-label">After:</p>
+<blockquote>
+<p>In these nine healthy, nonbradycardic rabbits under isoflurane, the heart-rate response to 0.1 mg/kg IV was brief. How a rabbit with clinical bradycardia responds may differ.</p>
+</blockquote>
+
+<p><strong>Reason:</strong> The conclusion applied a short response in healthy, nonbradycardic animals to any anesthetized rabbit.</p>
+<p><strong>Source location:</strong> Abstract, Conclusions, Methods (n = 9; response &lt; 5 min at 0.1 mg/kg)</p>
+</div>
+<h3 id="rabbit-prolonged-propofol-infusion-apnea">45. <a href="https://cursor-weekly-posts-2026-11-30-bbf0-logankopp-com.dvm-fc8.workers.dev/blog/rabbit-prolonged-propofol-infusion-apnea.html">rabbit-prolonged-propofol-infusion-apnea</a></h3>
+<p>Branch: PR 65</p>
+<h4 id="change-r3-70">R3-70 <span class="review-ref">(paper 153, abstract only)</span></h4>
+<div class="revision">
+<p class="field-label">Before:</p>
+<blockquote>
+<p>(Uçkan EM, Yusufoğlu F, Demirtürk Z, et al. Vet J. 2026;320:106912.</p>
+</blockquote>
+
+<p class="field-label">After:</p>
+<blockquote>
+<p>(Uçkan EM, Yusufoğlu F, Demirtürk Z, et al. Potential genotoxic, apoptotic, inflammatory and biochemical effects of long-term propofol anaesthesia in rabbit tissues. Vet J. 2026;320:106912.</p>
+</blockquote>
+
+<p><strong>Reason:</strong> The companion citation omitted the title. Organ ranking and any proposed clinical time limit remain unverified beyond the abstract; not edited.</p>
+<p><strong>Source location:</strong> PubMed title (abstract only)</p>
+</div>
+<h3 id="rabbit-body-condition-scoring-reliability">46. <a href="https://cursor-weekly-posts-2026-11-30-bbf0-logankopp-com.dvm-fc8.workers.dev/blog/rabbit-body-condition-scoring-reliability.html">rabbit-body-condition-scoring-reliability</a></h3>
+<p>Branch: PR 65</p>
+<h4 id="change-r3-71">R3-71 <span class="review-ref">(paper 057, full text)</span></h4>
+<div class="revision">
+<p class="field-label">Before:</p>
+<blockquote>
+<p>Moving from a 5-point to a 9-point scale raised overall inter-rater reliability, with α of 0.60 to 0.65.</p>
+</blockquote>
+
+<p class="field-label">After:</p>
+<blockquote>
+<p>Across all raters, the two nine-point scales had inter-rater α values of 0.60 and 0.65.</p>
+</blockquote>
+
+<p><strong>Reason:</strong> The old wording read as a paired improvement from 0.60 to 0.65; those two values describe the two nine-point scales.</p>
+<p><strong>Source location:</strong> Abstract and Results (α 0.60 and 0.65 for RSOM9 and newRSOM9; Table 4)</p>
+</div>
+<h2 id="checked-and-kept">Checked and kept</h2>
+<ul>
+<li><strong>lidocaine-ketamine-cri-exotic-mammals</strong>, Huckins 063: obstruction-event denominators (paper 063): Kept. 35 of 39 events (89.7%), 14 of 25 events (56%), 56 rabbits with 64 events, medians 120 and 180 mL/kg/day, adjusted OR 7.73 (1.91 to 39.4), P = .007 all match the full text. Survival refers to events, treatment was not randomized.</li>
+<li><strong>lidocaine-ketamine-cri-exotic-mammals</strong>, Moreno 105: deaths and survivors (paper 105): Kept. &#x27;Two rabbits died within 24 hours; both had received a rapid lidocaine bolus&#x27; and &#x27;three infusion errors survived to discharge&#x27; match the full text (case-series findings, not comparative risk). Supplementary Table S1 was unavailable.</li>
+<li><strong>surgical-management-of-odontogenic-abscesses (Girard)</strong>, Girard 2024;41(2):93-105 (paper 051, 148): Kept. Title page confirms 2024, volume 41(2), pages 93 to 105; online publication was in 2023.</li>
+<li><strong>rabbit alfaxalone TIVA (Tsai)</strong>, J Am Assoc Lab Anim Sci 2025;64(5):932-939 (paper 148): Kept. DOI 10.30802/aalas-jaalas-25-052; PubMed and publisher agree.</li>
+<li><strong>sepsis in guinea pig (Mische)</strong>, Vet Rec Case Rep 2026;14(1):e70271 (paper 100): Kept. Typeset paper gives 2026 in its &#x27;How to cite&#x27; box (accepted 2025).</li>
+<li><strong>ferret-urethral-obstruction-stabilization</strong>, Twenty-seven of 66 euthanized; 36 of 39 survived; 6 of 19 recurred (paper 108): Kept. Numbers match 108. O&#x27;Malley et al. is already cited in the prose at the start of the outcome section, so no further citation was added.</li>
+<li><strong>seoul-virus-pet-rats</strong>, &#x27;The people in those households were not tested for that second virus&#x27; (paper 098): Kept as a limitation (098).</li>
+<li><strong>lcmv-pet-mice-hamsters</strong>, Two LCMV sentences (reservoir; person-to-person routes) (paper 018): Kept. The review says retain; both match the LCMV review (018).</li>
+<li><strong>cowpox-pet-rats</strong>, &#x27;The surviving rat tested negative ... 4 weeks after&#x27; (paper 037): Kept; matches 037.</li>
+<li><strong>ferret respiratory viruses</strong>, &#x27;Treated with fluids ... clearly better in 3 days&#x27;; &#x27;On the day he was due to go home&#x27; (paper 122): Kept as case-specific timeline (122).</li>
+<li><strong>ferret-deslorelin-implant-adrenal</strong>, &#x27;At 4 to 6 weeks, hair was visibly growing back&#x27; and &#x27;Within 1 month, hormone levels ... dropped&#x27; (paper Wagner 2005 (abstract)): Not changed. The review marks these abstract-only (Wagner 2005, PMID 15934621) and proposes narrowing. I read the PubMed abstract this session: 4 to 6 weeks hair regrowth, hormone decrease within 1 month, and 13.7 months mean time to recurrence (8.5 to 20.5) are all stated there, so the numbers are supported. The study used a 3 mg implant, which the post already says differs from the product sold now. Kept and labeled abstract-only here. Dr. Kopp can still choose the review&#x27;s softer wording (decision list).</li>
+</ul>
+<h2 id="source-access-records">The 37 source-access records</h2>
+<ul>
+<li><strong>015</strong> (Abstract only), The Collapsed Ferret: Kept. Numbers and claims in the passage appear in the abstract. Abstract-only evidence.</li>
+<li><strong>019</strong> (Abstract only), Surgical Management of Odontogenic Abscesses: Kept. Descriptive citation of Capello review; only the year is not in the abstract.</li>
+<li><strong>020</strong> (Abstract only), Enterotoxemia and Antibiotic-Associated Enteropathy: NARROWED (R3 edit). Counts 27 and 72, the antiserum detail and &#x27;two carried&#x27; are not in the abstract.</li>
+<li><strong>038</strong> (Abstract only), Gastric Dilation and Volvulus in Guinea Pigs: NARROWED (R3 edits). Imaging descriptors and two views are not in the abstract; reference title corrected.</li>
+<li><strong>054</strong> (Abstract only), Maropitant and Capromorelin: Kept. Design, doses, randomization and blinded video scoring are in the abstract.</li>
+<li><strong>055</strong> (Abstract only), A Practical Workup for Hind-Limb Paresis: Kept. Numeric tokens match; qualitative wording spot-checked only.</li>
+<li><strong>058</strong> (Abstract only), Pyelonephritis in Rabbits: Kept. Numeric tokens match; qualitative wording spot-checked only.</li>
+<li><strong>077</strong> (Abstract only), A Practical Workup for Hind-Limb Paresis: Kept. Numeric tokens match; qualitative wording spot-checked only.</li>
+<li><strong>078</strong> (Abstract only), Thymoma in Rabbits: Kept. Numeric tokens match; qualitative wording spot-checked only.</li>
+<li><strong>080</strong> (Unavailable), Gastric Dilation and Volvulus in Guinea Pigs: HOLD. Nothing could be checked. Dr. Kopp to supply the paper or remove the dependent sentence (decision list).</li>
+<li><strong>085</strong> (Abstract only), Fluid Therapy and Shock: Kept. Only the year token is not in the abstract.</li>
+<li><strong>095</strong> (Abstract only), The Collapsed Ferret: Kept. Numeric tokens match.</li>
+<li><strong>102</strong> (Abstract only), Gastric Dilation and Volvulus in Guinea Pigs: Kept in part. &#x27;Several reported cases were breeding or pregnant females, but that may reflect which animals end up in colony reports&#x27; is an inference not stated in the abstracts. Flagged for Dr. Kopp (decision list).</li>
+<li><strong>107</strong> (Abstract only), Gastric Dilation and Volvulus in Guinea Pigs: Same flag as 102. Abstract lists breeding and pregnancy as possible contributing factors, not a colony-reporting bias.</li>
+<li><strong>110</strong> (Abstract only), A Practical Workup for Hind-Limb Paresis: Kept. 22% and 7% hip dysplasia by flooring match; the abstract&#x27;s &#x27;no evidence of hip dysplasia&#x27; with traction strips matches.</li>
+<li><strong>113</strong> (Abstract only), Fluid Therapy and Shock: Kept. Only the year token is not in the abstract; wording spot-checked only.</li>
+<li><strong>120</strong> (Unavailable), Recognizing Sepsis in Rabbits: HOLD. Quesenberry textbook chapter, no chapter or pages given. Dr. Kopp to identify chapter and claims (decision list).</li>
+<li><strong>123</strong> (Unavailable), Antibiotic Selection in Rabbits and Guinea Pigs: HOLD. Rehg and Pakes numbers (12 rabbits per group, more than half died, 4 to 56 days, antitoxin results) cannot be verified. Passage left in place for Dr. Kopp&#x27;s decision.</li>
+<li><strong>126</strong> (Abstract only), Antibiotic Selection in Rabbits and Guinea Pigs: Kept. Numeric tokens match.</li>
+<li><strong>136</strong> (Unavailable), Unspayed Female Ferrets and Prolonged Heat: NARROWED (R3 edit). &#x27;40% died&#x27; removed; the 1985 study is still cited in the preceding sentence (hold).</li>
+<li><strong>145</strong> (Abstract only), Pyelonephritis in Rabbits: Kept. 29 studies, OR 1.041 per hour and OR 1.205 after 1 hour are in the abstract (human data).</li>
+<li><strong>151</strong> (Abstract only), Fluid Therapy and Shock; Recognizing Sepsis: Kept. Nine rabbits, 0.5 and 1 ug/kg/min, pressure increases and no change in cardiac output are in the abstract.</li>
+<li><strong>152</strong> (Abstract only), Prolonged Propofol Infusions: Kept. Abstract-only evidence; the post&#x27;s duration and apnea claims were not re-derived beyond the abstract.</li>
+<li><strong>153</strong> (Abstract only), Prolonged Propofol Infusions: Citation title added (R3 edit, PR #65). Organ ranking and any clinical time limit stay unverified beyond the abstract.</li>
+<li><strong>159</strong> (Abstract only), Pyelonephritis in Rabbits: Kept. No unmatched tokens.</li>
+<li><strong>160</strong> (Abstract only), The Collapsed Ferret: Kept. Numeric tokens match.</li>
+<li><strong>166</strong> (Unavailable), Antibiotic Selection in Rabbits and Guinea Pigs: HOLD. &#x27;The guinea pig study from Young and colleagues ... the drug was given parenterally&#x27; cannot be checked. Dr. Kopp&#x27;s decision.</li>
+<li><strong>L01</strong> (Abstract only), Bordetella and Streptococcus in Guinea Pigs: Kept. Only the year is not in the abstract.</li>
+<li><strong>L04</strong> (Abstract only), Bordetella and Streptococcus in Guinea Pigs: Kept in part. Years and a few counts are not in the abstract text; passage left in place, flagged.</li>
+<li><strong>L22</strong> (Abstract only), Hyperthyroidism in Guinea Pigs: Kept. Years only.</li>
+<li><strong>L23</strong> (Abstract only), Hyperthyroidism in Guinea Pigs: Kept. Years only.</li>
+<li><strong>L24</strong> (Abstract only), Hyperthyroidism in Guinea Pigs: Kept. Year only.</li>
+<li><strong>L26</strong> (Abstract only), Hyperthyroidism in Guinea Pigs: Kept. The 2,474 and 66 tokens belong to L25 (Bertram), which is full text and was checked (R3 edit).</li>
+<li><strong>L30</strong> (Unavailable), Nasolacrimal Flushing: HANDLED. The Burling (1991) attribution was removed from the Fritz sentence (R3 edit).</li>
+<li><strong>L33</strong> (Abstract only), Urethral Obstruction in Ferrets: Kept. Year only.</li>
+<li><strong>L34</strong> (Abstract only), Urethral Obstruction in Ferrets: Kept. Year only.</li>
+<li><strong>L37</strong> (Unavailable), Diabetes Mellitus in Ferrets: HOLD. 300 mg/dL threshold and NPH 0.1 unit q12h rest on an unavailable textbook. Not edited (clinical dose/threshold); decision list.</li>
+</ul>
+<h2 id="unmatched-items">Unmatched or superseded items and citation additions not made</h2>
+<ul>
+<li>Review finding, A Lump Under Your Guinea Pig&#x27;s Jaw (historical finding 3): &#x27;Is drooling, dropping food, or breathing with effort&#x27; under same-day care. Already restructured in round 1: breathing with effort is now under &#x27;right away&#x27;. The tier wording itself stays with Dr. Kopp.</li>
+<li>Review finding, A Rabbit Emergency Kit (historical finding 4, two items): the &#x27;Check the basics&#x27; paragraph and the eye wash bullet were rewritten in rounds 1 and 2. The current eye wash bullet already says to ask the veterinarian and not to flush at home.</li>
+<li>Review finding, Cheek Pouch Problems in Hamsters (historical finding 10, dabbing sentence): superseded in round 2; the current text tells families not to apply anything. The &#x27;call right away&#x27; wording is a triage item.</li>
+<li>Review finding, Cryptosporidium (&#x27;Others, including Cryptosporidium parvum, also infect people and can cause watery diarrhea&#x27;): the exact sentence is not in the current draft. Retain-and-link item, no edit.</li>
+<li>Review change-log comparison: entries 2.1 to 2.3, 3.2, 3.4, 5.1, 6.1 to 6.6 and 25.1 are flagged &#x27;wording differs&#x27;. These are the round 1 edits that round 2 rewrote on purpose (rabbit kit, hamster, fly strike, male ferret, chinchilla fur slip), not regressions. No action.</li>
+<li>Add a link to 035 (repeated-dose capromorelin paper) at the later capromorelin paragraph of the prokinetics post (031/035 finding).</li>
+<li>Link a guinea pig or hedgehog ringworm case (144, 158) in &#x27;Why Testing First Is Safer ...&#x27; and the Salmonella-and-germs post; link 144 and 076 in the hedgehog ringworm posts.</li>
+<li>Link the E. cuniculi One Health review (089) in the E. cuniculi post.</li>
+<li>Link the LCMV review (018) at the two LCMV sentences; link the Cryptosporidium companion post (083).</li>
+<li>Link the Virginia investigation (L07) and the experimental paper supporting the intact nasal and eye lining claim in the guinea pig jaw post.</li>
+<li>FDA raw pet food guidance link in the ferret diet post (the sentence was narrowed, the link was not added).</li>
+<li>These are reference-list and link additions that need Dr. Kopp&#x27;s choice of format and, for some, a published companion post. None were made.</li>
+</ul>
+<h2 id="decisions-needed-from-dr-kopp-not-changed">Decisions needed from Dr. Kopp (not changed)</h2>
+<h3>Triage tiers</h3>
+<ol start="1">
+<li><strong>Adopt &quot;stopped eating means call right away&quot; across the family posts.</strong> The review flags 15 drafts that list &quot;has stopped eating&quot; under same-day or time-qualified signs. Not edited. Proposed wording from the review, per post: degus diabetes (&quot;If your degu has stopped eating, call a veterinarian right away.&quot;); ferret diarrhea (&quot;If your ferret has diarrhea and has stopped eating or collapses, call an emergency vet right away.&quot;); hedgehog drooling and mouth tumors, hedgehog mites, hedgehog obesity, hedgehog uterine disease (&quot;If your hedgehog has stopped eating, call a veterinarian right away.&quot;); ferret drooling (&quot;If your ferret is drooling and has stopped eating, call a veterinarian right away.&quot;); chinchilla dust baths and falls (&quot;If your chinchilla has stopped eating, call a veterinarian right away.&quot;); gerbil sore noses (&quot;If your gerbil has stopped eating, call a veterinarian right away.&quot;); first vet visit (&quot;If your rabbit or guinea pig has stopped eating, call right away.&quot;); sugar glider self-injury (&quot;If there is exposed tissue or your sugar glider has stopped eating, call an emergency veterinarian right away.&quot;); chinchilla fur slip (&quot;If your chinchilla has stopped eating, call right away. If it is still eating but is losing weight, drooling, or unusually quiet, call the same day.&quot;); online advice (&quot;Your rabbit, guinea pig, or chinchilla has stopped eating or passing droppings.&quot;). Each also needs its remaining signs sorted into your tiers.</li>
+<li><strong>Guinea pig gut slowdown opening.</strong> Review proposes &quot;Has stopped eating or passing droppings&quot; in the opening list and moving a rapidly swelling, tight abdomen into the emergency sentence. Not edited (triage). The hindgut-explanation and syringe feeding sentences in the same post were rewritten (see changes by post).</li>
+<li><strong>Guinea pig sneezing description fields.</strong> Review proposes: &quot;Why guinea pigs sneeze, when to call for a same-day exam, and when difficult breathing needs emergency veterinary care right away.&quot; Not edited; description, og and JSON-LD fields must match the approved body wording.</li>
+<li><strong>Historical triage items still open.</strong> Fly eggs or maggots in the dirty-bottom post (&quot;call an emergency vet immediately and prepare to leave. Skip the cleaning steps below.&quot;); wet chin when still eating (&quot;book an exam within a few days ... Call promptly if your rabbit is eating less or passing fewer droppings&quot;); antibiotic prescription from another clinic (&quot;call the prescribing clinic before the first dose&quot;); bonded rabbit vet visits (&quot;ask the clinic whether bringing the bonded partner would help ... leave as soon as you can&quot;); cecotropes with reduced appetite (&quot;call your vet promptly&quot;); hamster tissue protrusion (&quot;Call a vet immediately ...&quot;); chinchilla choking (&quot;Call your vet for advice after a suspected choking episode ...&quot;); coccidia opening and watery stool (&quot;Call a vet immediately if a young rabbit has watery diarrhea, stops eating, or seems weak or cold ...&quot;). All still match the current drafts and were left alone.</li>
+</ol>
+<h3>Heat-stroke cooling</h3>
+<ol start="5">
+<li><strong>Home cooling method for guinea pigs, rabbits and chinchillas.</strong> Round 2 already moved the call step first. The review asks you to decide the cooling instruction: wet fur or a wet towel wrap, duration during transport, and stop point are not supported by species-specific sources. Proposed: &quot;Move your pet to a cool place, call an emergency veterinarian, and leave right away. Ask the clinic how to cool your pet during the trip.&quot; Add a species-specific method only after you approve one. The same decision applies to the damp-cloth instruction in the rabbit fast or labored breathing post.</li>
+</ol>
+<h3>Ferret influenza</h3>
+<ol start="6">
+<li><strong>Direction of transmission in the ferret coughing post (and the ferret respiratory viruses post).</strong> Current: &quot;Ferrets can catch human flu viruses, and they can pass them back to people.&quot; CDC describes ferret-to-person spread as possible. Proposed: &quot;People with flu can infect ferrets. Spread from a ferret to a person may also be possible. If you have flu, ask someone else to care for your ferret while you recover.&quot; Also the review wants the SARS-CoV-2 household report (122) and influenza cited separately.</li>
+</ol>
+<h3>Physician routing</h3>
+<ol start="7">
+<li><strong>Seoul virus post.</strong> The sentence &quot;If you are pregnant, immunocompromised, or have kidney or liver disease, talk with your doctor about the rats in your home&quot; is unchanged. Confirm that wording.</li>
+<li><strong>Rabbit syphilis FAQ.</strong> The heading is &quot;Can people or other pets catch it?&quot; and the answer now states only that the organism is different from human syphilis (the absolute &quot;No&quot; and the dog and cat host list were removed). Decide whether to reword the heading or add a physician-routing sentence.</li>
+</ol>
+<h3>Clinic statements</h3>
+<ol start="9">
+<li><strong>Guinea pig heat stroke: hospital stay sentence.</strong> Review proposes replacing &quot;Some guinea pigs need to stay in the hospital for monitoring&quot; with &quot;Your veterinarian may recommend continued monitoring or transfer to a hospital.&quot; Confirm staffing, monitoring and transfer arrangements before any clinic statement.</li>
+<li><strong>Deslorelin replacement interval.</strong> The label sentence is verified and updated (R3). The author placeholder &quot;[Dr. Kopp: add your usual replacement interval. The Priest Lake website currently says every 12 to 18 months.]&quot; remains. The label says 12 months; the clinic site says 12 to 18. The review asks that the bracket be removed from public copy and that you confirm any separate clinic statement.</li>
+<li><strong>Rabbit emergency kit and other clinic placeholders.</strong> After-hours hospital placeholder in the kit post and the gas medication placeholder remain. The previews contain 238 placeholders in 125 posts, all open.</li>
+</ol>
+<h3>Title suffixes and metadata</h3>
+<ol start="12">
+<li><strong>Weekly post titles.</strong> The five weekly drafts drop the &quot;| Dr. Logan Kopp&quot; title suffix that the other drafts use. Confirm or I restore it. The hub list also shows shorter titles for the weekly posts than their H1 (for example &quot;What Should My Ferret Eat? A Guide to Ferret Food&quot; versus &quot;What Should My Ferret Eat? How to Choose a Ferret Food&quot;).</li>
+<li><strong>Nashville phrasing.</strong> The review suggests &quot;Rabbit care in Nashville&quot; and &quot;Ferret care in Nashville&quot; in care links, and urgency in the first sentence, description and social summary of emergency pages. Four title tags and one description include Nashville today. Not changed.</li>
+</ol>
+<h3>Disclaimer</h3>
+<ol start="14">
+<li><strong>Disclaimer wording.</strong> The review lists the disclaimer for your decision without proposed text. Not changed.</li>
+</ol>
+<h3>Unpublished links</h3>
+<ol start="15">
+<li><strong>Links to posts that are not published yet.</strong> Examples: the family tumor-signs link in the ferret skin lump post, the lymphoma link, and surgical recovery notes. Resolve when the target posts publish.</li>
+</ol>
+<h3>Clinical thresholds and doses</h3>
+<ol start="16">
+<li><strong>Ferret diet percentages (weekly post).</strong> &quot;Roughly 30 to 40 percent protein ... and 20 to 30 percent fat, with very little fiber.&quot; No cited standard or reporting basis (dry matter or as fed). Review suggests &quot;Choose a complete food formulated for ferrets, and ask your veterinarian to review the label if you are comparing diets.&quot; Not edited.</li>
+<li><strong>Ferret diabetes: intervention threshold and insulin dose.</strong> 300 mg/dL threshold and NPH insulin 0.1 unit per ferret every 12 hours rest on an unavailable textbook chapter (L37). Review suggests omitting both unless you supply independent species-specific evidence. Not edited.</li>
+<li><strong>Hamster cheek pouch thresholds.</strong> &quot;More than a day&quot; swelling and &quot;seen right away&quot; for tissue protrusion are triage thresholds. Not changed.</li>
+<li><strong>Heartworm prevention wording.</strong> Review proposes &quot;Ask your veterinarian about year-round heartworm prevention for your ferret.&quot; in place of the American Heartworm Society all 12 months sentence. Not edited.</li>
+<li><strong>1981 jill report.</strong> &quot;2 to 5 days of not eating, depression, and lethargy&quot; (unverified 1981 report). Review proposes &quot;Loss of appetite and unusual tiredness in a jill that remains in heat warrant prompt veterinary advice.&quot; Needs your urgency approval. Not edited.</li>
+<li><strong>Deslorelin timeline (Wagner 2005).</strong> The numbers match the PubMed abstract (see &quot;Checked and kept&quot;). The review prefers softer wording and omission of the exact intervals unless full text is verified. Your call.</li>
+</ol>
+<h3>Source holds</h3>
+<ol start="22">
+<li><strong>Records with no usable source.</strong> Left in place: 123 (Rehg and Pakes numbers), 166 (Young guinea pig parenteral sentence), 080 (guinea pig GDV 1977), 120 (Quesenberry chapter, claims unidentified), L37 (above), and the 102/107 colony-reporting inference. Supply the papers or confirm removal.</li>
+<li><strong>Barrientos 2026 (L06).</strong> The draft named the wrong first author, and both the draft and the review wording conflict with the full text (healthy lymph nodes had negligible Streptococcus; no PCR signal in healthy animals). I replaced the passage with what the paper reports. You may prefer to drop the study from the post. The cited PDF is an article-in-press version.</li>
+<li><strong>Ketamine MAC ratio.</strong> The paper prints one actual-to-target ratio that does not match its own numbers (123% at the 8 ug/mL target; 112% computed). I removed the ratio list. You may want to note the discrepancy to the authors or the readers.</li>
+</ol>
+<p class="back-link"><a href="approvals.html">← Posts awaiting approval</a> · <a href="review-changes-2026-12-01b.html">Round 2 changes</a> · <a href="review-changes-2026-12-01.html">Round 1 changes</a></p>
+  </section>
+  <p class="disclaimer">This article is general information, not medical advice for your pet. Reading it doesn't create a veterinarian-client-patient relationship (VCPR). Please talk with your own veterinarian before making changes to your pet's care.</p>
+  <footer>
+    <p>&copy; 2026 Dr. Logan Kopp, DABVP (ECM)</p>
+    <p><a href="../areas-we-serve.html">Areas we serve</a></p>
+  </footer>
+</body>
+</html>
