@@ -91,8 +91,9 @@
       <p>We aim to conform to the <a href="https://www.w3.org/TR/WCAG22/">Web Content Accessibility Guidelines (WCAG) 2.2, Level AA</a>, published by the World Wide Web Consortium (W3C). These guidelines are the widely used standard for making websites accessible to people with disabilities. Some parts of the Site may not fully meet this standard.</p>
       <h2>What we have done</h2>
       <ul>
-        <li>Checked every page on the Site with an automated accessibility testing tool</li>
+        <li>Checked every page on the Site with axe-core for WCAG A and AA issues</li>
         <li>Tested keyboard navigation, focus visibility, phone and desktop screen sizes, text enlargement, and color contrast on a sample of pages from each section</li>
+        <li>Tested the home page, both listing pages, the privacy, terms, and accessibility pages, the page not found page, the referring veterinarians page, a species page, and sample family and clinical posts, including posts with tables and references, with the Guidepup virtual screen reader and Playwright accessibility tree snapshots</li>
         <li>Used a page language setting, clear page titles, and headings in a logical order</li>
         <li>Added a "skip to main content" link and marked the main content area on each page</li>
         <li>Shown a visible outline around the link or control selected during keyboard navigation</li>
@@ -105,14 +106,7 @@
         <li>Added a "page not found" page that allows zooming and links back to the rest of the Site</li>
       </ul>
       <p>Automated tools cannot find every problem, so we also rely on feedback from visitors.</p>
-      <h2>Known limitations</h2>
-      <p>We know about the following limitations:</p>
-      <ul>
-        <li>We have not yet done formal testing with screen readers such as NVDA or VoiceOver. Some problems that affect screen reader users may not have been found by our automated checks and keyboard testing.</li>
-        <li>Some clinical posts link to references by DOI number, which screen readers can read as a string of numbers.</li>
-        <li>Some links open another website in a new tab without saying so.</li>
-        <li>A few clinical posts have wide tables that scroll sideways within a separate area on small screens. You can reach and scroll these areas with a keyboard.</li>
-      </ul>
+      <h2>Content from other websites</h2>
       <p>Some documents and websites we link to, such as PDFs and journal pages, are run by other organizations. We cannot control how accessible they are. If you have trouble with linked material, please contact us. We will try to help, although copyright and licensing restrictions may prevent us from providing a copy of outside material.</p>
       <h2>If you have trouble using the Site</h2>
       <p>If any part of the Site is difficult to use, or if you need information from the Site in another format, please contact us by phone, email, or mail, whichever is easiest for you. Tell us which page you were on and what happened, if you can. You do not need to tell us about a disability.</p>

@@ -998,11 +998,31 @@ footer .phone {
   margin: 0.35rem 0 1.15rem;
 }
 
+.blog-post .table-scroll:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 3px;
+}
+
 .blog-post table {
   width: 100%;
   border-collapse: collapse;
   font-size: 0.98rem;
   min-width: 16rem;
+}
+
+.blog-post caption {
+  caption-side: top;
+  text-align: left;
+  font-weight: 600;
+  color: var(--primary);
+  margin: 0 0 0.45rem;
+  padding: 0;
+}
+
+.blog-post th,
+.blog-post td {
+  overflow-wrap: anywhere;
+  word-break: break-word;
 }
 
 .blog-post th,
